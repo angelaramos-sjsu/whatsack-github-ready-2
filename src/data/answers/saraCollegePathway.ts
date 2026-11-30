@@ -112,7 +112,7 @@ Biology keeps several pathways open, but healthcare careers are not interchangea
 - **Transfer-focused biology** follows a different course sequence, aimed at a four-year major.
 - A counselor can show you which classes count for both, so an early choice does not box you in.
 
-The practical move is to pick the first two or three classes that work for either direction, then confirm the sequence with a counselor.
+The **O*NET Interest Profiler** is a free career exploration tool available in English and Spanish. You answer 30 questions about work activities you might enjoy, and your results suggest careers to explore. Pick two that interest you, compare what people do in each job, and ask a counselor which college courses could help you explore both.
 
 Would you like to see how those classes transfer?`,
       es: `**Es un buen punto de partida, no una decisión que deba tomar hoy.**
@@ -123,7 +123,7 @@ La biología mantiene varias rutas abiertas, pero las carreras de salud no son i
 - **La biología orientada a transferencia** sigue una secuencia de cursos distinta, pensada para una especialidad de cuatro años.
 - Un consejero puede mostrarle qué clases cuentan para ambas rutas, para que una decisión temprana no la encierre.
 
-Lo práctico es elegir las primeras dos o tres clases que sirvan para cualquiera de las dos direcciones y luego confirmar la secuencia con un consejero.
+El **Perfil de Intereses O*NET** es una herramienta gratuita en español e inglés para explorar carreras. Responda 30 preguntas sobre actividades que le gustaría hacer en el trabajo. Los resultados le sugerirán ocupaciones que puede explorar. Elija dos que le interesen, compare las tareas de cada una y pregunte en consejería qué cursos le permitirían explorar ambas opciones.
 
 ¿Le gustaría ver cómo se transfieren esas clases?`
     },

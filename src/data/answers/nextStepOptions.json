@@ -58,21 +58,20 @@
           "stage": "Explore careers (Q3 + new)",
           "keep_in_mind": [
             "Being undecided is common: 36 percent of adults who went to college would pick a different field if they could redo it.",
-            "Do not link California CareerZone; it is being retired and replaced by the California Career Studio (Fall 2026). Use O*NET until the Studio is live.",
+            "Your O*NET results are a starting point. You can explore several careers before choosing a major.",
             "Healthcare programs often carry extra costs (uniforms, exams, supplies); ask about Zero Textbook Cost sections."
           ],
           "options": [
             {
               "label": "Take the free O*NET Interest Profiler",
-              "why": "30 or 60 questions, free, in English or Spanish; maps interests to 900+ occupations so a 'biology, maybe healthcare' answer becomes a short list of real jobs.",
+              "why": "Rate work activities by how much you would enjoy them. From your results, open two occupations and compare their day-to-day tasks and training requirements.",
               "who": "U.S. Department of Labor O*NET (My Next Move / Mi Próximo Paso)",
               "area": "National",
               "contact": "onetinterestprofiler.org",
               "deadline": "None",
               "cost": "Free",
               "language": "English, Spanish",
-              "source": "https://www.onetcenter.org/IP.html",
-              "source2": "https://onetinterestprofiler.org/"
+              "source": "https://onetinterestprofiler.org/"
             },
             {
               "label": "Watch for the California Career Studio launch",

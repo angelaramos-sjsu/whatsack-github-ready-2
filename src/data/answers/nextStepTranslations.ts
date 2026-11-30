@@ -30,11 +30,11 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     b: {
       keepInMind: [
         'Es común no tener una decisión todavía: el 36 por ciento de las personas adultas que fueron a la universidad elegiría otro campo si pudiera empezar de nuevo.',
-        'No use California CareerZone. Se está retirando y será reemplazado por California Career Studio en otoño de 2026. Use O*NET hasta que el nuevo sitio esté disponible.',
+        'Sus resultados de O*NET son un punto de partida. Puede explorar varias ocupaciones antes de elegir qué estudiar.',
         'Los programas de salud suelen tener costos extra, como uniformes, exámenes y materiales. Pregunte por clases con materiales de costo cero.'
       ],
       options: [
-        { label: 'Hacer gratis el Perfil de Intereses O*NET', why: 'Tiene 30 o 60 preguntas, es gratis y está en inglés o español. Relaciona sus intereses con más de 900 ocupaciones para convertir una idea como “biología, quizá salud” en una lista breve de trabajos.' },
+        { label: 'Hacer gratis el Perfil de Intereses O*NET', why: 'Indique cuánto le gustaría realizar cada actividad. En sus resultados, abra dos ocupaciones y compare las tareas cotidianas y la preparación que requiere cada una.' },
         { label: 'Estar pendiente del lanzamiento de California Career Studio', why: 'Será la herramienta oficial de California para explorar carreras cuando reemplace a CareerZone.' },
         { label: 'Preguntar a un consejero sobre una ruta de salud o STEM en el colegio', why: 'Los community colleges agrupan las especialidades en rutas. Puede empezar con cursos generales de ciencias que cuentan para varias carreras de salud mientras decide.' }
       ]
