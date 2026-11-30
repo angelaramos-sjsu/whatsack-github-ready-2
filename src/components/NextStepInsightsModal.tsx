@@ -114,9 +114,6 @@ export const NextStepInsightsModal: React.FC<NextStepInsightsModalProps> = ({
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{t.insights.title}</span>
                 </span>
-                <span className="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-950/60 text-emerald-100 border border-emerald-400/30">
-                  {insight.confidenceRating}% {t.insights.confidence}
-                </span>
               </div>
               <h2 id="insights-modal-title" className="text-xl sm:text-2xl font-extrabold tracking-tight">
                 {resource.title[currentLanguage]}
@@ -301,13 +298,13 @@ export const NextStepInsightsModal: React.FC<NextStepInsightsModalProps> = ({
               <span className="font-extrabold text-slate-900 uppercase tracking-wider text-xs">
                 {t.insights.sourceInfo}
               </span>
-              <span className="text-xs bg-slate-200 text-slate-800 px-2.5 py-0.5 rounded-md font-bold border border-slate-300">
+              {insight.simulatedVerificationDate && <span className="text-xs bg-slate-200 text-slate-800 px-2.5 py-0.5 rounded-md font-bold border border-slate-300">
                 {t.insights.simulatedVerified}: {insight.simulatedVerificationDate}
-              </span>
+              </span>}
             </div>
             <p className="text-xs text-slate-700">
               <strong className="text-slate-900">{currentLanguage === 'en' ? 'Source Organization: ' : 'Organización Fuente: '}</strong>
-              {insight.sourceOrganization[currentLanguage]}
+              {insight.sourceUrl ? <a className="underline" href={insight.sourceUrl} target="_blank" rel="noreferrer">{insight.sourceOrganization[currentLanguage]}</a> : insight.sourceOrganization[currentLanguage]}
             </p>
             <p className="text-xs text-slate-700">
               <strong className="text-slate-900">{currentLanguage === 'en' ? 'Catalog Benchmark: ' : 'Índice de Referencia: '}</strong>

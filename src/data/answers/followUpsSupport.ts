@@ -445,15 +445,9 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
           label: { en: 'Open Redi-Wheels page', es: 'Abrir la página de Redi-Wheels' },
           url: 'https://www.samtrans.com/accessibility/paratransit'
         },
-        {
-          id: 'senior-van-save',
-          kind: 'save-plan',
-          label: { en: 'Save senior circle to my plan', es: 'Guardar el círculo en mi plan' },
-          resourceId: 'res-comm-1'
-        }
       ]
     },
-    resourceIds: ['res-comm-1'],
+    resourceIds: [],
     followUpIds: ['ans-senior-caregiver-companion', 'ans-senior-lunch-menu']
   },
   {
@@ -492,12 +486,6 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
       },
       actions: [
         {
-          id: 'senior-caregiver-save',
-          kind: 'save-plan',
-          label: { en: 'Save senior circle to my plan', es: 'Guardar el círculo en mi plan' },
-          resourceId: 'res-comm-1'
-        },
-        {
           id: 'senior-caregiver-link',
           kind: 'open-link',
           label: { en: 'Open Redi-Wheels page', es: 'Abrir la página de Redi-Wheels' },
@@ -505,7 +493,7 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
         }
       ]
     },
-    resourceIds: ['res-comm-1'],
+    resourceIds: [],
     followUpIds: ['ans-senior-redi-wheels', 'ans-senior-lunch-menu']
   },
   {
@@ -591,7 +579,7 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
         {
           id: 'roleplay-food-save',
           kind: 'save-plan',
-          label: { en: 'Save pantry to my plan', es: 'Guardar despensa en mi plan' },
+          label: { en: 'Save the Second Harvest food locator', es: 'Guardar el buscador de alimentos de Second Harvest' },
           resourceId: 'res-food-1'
         },
         {
@@ -613,8 +601,8 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
       es: '"Me despidieron de mi trabajo en Milpitas y busco estudiar computación"'
     },
     answer: {
-      en: "For a practice call to a workforce center, try: “I’m looking for computer training in Milpitas. Which courses are accepting students, what do they cost, and how do I apply?” If you receive unemployment benefits, ask EDD how to report training and whether it qualifies for California Training Benefits. EDD decides your claim.",
-      es: "Para practicar una llamada a un centro de empleo, puedes decir: «Busco capacitación en computación en Milpitas. ¿Qué cursos aceptan estudiantes, cuánto cuestan y cómo me inscribo?». Si recibes beneficios de desempleo, pregunta al EDD cómo informar de la capacitación y si cumple los requisitos de California Training Benefits. El EDD decide sobre tu solicitud."
+      en: "NOVAworks serves Milpitas. When you call, you can ask: “I’m looking for computer training in Milpitas. Which courses are accepting students, what do they cost, and how do I apply?” If you receive unemployment benefits, ask EDD how to report training and whether it qualifies for California Training Benefits. EDD decides your claim.",
+      es: "NOVAworks atiende a Milpitas. Cuando llames, puedes preguntar: «Busco capacitación en computación en Milpitas. ¿Qué cursos aceptan estudiantes, cuánto cuestan y cómo me inscribo?». Si recibes beneficios de desempleo, pregunta al EDD cómo informar de la capacitación y si cumple los requisitos de California Training Benefits. El EDD decide sobre tu solicitud."
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
@@ -687,7 +675,7 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
         {
           id: 'roleplay-nervous-save',
           kind: 'save-plan',
-          label: { en: 'Save pantry to my plan', es: 'Guardar despensa en mi plan' },
+          label: { en: 'Save the Second Harvest food locator', es: 'Guardar el buscador de alimentos de Second Harvest' },
           resourceId: 'res-food-1'
         },
         {

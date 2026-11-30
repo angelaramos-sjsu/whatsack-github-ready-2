@@ -78,7 +78,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Decidir entre FAFSA y CADAA con la lista de elegibilidad de CSAC', why: 'Antes de solicitar ayuda, revise quién puede usar cada formulario y qué tipos de ayuda cubre.' },
-        { label: 'Asistir a un taller gratis de Cash for College para recibir ayuda en persona', why: 'El personal capacitado ayuda a las familias a completar la FAFSA o CADAA paso a paso. Esta ayuda práctica puede aumentar la cantidad de solicitudes completadas y las inscripciones.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
+        { label: 'Asistir a un taller gratis de Cash for College para recibir ayuda en persona', why: 'Cash for College ofrece ayuda gratuita para completar la FAFSA o la CADAA. Consulte el formato y los idiomas de cada taller.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
         { label: 'Confirmar que enviaron su promedio para Cal Grant', why: 'Las preparatorias y colegios suelen enviar los promedios electrónicamente, pero si falta puede perder Cal Grant. Verifique su cuenta WebGrants 4 Students.' },
         { label: "Pregunte si su colegio ofrece EOPS", why: "Consulte en la oficina de EOPS los requisitos, la consejería, el apoyo para libros y cómo solicitarlo para su período de ingreso." }
       ]
@@ -140,13 +140,12 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Daniel, node a.
     a: {
       keepInMind: [
-        'Pregunte primero por la ciudad: NOVAworks (Sunnyvale) y work2future (San José) son los dos Centros de Empleo de Estados Unidos en Santa Clara County y atienden zonas distintas.',
+        'NOVAworks atiende a Milpitas. Pregunte qué programas de capacitación aceptan solicitudes.',
         "Para una extensión, avisa al EDD antes de la semana 16 de pagos. Si tu solicitud concede menos de 16 semanas, avisa antes de que el saldo llegue a cero.",
         'EDD no paga matrícula, cuotas, libros ni transporte. El financiamiento puede venir de centros de empleo, ayuda financiera o programas del empleador.'
       ],
       options: [
-        { label: 'Asistir a una orientación de work2future (San José / Gilroy)', why: 'Es el primer paso requerido para capacitación financiada por WIOA. Una carta de despido o documentos de desempleo pueden servir como comprobante. Hay más de 150 programas de certificados con proveedores de capacitación.', prepare: 'Carta de despido o documentos de EDD, identificación, autorización de trabajo y currículum' },
-        { label: 'Registrarse en NOVAworks (Sunnyvale) si vive en el norte del condado', why: 'Ofrece evaluación, orientación laboral, un plan de capacitación y un número limitado de becas estatales para proveedores aprobados. También ayuda a solicitar CTB.' }
+        { label: 'Preguntar a NOVAworks por capacitación para residentes de Milpitas', why: 'Ofrece evaluación, orientación laboral, un plan de capacitación y un número limitado de becas estatales para proveedores aprobados. También ayuda a solicitar CTB.' }
       ]
     },
     // TODO: Spanish review — Daniel, node b.
@@ -154,7 +153,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Con la aprobación de CTB puede seguir recibiendo beneficios durante una capacitación aprobada y no tiene que buscar ni aceptar trabajo.',
         "Para una extensión, avisa al EDD antes de la semana 16 de pagos. Si tu solicitud concede menos de 16 semanas, avisa antes de que el saldo llegue a cero.",
-        'La capacitación organizada por usted debe ser de tiempo completo (unas 20 horas por semana o 12 unidades), con un proveedor acreditado o aprobado, en un campo con demanda y terminarse en 24 meses. Puede ser en línea.'
+        'La capacitación organizada por usted debe ser de tiempo completo (unas 20 horas por semana o 12 unidades), con un proveedor acreditado o aprobado, en un campo con demanda y poder completarse en un plazo razonable, por lo general dentro de dos años. Puede ser en línea.'
       ],
       options: [
         { label: 'Avisar ahora a EDD que le interesa CTB', why: 'Así empieza el proceso para considerar una extensión de capacitación. Puede hacerlo en UI Online bajo School or Training → California Training Benefits, por teléfono o en un AJCC.', prepare: 'Ocupación de capacitación o meta profesional; proveedor previsto y fechas' },
@@ -171,7 +170,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Preguntar en el centro de empleo por una beca WIOA para capacitación', why: 'Cubre la matrícula de programas en la lista estatal de proveedores aprobados. Después de la orientación, puede comprobar su situación con una carta de despido o documentos de desempleo.' },
-        { label: 'Usar cursos gratuitos de certificados en línea de NOVAworks', why: 'NOVAworks ofrece acceso a IBM SkillsBuild y LinkedIn Learning para personas que buscan empleo. Puede estudiar tecnología mientras organiza un programa financiado.' },
+        { label: 'Preguntar a NOVAworks por la capacitación en línea', why: 'Pregunte cómo registrarse para acceder gratis a IBM SkillsBuild y si hay una licencia gratuita de LinkedIn Learning disponible.' },
         { label: "Consulte las opciones de ayuda para un certificado", why: "Pregunte al colegio si el programa específico permite recibir ayuda. Las cuotas y las opciones de financiamiento pueden variar entre programas con y sin créditos." }
       ]
     },

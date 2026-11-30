@@ -29,14 +29,14 @@ export const collegeOptionAnswers: ScriptedAnswer[] = [
 - **California State University (CSU)** — 22 campuses, one Cal State Apply application.
 - **University of California (UC)** — nine undergraduate campuses, one UC application.
 
-Private and out-of-state colleges each run their own application. **Which system would you like to look at?** I can show you the official page for its application dates and deadlines.`,
+Check which application each private or out-of-state college accepts. Many use the Common App. **Which system would you like to look at?** I can show you the official page for its application dates and deadlines.`,
       es: `**California tiene tres sistemas públicos de educación superior y cada uno usa su propia solicitud.** En resumen:
 
 - **Colegios comunitarios (CCC)** — admisión abierta, certificados, títulos de asociado y preparación para transferirse. Se solicita por CCCApply/OpenCCC.
 - **California State University (CSU)** — 22 campus, una sola solicitud de Cal State Apply.
 - **University of California (UC)** — nueve campus de licenciatura, una sola solicitud de UC.
 
-Las universidades privadas y las de otros estados tienen su propia solicitud. **¿Qué sistema le gustaría revisar?** Puedo mostrarle la página oficial con sus fechas y plazos de solicitud.`
+Consulta qué solicitud acepta cada universidad privada o de otro estado. Muchas usan la Common App. **¿Qué sistema le gustaría revisar?** Puedo mostrarle la página oficial con sus fechas y plazos de solicitud.`
     },
     context: [],
     followUpIds: [],

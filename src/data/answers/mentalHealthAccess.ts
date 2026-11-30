@@ -108,7 +108,7 @@ export const mentalHealthAccessAnswers: ScriptedAnswer[] = [
         {
           id: 'ans-mental-medi-cal-clinic-save',
           kind: 'save-plan',
-          label: { en: 'Save a Medi-Cal counseling listing to my plan', es: 'Guardar una opción de consejería con Medi-Cal en mi plan' },
+          label: { en: 'Save Alum Rock Counseling Center', es: 'Guardar Alum Rock Counseling Center' },
           resourceId: 'res-mental-3'
         }
       ]

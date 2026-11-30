@@ -21,9 +21,9 @@ export interface NextStepActionItem {
 
 export interface NextStepInsight {
   explanation: { en: string; es: string };
-  confidenceRating: number; // e.g. 98%
+  sourceUrl?: string;
   sourceOrganization: { en: string; es: string };
-  simulatedVerificationDate: string;
+  simulatedVerificationDate?: string;
   dataSourceLabel: { en: string; es: string };
   documentsNeeded: { en: string; es: string }[];
   actionItems: NextStepActionItem[];
@@ -44,7 +44,7 @@ export interface DemonstrationResource {
     addressSimulated: string;
   };
   schedule: { en: string; es: string };
-  costType: 'Free' | 'Sliding Scale' | 'No Cost for Youth' | 'Subsidized';
+  costType: 'Free' | 'Sliding Scale' | 'No Cost for Youth' | 'Subsidized' | 'Ask about fees' | 'Free referral information' | 'Ask about training costs';
   languagesSupported: string[];
   eligibilityHighlight: { en: string; es: string };
   noIdRequired?: boolean;

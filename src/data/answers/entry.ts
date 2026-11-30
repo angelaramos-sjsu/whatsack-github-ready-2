@@ -340,7 +340,7 @@ Usa tu ciudad o código postal para buscar actividades cercanas.`
         {
           id: 'roleplay-entry-save',
           kind: 'save-plan',
-          label: { en: 'Save pantry to my plan', es: 'Guardar despensa en mi plan' },
+          label: { en: 'Save the Second Harvest food locator', es: 'Guardar el buscador de alimentos de Second Harvest' },
           resourceId: 'res-food-1'
         },
         {

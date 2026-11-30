@@ -77,7 +77,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'This is a directory, not a specific food distribution site. Use it to find a nearby listing, then confirm current availability, hours, and requirements with that provider.',
         es: 'Este es un directorio, no un lugar específico de distribución de alimentos. Úsalo para encontrar una opción cercana y luego confirma la disponibilidad, los horarios y requisitos actuales con ese proveedor.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://www.shfb.org/get-food/',
       sourceOrganization: {
         en: 'Second Harvest of Silicon Valley',
         es: 'Second Harvest of Silicon Valley'
@@ -157,7 +157,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Mobile distribution sites bring healthy farmer-direct crops into neighborhoods with fewer grocery stores and higher transit times.',
         es: 'Los puntos móviles llevan alimentos frescos de cultivo directamente a vecindarios con menos supermercados y mayores distancias.'
       },
-      confidenceRating: 96,
       sourceOrganization: {
         en: 'Second Harvest Demonstration Database',
         es: 'Base de Demostración Second Harvest'
@@ -239,7 +238,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'This county resource page can help identify meal programs. It does not confirm a specific site’s current menu, hours, or availability.',
         es: 'Esta página del condado puede ayudar a encontrar programas de comidas. No confirma el menú, los horarios ni la disponibilidad actual de un lugar específico.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://www.smcgov.org/hsa/food-resources',
       sourceOrganization: {
         en: 'San Mateo County',
         es: 'Condado de San Mateo'
@@ -319,7 +318,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Offers fresh organic food grown right in the urban heart of East San Jose alongside community cooking demonstrations and children’s environmental play.',
         es: 'Ofrece alimentos orgánicos cultivados en el corazón urbano de San José, con talleres de cocina y juegos para niños.'
       },
-      confidenceRating: 94,
       sourceOrganization: {
         en: 'Urban Agriculture Initiative Benchmark',
         es: 'Iniciativa de Agricultura Urbana 2026'
@@ -381,7 +379,7 @@ export const demonstrationResources: DemonstrationResource[] = [
       en: 'Service hours vary. Confirm current details with the provider.',
       es: 'Los horarios varían. Confirma los detalles actuales con el proveedor.'
     },
-    costType: 'Free',
+    costType: 'Free referral information',
     languagesSupported: ['Check with provider'],
     eligibilityHighlight: {
       en: 'Program eligibility varies; ask the county or provider about the service you need.',
@@ -393,7 +391,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'This county resource can direct you to official behavioral health information. It does not confirm a specific center, appointment, or service.',
         es: 'Este recurso del condado puede dirigirte a información oficial de salud conductual. No confirma un centro, cita o servicio específico.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://bhsd.santaclaracounty.gov/',
       sourceOrganization: {
         en: 'County of Santa Clara',
         es: 'Condado de Santa Clara'
@@ -471,7 +469,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'The official 988 website provides current contact options. Privacy and response details depend on the service and situation.',
         es: 'El sitio oficial de 988 ofrece opciones de contacto actuales. La privacidad y los detalles de respuesta dependen del servicio y la situación.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://988lifeline.org/',
       sourceOrganization: {
         en: '988 Lifeline',
         es: 'Línea 988'
@@ -512,76 +510,40 @@ export const demonstrationResources: DemonstrationResource[] = [
   {
     id: 'res-mental-3',
     categoryId: 'mental-health',
-    title: {
-      en: 'Alum Rock Family & Bilingual Community Counseling',
-      es: 'Consejería Familiar y Comunitaria Bilingüe Alum Rock'
-    },
-    organization: {
-      en: 'Alum Rock Community Services (Simulated Registry)',
-      es: 'Servicios Comunitarios Alum Rock (Registro Simulado)'
-    },
+    title: { en: 'Alum Rock Counseling Center', es: 'Alum Rock Counseling Center' },
+    organization: { en: 'Alum Rock Counseling Center', es: 'Alum Rock Counseling Center' },
     description: {
-      en: 'Culturally responsive, bilingual Spanish/English family and individual mental health counseling with sliding-scale and Medi-Cal coverage options.',
-      es: 'Consejería psicológica individual y familiar bilingüe español/inglés, culturalmente sensible, con tarifas a escala y cobertura Medi-Cal.'
+      en: 'Call the center to ask which counseling programs are accepting referrals and whether it accepts your specific Medi-Cal plan.',
+      es: 'Llama al centro para saber qué programas de consejería aceptan solicitudes y si aceptan tu plan específico de Medi-Cal.'
     },
     location: {
-      city: 'East San Jose',
+      city: 'San Jose',
       county: 'Santa Clara County',
-      transitNote: {
-        en: 'Located on Alum Rock Ave; directly on VTA Rapid 522 and Route 23 lines',
-        es: 'En Alum Rock Ave; con parada directa en autobuses VTA Rapid 522 y Línea 23'
-      },
-      addressSimulated: '1245 E Santa Clara St, San Jose, CA 95116 (Simulated)'
+      transitNote: { en: 'Confirm where your appointment will take place before traveling.', es: 'Confirma el lugar de la cita antes de viajar.' },
+      addressSimulated: '1245 E Santa Clara St, San Jose, CA 95116'
     },
-    schedule: {
-      en: 'Monday – Thursday: 9:00 AM – 8:00 PM; Fridays 9:00 AM – 5:00 PM',
-      es: 'Lunes a jueves: 9:00 AM – 8:00 PM; Viernes 9:00 AM – 5:00 PM'
-    },
-    costType: 'Sliding Scale',
-    languagesSupported: ['Español', 'English'],
-    eligibilityHighlight: {
-      en: 'Accepts Medi-Cal; sliding scale fees start at $0 for uninsured low-income families.',
-      es: 'Acepta Medi-Cal; tarifas desde $0 para familias sin seguro y de bajos ingresos.'
-    },
-    noIdRequired: false,
-    confidential: true,
-    tags: ['Bilingual Counselors', 'Family Therapy', 'Sliding Scale $0+', 'Evening Appointments'],
+    schedule: { en: 'Check the contact page for current office hours.', es: 'Consulta el horario de atención en la página de contacto.' },
+    costType: 'Ask about fees',
+    languagesSupported: [],
+    eligibilityHighlight: { en: 'Ask about eligibility, coverage and any fees before booking.', es: 'Pregunta por los requisitos, la cobertura y los costos antes de reservar.' },
+    tags: ['Counseling'],
     nextStepInsight: {
-      explanation: {
-        en: 'Helps families address multigenerational trauma, acculturation stress, and adolescent depression with therapists who share the community’s cultural background.',
-        es: 'Ayuda a las familias a tratar estrés migratorio y retos emocionales con psicólogos que comparten la cultura y el idioma.'
-      },
-      confidenceRating: 94,
-      sourceOrganization: {
-        en: 'Santa Clara County Behavioral Health Services Network',
-        es: 'Red de Salud Conductual del Condado de Santa Clara'
-      },
-      simulatedVerificationDate: 'October 2026',
-      dataSourceLabel: {
-        en: 'Community Behavioral Health Clinic Certification',
-        es: 'Certificación de Clínica de Salud Conductual'
-      },
-      documentsNeeded: [
-        { en: 'Medi-Cal benefits card (if enrolled)', es: 'Tarjeta de Medi-Cal (si cuenta con ella)' },
-        { en: 'Or proof of household income (pay stub or simple affidavit for sliding scale fee of $0-$15)', es: 'O comprobante de ingresos (talón de cheque o carta simple para tarifa de $0-$15)' }
-      ],
-      actionItems: [
-        {
-          id: 'mental-act-5',
-          title: { en: 'Request a bilingual phone intake', es: 'Solicitar registro telefónico bilingüe' },
-          description: { en: 'Intake coordinator assesses needs in your preferred language and matches you with a therapist.', es: 'Un coordinador evalúa sus necesidades en español y le asigna un terapeuta compatible.' },
-          estimatedMinutes: 20
-        }
-      ],
-      accessibilityNotes: {
-        en: 'ADA accessible parking directly in front of the building entrance.',
-        es: 'Estacionamiento accesible ADA justo frente a la entrada del edificio.'
-      }
+      explanation: { en: 'Ask what services are available for your age, needs and preferred language.', es: 'Pregunta qué servicios hay para tu edad, tus necesidades y tu idioma preferido.' },
+      sourceOrganization: { en: 'Alum Rock Counseling Center', es: 'Alum Rock Counseling Center' },
+      sourceUrl: 'https://alumrockcc.org/contact/',
+      dataSourceLabel: { en: 'Clinic address and phone number', es: 'Dirección y teléfono de la clínica' },
+      documentsNeeded: [{ en: 'Ask what to bring when you schedule a visit.', es: 'Pregunta qué llevar al programar la cita.' }],
+      actionItems: [{
+        id: 'mental-act-5',
+        title: { en: 'Call the counseling center', es: 'Llama al centro de consejería' },
+        description: { en: 'Ask whether your plan is accepted, how to request an appointment and what to bring.', es: 'Pregunta si aceptan tu plan, cómo pedir una cita y qué debes llevar.' }
+      }],
+      accessibilityNotes: { en: 'Ask about building access, parking or accommodations you need.', es: 'Pregunta por el acceso al edificio, el estacionamiento o las adaptaciones que necesites.' }
     },
     contactSimulated: {
-      phone: '(408) 555-0199 (Simulated)',
-      intakeMethod: { en: 'Phone intake screening with Spanish coordinator', es: 'Evaluación telefónica en español' },
-      websiteDomainSimulated: 'alumrockcounseling-demo.local'
+      phone: '408-294-0500',
+      intakeMethod: { en: 'Call the center', es: 'Llama al centro' },
+      websiteDomainSimulated: 'alumrockcc.org/contact/'
     }
   },
   {
@@ -626,7 +588,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'A safe, non-medicalized conversation space where elders share memories, overcome grief, and build lasting friendships in their native language.',
         es: 'Un espacio de conversación seguro y cálido donde los abuelos comparten recuerdos, superan el duelo y hacen nuevas amistades en su idioma.'
       },
-      confidenceRating: 93,
       sourceOrganization: {
         en: 'San Mateo County Mental Health Collaborative',
         es: 'Colaborativa de Salud Mental de San Mateo'
@@ -688,7 +649,7 @@ export const demonstrationResources: DemonstrationResource[] = [
       en: 'Hours and appointment options vary; confirm current details with NOVAworks.',
       es: 'Los horarios y opciones de citas varían; confirma los detalles actuales con NOVAworks.'
     },
-    costType: 'Free',
+    costType: 'Ask about training costs',
     languagesSupported: ['Confirm with provider'],
     eligibilityHighlight: {
       en: 'Service and training eligibility vary; ask NOVAworks about your circumstances.',
@@ -700,7 +661,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'This is an official information source, not a guarantee of course availability, funding, eligibility, or outcomes.',
         es: 'Esta es una fuente oficial de información, no una garantía de disponibilidad de cursos, fondos, elegibilidad o resultados.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://novaworks.org/career-seekers/training/',
       sourceOrganization: {
         en: 'NOVAworks',
         es: 'NOVAworks'
@@ -786,7 +747,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Ideal for older workers and career shifters needing foundational software confidence before entering specialized technical certifications.',
         es: 'Ideal para personas mayores y trabajadores que desean seguridad en el uso de computadoras antes de certificaciones técnicas avanzadas.'
       },
-      confidenceRating: 95,
       sourceOrganization: {
         en: 'California Adult Education Program (CAEP) Directory',
         es: 'Directorio del Programa de Educación para Adultos de California'
@@ -858,7 +818,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Official application and campus program information can help you compare options. This resource does not guarantee aid, admission, or a transfer outcome.',
         es: 'La información oficial de solicitudes y programas del campus puede ayudarte a comparar opciones. Este recurso no garantiza ayuda, admisión ni resultados de transferencia.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://www.csac.ca.gov/',
       sourceOrganization: {
         en: 'California Student Aid Commission',
         es: 'Comisión de Ayuda Estudiantil de California'
@@ -944,7 +904,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Bridges young talent from non-traditional backgrounds directly into corporate tech roles with corporate mentor pairings and professional wardrobe stipends.',
         es: 'Conecta talento joven con trayectorias no tradicionales a empleos corporativos en tecnología, ofreciendo mentores y apoyos.'
       },
-      confidenceRating: 96,
       sourceOrganization: {
         en: 'Workforce Opportunity Benchmarks 2026',
         es: 'Indicadores de Oportunidades Laborales 2026'
@@ -1019,7 +978,7 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'This county resource page can help identify meal programs. It does not confirm a specific site’s current menu, hours, or availability.',
         es: 'Esta página del condado puede ayudar a encontrar programas de comidas. No confirma el menú, los horarios ni la disponibilidad actual de un lugar específico.'
       },
-      confidenceRating: 100,
+      sourceUrl: 'https://www.smcgov.org/hsa/food-resources',
       sourceOrganization: {
         en: 'San Mateo County',
         es: 'Condado de San Mateo'
@@ -1066,81 +1025,37 @@ export const demonstrationResources: DemonstrationResource[] = [
   {
     id: 'res-comm-2',
     categoryId: 'community',
-    title: {
-      en: 'Mountain View Teen Center & First-Gen Youth Empowerment Hub',
-      es: 'Centro Juvenil de Mountain View y Espacio de Empoderamiento Estudiantil'
-    },
-    organization: {
-      en: 'City of Mountain View Community Services (Demonstration)',
-      es: 'Servicios Comunitarios de la Ciudad de Mountain View (Demostración)'
-    },
-    description: {
-      en: 'A state-of-the-art after-school community hub for middle and high school students featuring homework tutoring, free snacks, high-speed Wi-Fi, college essay workshops, and recreational esports.',
-      es: 'Un centro comunitario de vanguardia para estudiantes de secundaria y preparatoria con asesoría de tareas, refrigerios gratis, internet rápido, talleres universitarios y recreación.'
-    },
+    title: { en: 'The View Teen Center', es: 'The View Teen Center' },
+    organization: { en: 'City of Mountain View', es: 'Ciudad de Mountain View' },
+    description: { en: 'Explore teen activities on the city calendar and check how to register.', es: 'Consulta las actividades para adolescentes en el calendario de la ciudad y cómo inscribirte.' },
     location: {
       city: 'Mountain View',
       county: 'Santa Clara County',
-      transitNote: {
-        en: 'Next to Mountain View High School; 5-minute walk from El Camino Real & Castro St VTA stops',
-        es: 'Junto a Mountain View High School; a 5 minutos a pie de paradas de autobús en El Camino y Castro'
-      },
-      addressSimulated: '263 Escuela Ave, Mountain View, CA 94040 (Simulated)'
+      transitNote: { en: 'Plan your route to the center before visiting.', es: 'Planea tu ruta al centro antes de ir.' },
+      addressSimulated: '263 Escuela Ave, Mountain View, CA 94040'
     },
-    schedule: {
-      en: 'Monday – Friday: 2:30 PM – 7:00 PM; Saturdays 12:00 PM – 5:00 PM',
-      es: 'Lunes a viernes: 2:30 PM – 7:00 PM; Sábados 12:00 PM – 5:00 PM'
-    },
+    schedule: { en: 'Check the city calendar for hours and activities.', es: 'Consulta el calendario de la ciudad para ver horarios y actividades.' },
     costType: 'Free',
-    languagesSupported: ['English', 'Español'],
-    eligibilityHighlight: {
-      en: 'Youth in grades 6-12 residing or attending school in Mountain View, Los Altos, or Sunnyvale.',
-      es: 'Jóvenes de 6º a 12º grado que vivan o estudien en Mountain View, Los Altos o Sunnyvale.'
-    },
-    noIdRequired: true,
-    confidential: true,
-    tags: ['Grades 6-12', 'Free Wi-Fi & Snacks', 'FAFSA & Essay Clinics', 'No Fees'],
+    languagesSupported: [],
+    eligibilityHighlight: { en: 'The center serves Mountain View and Los Altos teens in grades 6–12. Ask the center about membership.', es: 'El centro atiende a adolescentes de Mountain View y Los Altos de los grados 6 a 12. Pregunta cómo inscribirte.' },
+    tags: ['Grades 6–12', 'Recreation'],
     nextStepInsight: {
-      explanation: {
-        en: 'Provides safe, supervised spaces for adolescents whose working parents are on late shifts, combining homework support with social friendships and first-gen college clinics.',
-        es: 'Ofrece un espacio seguro y supervisado para jóvenes cuyos padres trabajan hasta tarde, combinando apoyo escolar con nuevas amistades.'
-      },
-      confidenceRating: 97,
-      sourceOrganization: {
-        en: 'Silicon Valley Youth Recreation Alliance',
-        es: 'Alianza de Recreación Juvenil de Silicon Valley'
-      },
-      simulatedVerificationDate: 'October 2026',
-      dataSourceLabel: {
-        en: 'Municipal Youth Services Directory',
-        es: 'Directorio Municipal de Servicios para la Juventud'
-      },
-      documentsNeeded: [
-        { en: 'Free student registration card completed by student upon first entry', es: 'Tarjeta de registro gratuita llenada por el estudiante en su primera visita' }
-      ],
-      actionItems: [
-        {
-          id: 'comm-act-4',
-          title: { en: 'Drop in after school bell (free fruit and snack bar)', es: 'Llegar después del horario escolar (barra libre de fruta y bocadillos)' },
-          description: { en: 'Pick up your Teen Center keycard from the front desk.', es: 'Recoja su credencial del centro juvenil en recepción.' },
-          estimatedMinutes: 5
-        },
-        {
-          id: 'comm-act-5',
-          title: { en: 'Reserve a Saturday 1-on-1 college & financial aid review desk', es: 'Reservar mesa de revisión universitaria los sábados' },
-          description: { en: 'College mentors review financial aid line items and scholarship essays.', es: 'Mentores universitarios revisan formularios de ayuda y ensayos de becas.' },
-          estimatedMinutes: 30
-        }
-      ],
-      accessibilityNotes: {
-        en: 'ADA accessible restrooms, elevator access to computer mezzanine, sensory quiet corner.',
-        es: 'Baños accesibles ADA, elevador al área de cómputo y rincón silencioso.'
-      }
+      explanation: { en: 'Check which activities are available when you plan to visit.', es: 'Consulta qué actividades habrá cuando planees visitar el centro.' },
+      sourceOrganization: { en: 'City of Mountain View', es: 'Ciudad de Mountain View' },
+      sourceUrl: 'https://www.mountainview.gov/our-city/departments/community-services/recreation/youth-teens/teen-programs/the-view-teen-center',
+      dataSourceLabel: { en: 'City teen center page and calendar', es: 'Página del centro juvenil y calendario municipal' },
+      documentsNeeded: [{ en: 'Ask how to register before your first visit.', es: 'Pregunta cómo inscribirte antes de tu primera visita.' }],
+      actionItems: [{
+        id: 'comm-act-4',
+        title: { en: 'Check the center calendar', es: 'Consulta el calendario del centro' },
+        description: { en: 'Choose an activity and ask whether you need to sign up.', es: 'Elige una actividad y pregunta si debes inscribirte.' }
+      }],
+      accessibilityNotes: { en: 'Contact the center about accommodations for your visit.', es: 'Consulta al centro sobre las adaptaciones que necesites para tu visita.' }
     },
     contactSimulated: {
-      phone: '(650) 555-MVTEEN (Simulated)',
-      intakeMethod: { en: 'Drop-in with student card or simple form', es: 'Llegada libre con credencial o formato simple' },
-      websiteDomainSimulated: 'mvteencenter-demo.local'
+      phone: '650-903-6333',
+      intakeMethod: { en: 'Call the center', es: 'Llama al centro' },
+      websiteDomainSimulated: 'www.mountainview.gov/TheViewTeenCenter'
     }
   },
   {
@@ -1185,7 +1100,6 @@ export const demonstrationResources: DemonstrationResource[] = [
         en: 'Empowers older residents to master everyday technology (like telehealth video visits and public transit apps) in a patient, Spanish-first environment.',
         es: 'Capacita a los adultos mayores en el uso de tecnología cotidiana (citas médicas por video y apps de transporte) con paciencia y en español.'
       },
-      confidenceRating: 95,
       sourceOrganization: {
         en: 'San Mateo County Digital Inclusion Initiative',
         es: 'Iniciativa de Inclusión Digital del Condado de San Mateo'

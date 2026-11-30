@@ -34,7 +34,7 @@ export const programFollowUpAnswers: ScriptedAnswer[] = [
         {
           id: 'food-address-save',
           kind: 'save-plan',
-          label: { en: 'Save pantry to my plan', es: 'Guardar despensa en mi plan' },
+          label: { en: 'Save the Second Harvest food locator', es: 'Guardar el buscador de alimentos de Second Harvest' },
           resourceId: 'res-food-1'
         },
         {
@@ -131,7 +131,7 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
         {
           id: 'food-roleplay-save',
           kind: 'save-plan',
-          label: { en: 'Save pantry to my plan', es: 'Guardar despensa en mi plan' },
+          label: { en: 'Save the Second Harvest food locator', es: 'Guardar el buscador de alimentos de Second Harvest' },
           resourceId: 'res-food-1'
         },
         {
@@ -320,19 +320,17 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       { en: 'Cost & financial aid', es: 'Costo y ayuda financiera' }
     ],
     nextStep: {
-      title: { en: 'Check the college office’s current help options', es: 'Revisa las opciones actuales de ayuda del colegio' },
+      title: { en: 'Contact your college’s financial aid office about one-on-one help', es: 'Pregunta en la oficina de ayuda financiera de tu colegio por la atención individual' },
       detail: {
-        en: 'Use the official campus page to confirm whether appointments or drop-in help are currently available.',
-        es: 'Usa la página oficial del campus para confirmar si actualmente hay citas o atención sin cita.'
+        en: 'Ask how to meet with an adviser and what to bring. Cash for College workshops also offer free help with FAFSA or CADAA.',
+        es: 'Pregunta cómo reunirte con un asesor y qué llevar. Los talleres Cash for College también ofrecen ayuda gratuita con la FAFSA o la CADAA.'
       },
-      actions: [
-        {
-          id: 'college-campus-save',
-          kind: 'save-plan',
-          label: { en: 'Save student support to my plan', es: 'Guardar apoyo estudiantil en mi plan' },
-          resourceId: 'res-comm-2'
-        }
-      ]
+      actions: [{
+        id: 'college-campus-workshop',
+        kind: 'open-link',
+        label: { en: 'Find a Cash for College workshop', es: 'Busca un taller Cash for College' },
+        url: 'https://cash4college.csac.ca.gov/'
+      }]
     },
     resourceIds: [],
     followUpIds: ['ans-college-promise-requirements', 'ans-college-fafsa-vs-cadaa']

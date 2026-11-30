@@ -217,7 +217,7 @@
             },
             {
               "label": "Go to a free Cash for College workshop for hands-on help",
-              "why": "Trained staff walk families through FAFSA or CADAA line by line; this is the 'assistance' that research shows actually raises completion and enrollment.",
+              "why": "Cash for College offers free help completing the FAFSA or CADAA. Check the workshop listing for its format and languages.",
               "who": "CSAC Cash for College (in person and webinars)",
               "area": "California; local sites in Alameda and Santa Clara counties",
               "contact": "cash4college.csac.ca.gov; webinars at csac.ca.gov/c4c",
@@ -448,27 +448,13 @@
           "id": "a",
           "stage": "Laid off (intake)",
           "keep_in_mind": [
-            "Ask city before anything else: NOVAworks (Sunnyvale) and work2future (San José) are the two America's Job Centers in Santa Clara County and serve different areas.",
+            "NOVAworks serves Milpitas. Ask a career adviser which training programs are accepting applicants.",
             "For a training extension, contact EDD before your 16th week of benefit payments. If your claim awards fewer than 16 weeks, contact EDD before the balance reaches zero.",
             "EDD pays no tuition, fees, books, or transportation; funding comes from the job centers, financial aid, or employer programs."
           ],
           "options": [
             {
-              "label": "Attend a work2future orientation (San José / Gilroy)",
-              "why": "Required first step for WIOA-funded training; a layoff letter or UI documents count as eligibility proof. Access to 150+ certificate programs through training partners.",
-              "who": "work2future (City of San José)",
-              "area": "San José, Gilroy, south Santa Clara County",
-              "contact": "408-794-1101; work2future.org/jobseekers",
-              "deadline": "Orientations scheduled regularly (check site)",
-              "cost": "Free",
-              "language": "unknown",
-              "prepare": "Layoff letter or EDD documents, ID, work authorization, résumé",
-              "source": "https://www.work2future.org/jobseekers/",
-              "source2": "https://www.work2future.org/skills/",
-              "source2Label": {"en": "Explore work2future skills training", "es": "Explorar la capacitación de work2future"}
-            },
-            {
-              "label": "Register with NOVAworks (Sunnyvale) if you live in north county",
+              "label": "Ask NOVAworks about training for Milpitas residents",
               "why": "Offers assessment, career coaching, a training plan, and a limited number of training scholarships from the state Eligible Training Provider List; walks claimants through the CTB request.",
               "who": "NOVAworks Job Center",
               "area": "Sunnyvale and north Santa Clara County; San Mateo County",
@@ -488,7 +474,7 @@
           "keep_in_mind": [
             "With CTB approval you keep collecting benefits while in approved training and are exempt from looking for or accepting work.",
             "For a training extension, contact EDD before your 16th week of benefit payments. If your claim awards fewer than 16 weeks, contact EDD before the balance reaches zero.",
-            "Self-arranged training must be full time (about 20 hours a week or 12 units), from an accredited or approved provider, in an in-demand field, and finishable in 24 months. Online training can qualify."
+            "Self-arranged training must be full time (about 20 hours a week or 12 units), from an accredited or approved provider, in an in-demand field, and completable in a reasonable time, generally within two years. Online training can qualify."
           ],
           "options": [
             {
@@ -496,7 +482,7 @@
               "why": "Starts the training-extension eligibility; you can do it through UI Online under School or Training → California Training Benefits, by phone, or at an AJCC.",
               "who": "EDD Unemployment Insurance",
               "area": "California",
-              "contact": "myEDD / UI Online; Tele-Cert 1-866-333-4606; or your AJCC",
+              "contact": "myEDD / UI Online",
               "deadline": "Before the 16th week of benefit payments (or before a short claim hits zero)",
               "cost": "Free",
               "language": "English, Spanish (phone)",
@@ -555,8 +541,8 @@
               "source2Label": {"en": "Explore NOVAworks training resources", "es": "Explorar los recursos de capacitación de NOVAworks"}
             },
             {
-              "label": "Use free online certificate tracks offered through NOVAworks",
-              "why": "NOVAworks lists IBM SkillsBuild and LinkedIn Learning access for career seekers; useful for a technology certificate while a funded program is arranged.",
+              "label": "Ask NOVAworks about online training access",
+              "why": "Ask a NOVAworks adviser how to register for free IBM SkillsBuild access and whether a free LinkedIn Learning license is available.",
               "who": "NOVAworks",
               "area": "NOVAworks service area",
               "contact": "novaworks.org/career-seekers/training",
