@@ -163,7 +163,7 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       {
         label: { en: 'EDD — California Training Benefits', es: 'EDD — Beneficios de Capacitación de California' },
         source: { en: 'California Employment Development Department', es: 'Departamento de Desarrollo del Empleo de California' },
-        url: 'https://edd.ca.gov/en/unemployment/california_training_benefits/'
+        url: 'https://edd.ca.gov/en/unemployment/California_Training_Benefits/'
       },
       {
         label: { en: 'EDD unemployment claims', es: 'Solicitudes de desempleo del EDD' },
@@ -182,7 +182,7 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
           id: 'work-edd-link',
           kind: 'open-link',
           label: { en: 'Open EDD training benefits page', es: 'Abrir la página de beneficios de capacitación' },
-          url: 'https://edd.ca.gov/en/unemployment/california_training_benefits/'
+          url: 'https://edd.ca.gov/en/unemployment/California_Training_Benefits/'
         },
         {
           id: 'work-edd-save',
