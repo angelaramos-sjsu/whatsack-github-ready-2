@@ -2231,15 +2231,15 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "es": "¿Debo seguir buscando trabajo mientras estudio?"
     },
     "answer": {
-      "en": "If EDD approves you for California Training Benefits (CTB), you do not have to look for work, be available for work, or accept a job during the approved training period. You still need to certify for unemployment benefits. Without CTB approval, follow the usual work-search and availability requirements for your claim.",
-      "es": "Si el EDD aprueba su participación en los Beneficios de Capacitación de California (CTB), no tiene que buscar trabajo, estar disponible para trabajar ni aceptar un empleo durante el período de capacitación aprobado. Debe seguir certificando su elegibilidad para recibir beneficios de desempleo. Sin la aprobación del EDD para CTB, siga los requisitos habituales de búsqueda de empleo y disponibilidad que correspondan a su caso."
+      "en": "If EDD approves you for California Training Benefits (CTB), you do not have to look for work, be available for work, or accept a job during the approved training period. You still need to certify for unemployment benefits. Without CTB approval, follow the usual work-search and availability requirements for your claim.\n\nUnder Official resources, **California Training Benefits** explains who qualifies and which work requirements EDD waives. **How to report school or training** shows how to notify EDD when your classes or training start.",
+      "es": "Si el EDD aprueba su participación en los Beneficios de Capacitación de California (CTB), no tiene que buscar trabajo, estar disponible para trabajar ni aceptar un empleo durante el período de capacitación aprobado. Debe seguir certificando su elegibilidad para recibir beneficios de desempleo. Sin la aprobación del EDD para CTB, siga los requisitos habituales de búsqueda de empleo y disponibilidad que correspondan a su caso.\n\nEn Recursos oficiales, **Beneficios de Capacitación de California** explica quién reúne los requisitos y qué obligaciones laborales exime el EDD. **Cómo informar al EDD que empezó a estudiar o a capacitarse** indica cómo avisar al EDD cuando comiencen sus clases o su capacitación."
     },
     "context": [],
     "links": [
       {
         "label": {
           "en": "California Training Benefits",
-          "es": "California Training Benefits"
+          "es": "Beneficios de Capacitación de California"
         },
         "source": {
           "en": "California EDD",
@@ -2250,7 +2250,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       {
         "label": {
           "en": "How to report school or training",
-          "es": "How to report school or training"
+          "es": "Cómo informar al EDD que empezó a estudiar o a capacitarse"
         },
         "source": {
           "en": "California EDD",
