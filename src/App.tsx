@@ -17,7 +17,6 @@ import { HeroConversationalSearch } from './components/HeroConversationalSearch'
 import { IntroductionForm } from './components/IntroductionForm';
 import { CommunityDirectory } from './components/CommunityDirectory';
 import { NextStepInsightsModal } from './components/NextStepInsightsModal';
-import { SimulatedExtensionSidebar } from './components/SimulatedExtensionSidebar';
 import { VoiceAssistantModal } from './components/VoiceAssistantModal';
 import { SavedResourcesDrawer } from './components/SavedResourcesDrawer';
 import { AILLMConsole } from './components/AILLMConsole';
@@ -34,7 +33,7 @@ import type { CompanionState } from './components/ExtensionSidebar';
 
 export function App() {
   const [currentLanguage, setCurrentLanguage] = useState<Language>('en');
-  const [activeView, setActiveView] = useState<'home' | 'copilot' | 'extension' | 'resources' | 'about'>('home');
+  const [activeView, setActiveView] = useState<'home' | 'copilot' | 'resources' | 'about'>('home');
   // A question submitted from the homepage opens the copilot already answered.
   const [copilotQuestion, setCopilotQuestion] = useState<{ text: string; key: number } | null>(null);
   const [showSproutGreeting, setShowSproutGreeting] = useState(true);
@@ -92,7 +91,6 @@ export function App() {
 
   // After a page change, read the destination heading before its controls.
   useEffect(() => {
-    if (activeView === 'extension') return;
     const destination = activeView === 'resources' ? 'directory-page-heading'
       : activeView === 'about' ? 'about-heading'
       : activeView === 'home' ? 'hero-title' : 'main-content';
@@ -284,7 +282,6 @@ export function App() {
         onOpenCategory={openCategory}
       />
 
-      {/* Main View Switching: Home Platform vs AI LLM Copilot vs Browser Extension */}
       {activeView === 'copilot' ? (
         <AILLMConsole
           currentLanguage={currentLanguage}
@@ -301,12 +298,6 @@ export function App() {
           onOpenInsights={(res) => setSelectedResourceForInsights(res)}
           onOpenIntroductionForm={(source) => openIntroductionForm(source ?? 'assistant-chip')}
           initialQuestion={copilotQuestion}
-        />
-      ) : activeView === 'extension' ? (
-        <SimulatedExtensionSidebar
-          currentLanguage={currentLanguage}
-          onClose={() => setActiveView('home')}
-          onNavigateHome={() => setActiveView('home')}
         />
       ) : activeView === 'about' ? (
         <main id="main-content" tabIndex={-1} className="flex-1 qc-shell qc-page" aria-labelledby="about-heading">
@@ -541,13 +532,12 @@ export function App() {
           savedCount={savedResourceIds.length + savedDirectoryIds.length + savedScriptedSteps.length}
           onOpenSaved={() => setIsSavedDrawerOpen(true)}
           onOpenCopilot={() => setActiveView('copilot')}
-          onOpenExtensionDemo={() => setActiveView('extension')}
           onNavigateHome={() => setActiveView('home')}
         />
       )}
 
       {/* Footer */}
-      {activeView !== 'extension' && activeView !== 'copilot' && (
+      {activeView !== 'copilot' && (
         <Footer
           currentLanguage={currentLanguage}
           onOpenDisclaimer={() => setIsDisclaimerOpen(true)}

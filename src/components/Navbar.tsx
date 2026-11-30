@@ -17,8 +17,8 @@ interface NavbarProps {
   onToggleHighContrast: () => void;
   textSize: 'normal' | 'large' | 'xlarge';
   onCycleTextSize: () => void;
-  activeView: 'home' | 'copilot' | 'extension' | 'resources' | 'about';
-  setActiveView: (view: 'home' | 'copilot' | 'extension' | 'resources' | 'about') => void;
+  activeView: 'home' | 'copilot' | 'resources' | 'about';
+  setActiveView: (view: 'home' | 'copilot' | 'resources' | 'about') => void;
   onOpenCategory: (category: DirectoryCategoryId) => void;
 }
 

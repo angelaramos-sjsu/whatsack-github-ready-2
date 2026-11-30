@@ -8,7 +8,6 @@ import {
   Home,
   Layers,
   Minimize2,
-  PanelRight,
   Sparkles,
   X
 } from 'lucide-react';
@@ -39,7 +38,6 @@ interface ExtensionSidebarProps {
   savedCount: number;
   onOpenSaved: () => void;
   onOpenCopilot: () => void;
-  onOpenExtensionDemo: () => void;
   onNavigateHome: () => void;
 }
 
@@ -70,7 +68,6 @@ export const ExtensionSidebar: React.FC<ExtensionSidebarProps> = ({
   savedCount,
   onOpenSaved,
   onOpenCopilot,
-  onOpenExtensionDemo,
   onNavigateHome
 }) => {
   const t = translations[currentLanguage];
@@ -316,17 +313,7 @@ export const ExtensionSidebar: React.FC<ExtensionSidebarProps> = ({
                   }}
                 >
                   <Sparkles aria-hidden="true" />
-                  <span>{copy.askCopilot}</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    onOpenExtensionDemo();
-                    closeIfCompact();
-                  }}
-                >
-                  <PanelRight aria-hidden="true" />
-                  <span>{copy.openDemo}</span>
+                  <span>{copy.askSackie}</span>
                 </button>
               </div>
             </div>
