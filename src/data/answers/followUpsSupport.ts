@@ -567,20 +567,8 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
       es: '"Llamo del Este de San José y necesito despensa para mis hijos"'
     },
     answer: {
-      en: `**[Elena, Intake Specialist]**
-
-*"Thank you — East San Jose, and groceries for your children. That is exactly what our Saturday pantry is for. Let me ask three quick things so I can prepare your bag.*
-
-*First, how many people are in your household? Second, are there any food allergies I should write down? Third, can you come Saturday between 9 and 1, or do you need a weekday option?"*
-
-Try answering in your own words — or ask me what to do if Saturday does not work.`,
-      es: `**[Elena, Especialista de Registro]**
-
-*"Gracias: Este de San José y despensa para sus hijos. Eso es precisamente para lo que sirve nuestra despensa del sábado. Permítame tres preguntas rápidas para preparar su bolsa.*
-
-*Primero, ¿cuántas personas hay en su hogar? Segundo, ¿alguna alergia alimentaria que deba anotar? Tercero, ¿puede venir el sábado entre 9 y 1, o necesita una opción entre semana?"*
-
-Intenta responder con tus propias palabras o pregúntame qué hacer si el sábado no te funciona.`
+      en: "In this practice call, you could say: “I’m looking for groceries for my children in East San Jose. When is your next distribution, and what should I bring?” If the time doesn’t work for you, ask whether another location or pickup day is available. Confirm the details with the pantry before you travel.",
+      es: "En esta llamada de práctica podrías decir: «Busco alimentos para mis hijos en el este de San José. ¿Cuándo será la próxima distribución y qué debo llevar?». Si no puedes ir a esa hora, pregunta si hay otro lugar o día. Confirma los detalles antes de salir."
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
@@ -594,10 +582,10 @@ Intenta responder con tus propias palabras o pregúntame qué hacer si el sábad
       }
     ],
     nextStep: {
-      title: { en: 'Save the pantry you just rehearsed for', es: 'Guarda la despensa que acabas de ensayar' },
+      title: { en: 'Check a pantry’s current information', es: 'Consulta la información actual de la despensa' },
       detail: {
-        en: 'With the address in your plan, the practice call turns into a real visit.',
-        es: 'Con la dirección en tu plan, la llamada de práctica se convierte en una visita real.'
+        en: 'Confirm the location and hours before visiting.',
+        es: 'Confirma la ubicación y el horario antes de ir.'
       },
       actions: [
         {
@@ -625,20 +613,8 @@ Intenta responder con tus propias palabras o pregúntame qué hacer si el sábad
       es: '"Me despidieron de mi trabajo en Milpitas y busco estudiar computación"'
     },
     answer: {
-      en: `**[Elena, Intake Specialist]**
-
-*"I am sorry about the layoff — that happens to many people here, and calling was the right step. Milpitas puts you close to our workforce programs.*
-
-*Can I ask two things: when was your last day of work, and are you already receiving unemployment benefits? That tells me whether we can connect your training to California Training Benefits so your weekly check continues while you study."*
-
-Answer however feels natural — there is no wrong way to practice.`,
-      es: `**[Elena, Especialista de Registro]**
-
-*"Siento mucho el despido: le pasa a mucha gente aquí y llamar fue el paso correcto. Milpitas está cerca de nuestros programas de empleo.*
-
-*¿Puedo preguntarle dos cosas: cuándo fue su último día de trabajo y si ya recibe beneficios de desempleo? Eso me dice si podemos vincular su capacitación con California Training Benefits para que su cheque semanal continúe mientras estudia."*
-
-Responde como te salga natural: no hay forma incorrecta de practicar.`
+      en: "For a practice call to a workforce center, try: “I’m looking for computer training in Milpitas. Which courses are accepting students, what do they cost, and how do I apply?” If you receive unemployment benefits, ask EDD how to report training and whether it qualifies for California Training Benefits. EDD decides your claim.",
+      es: "Para practicar una llamada a un centro de empleo, puedes decir: «Busco capacitación en computación en Milpitas. ¿Qué cursos aceptan estudiantes, cuánto cuestan y cómo me inscribo?». Si recibes beneficios de desempleo, pregunta al EDD cómo informar de la capacitación y si cumple los requisitos de California Training Benefits. El EDD decide sobre tu solicitud."
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
@@ -658,8 +634,8 @@ Responde como te salga natural: no hay forma incorrecta de practicar.`
     nextStep: {
       title: { en: 'Save the retraining program to your plan', es: 'Guarda el programa de capacitación en tu plan' },
       detail: {
-        en: 'The practice call becomes a real application once you have the program details saved.',
-        es: 'La llamada de práctica se convierte en solicitud real cuando guardas los datos del programa.'
+        en: 'Ask the provider which application steps to complete.',
+        es: 'Pregunta al proveedor qué pasos debes seguir para solicitar la capacitación.'
       },
       actions: [
         {
@@ -687,20 +663,8 @@ Responde como te salga natural: no hay forma incorrecta de practicar.`
       es: '"Estoy nervioso y no sé por dónde empezar"'
     },
     answer: {
-      en: `**[Elena, Intake Specialist]**
-
-*"Thank you for telling me that — it is a very common feeling, and nothing about this call is a test. You do not need documents or the right words today.*
-
-*Let's start with one easy question: what is the main thing you need this week — food, someone to talk to, or help with work? We can take the next step from there, at your pace."*
-
-That pause is the technique: name the feeling, remove the pressure, ask one small question.`,
-      es: `**[Elena, Especialista de Registro]**
-
-*"Gracias por decírmelo: es una sensación muy común y nada de esta llamada es un examen. Hoy no necesita documentos ni las palabras perfectas.*
-
-*Empecemos con una pregunta sencilla: ¿qué es lo más importante que necesita esta semana: alimentos, alguien con quien hablar o ayuda con el trabajo? De ahí damos el siguiente paso, a su ritmo."*
-
-Esa pausa es la técnica: nombrar la emoción, quitar la presión y hacer una pregunta pequeña.`
+      en: "For this fictional practice call, start with one sentence: “I’m nervous and I’m not sure where to start. Can you help me find the right person?” Choose a follow-up below to rehearse. You can use made-up details.",
+      es: "Para esta llamada ficticia, empieza con una frase: «Me siento nervioso y no sé por dónde empezar. ¿Puede ayudarme a encontrar a la persona indicada?». Elige una pregunta para practicar. Puedes usar datos inventados."
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },

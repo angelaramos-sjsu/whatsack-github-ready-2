@@ -1150,8 +1150,8 @@ export const fafsaBasicsAnswers: ScriptedAnswer[] = [
       "es": "¿Qué pasa después de enviar la solicitud California Dream Act?"
     },
     "answer": {
-      "en": "After submitting **CADAA**, review the **confirmation page** for errors or missing details. CSAC explains that you will receive a **nine-digit Dream ID** by email; follow its instructions to access **WebGrants 4 Students** and review eligibility updates, California aid status, and pending tasks. The colleges listed on CADAA receive your application information and may request additional documents. Check your college portal too—submission **does not guarantee an award**.",
-      "es": "Después de enviar la **CADAA**, revisa la **página de confirmación** para detectar errores. CSAC indica que recibirás por correo un **Dream ID de nueve dígitos**; sigue sus instrucciones para entrar a **WebGrants 4 Students** y revisar el estado de la ayuda y tareas pendientes. Las instituciones incluidas reciben información de tu solicitud y pueden pedir documentos. Revisa también el portal de la institución: el envío **no garantiza ayuda**."
+      "en": "Save your CADAA confirmation and watch for instructions from the California Student Aid Commission. Sign in to WebGrants 4 Students with your CADAA username and password to check your state aid status and pending tasks. Check each college’s financial aid portal for document requests and award updates.",
+      "es": "Guarda la confirmación de tu CADAA y revisa las instrucciones de la Comisión de Ayuda Estudiantil de California. Entra a WebGrants 4 Students con tu usuario y contraseña de CADAA para consultar el estado de la ayuda estatal y las tareas pendientes. Revisa el portal de cada institución para ver si pide documentos o ha actualizado tu oferta de ayuda."
     },
     "context": [
       {
@@ -1178,8 +1178,8 @@ export const fafsaBasicsAnswers: ScriptedAnswer[] = [
         "es": "Tu siguiente paso"
       },
       "detail": {
-        "en": "Check your confirmation, Dream ID email, WG4S status, and college aid portal.",
-        "es": "Revisa la confirmación, correo de Dream ID, WG4S y el portal institucional."
+        "en": "Save your confirmation and check WebGrants and your college portal.",
+        "es": "Guarda la confirmación y revisa WebGrants y el portal de tu institución."
       },
       "actions": [
         {

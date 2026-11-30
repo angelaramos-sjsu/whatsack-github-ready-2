@@ -283,6 +283,8 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
       ? getScriptedAnswer(mentalAccessId)
       : mateoAnswerId
       ? getScriptedAnswer(mateoAnswerId)
+      : exactScriptedAnswer && exactScriptedAnswer.id !== 'ans-food-application-clarify'
+      ? exactScriptedAnswer
       : enhancedId
       ? getScriptedAnswer(enhancedId)
       : exactScriptedAnswer

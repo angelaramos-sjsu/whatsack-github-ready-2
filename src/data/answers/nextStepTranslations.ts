@@ -16,7 +16,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Sofia, node a.
     a: {
       keepInMind: [
-        'La solicitud de ayuda financiera va primero: los programas estatales, incluida la exención de cuotas, dependen de la FAFSA o CADAA. Los community colleges recomiendan solicitar ayuda antes de inscribirse.',
+        "Puedes comenzar la solicitud de admisión y consultar por separado la ayuda financiera. Tu colegio también puede ayudarte a solicitar directamente el California College Promise Grant.",
         'California ahora espera que cada estudiante de último año de preparatoria complete la FAFSA o CADAA, a menos que la familia opte por no hacerlo. Pregunte en la oficina de consejería de su escuela cómo completar este paso.',
         'Consulte la lista de ayuda financiera de cada colegio para confirmar el código y las fechas límite del año en que piensa inscribirse.'
       ],
@@ -41,7 +41,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Sofia, node c.
     c: {
       keepInMind: [
-        '“Gratis” significa que se exime la cuota de inscripción de $46 por unidad si califica. Los libros, la comida, la renta y el transporte son gastos aparte y requieren una solicitud FAFSA/CADAA.',
+        "Los libros, la comida, el alquiler y el transporte son gastos separados de la inscripción. Pregunta qué becas y servicios pueden ayudarte con cada gasto.",
         'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).',
         "En otoño de 2024, 136,868 estudiantes de colegios comunitarios de California utilizaron los servicios de un centro de necesidades básicas (California Community Colleges Chancellor’s Office, 2024–25 Basic Needs Centers Report).",
         "Entre los estudiantes inscritos que respondieron a la encuesta, el 46% mencionó la cercanía a casa y el 39% mencionó el costo al elegir dónde estudiar. Podían seleccionar hasta tres motivos (Gallup y Lumina Foundation, 2026, gráfico 8)."
@@ -57,14 +57,14 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     f: {
       keepInMind: [
         'Un Associate Degree for Transfer puede dar prioridad de admisión al sistema CSU, no específicamente a SJSU. SJSU tiene admisión competitiva en todas las especialidades y clasifica a quienes se transfieren por promedio.',
-        'SJSU suma 0.25 al promedio de transferencias “locales” que completan la mayoría de sus unidades en un colegio del condado de Santa Clara o Santa Cruz. Consulte qué colegios se consideran locales al planear dónde completar sus unidades transferibles.',
+        "Consulta la página de admisión por especialidad de SJSU para ver cómo considera los cursos locales en tu especialidad y período de ingreso.",
         'Si le interesa la Garantía de Admisión por Transferencia de la UC (TAG), consulte qué campus y especialidades participan. El TAG y la solicitud regular de la UC tienen plazos distintos.',
         'Cal Grant Transfer Entitlement requiere un promedio de 2.4 en el community college y tener menos de 28 años.'
       ],
       options: [
         { label: 'Elegir pronto una especialidad Associate Degree for Transfer (AA-T/AS-T)', why: 'Con 60 unidades y promedio de 2.0, un ADT puede dar consideración prioritaria en el sistema CSU, entrada como estudiante de tercer año y una ruta para terminar una licenciatura en 60 unidades más. SJSU da consideración prioritaria a quienes tienen ADT en una especialidad similar.' },
         { label: 'Firmar un acuerdo CSU Transfer Success Pathway para elegir un campus y especialidad', why: 'A diferencia del ADT, TSP puede garantizar un lugar en un campus y especialidad específicos de CSU si cumple el acuerdo en tres años. Está disponible para estudiantes nuevos de community college.' },
-        { label: 'Si su meta es SJSU, planear las unidades en un colegio del condado de Santa Clara', why: 'Las reglas de admisión competitiva de SJSU suman 0.25 al promedio si completa la mayoría de las unidades transferibles en Santa Clara o Santa Cruz County.' },
+        { label: 'Consulta los criterios de transferencia de SJSU', why: 'Selecciona el período de ingreso y la especialidad. Revisa cómo se consideran los cursos locales.' },
         { label: 'Presentar UC Transfer Admission Guarantee si su meta es una UC', why: 'Seis campus UC garantizan admisión a estudiantes de community college que cumplen los requisitos de promedio y cursos. Necesita 30 unidades transferibles a UC al presentar la solicitud y 60 para la primavera antes de transferirse.' }
       ]
     },
@@ -141,7 +141,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     a: {
       keepInMind: [
         'Pregunte primero por la ciudad: NOVAworks (Sunnyvale) y work2future (San José) son los dos Centros de Empleo de Estados Unidos en Santa Clara County y atienden zonas distintas.',
-        'Informe pronto que le interesan California Training Benefits; el plazo de 16 semanas empieza con su primer pago de beneficios.',
+        "Para una extensión, avisa al EDD antes de la semana 16 de pagos. Si tu solicitud concede menos de 16 semanas, avisa antes de que el saldo llegue a cero.",
         'EDD no paga matrícula, cuotas, libros ni transporte. El financiamiento puede venir de centros de empleo, ayuda financiera o programas del empleador.'
       ],
       options: [
@@ -153,7 +153,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     b: {
       keepInMind: [
         'Con la aprobación de CTB puede seguir recibiendo beneficios durante una capacitación aprobada y no tiene que buscar ni aceptar trabajo.',
-        'Debe avisar a EDD que le interesa CTB antes de su semana 16 de pagos para que consideren una extensión de capacitación.',
+        "Para una extensión, avisa al EDD antes de la semana 16 de pagos. Si tu solicitud concede menos de 16 semanas, avisa antes de que el saldo llegue a cero.",
         'La capacitación organizada por usted debe ser de tiempo completo (unas 20 horas por semana o 12 unidades), con un proveedor acreditado o aprobado, en un campo con demanda y terminarse en 24 meses. Puede ser en línea.'
       ],
       options: [
@@ -165,7 +165,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Daniel, node c.
     c: {
       keepInMind: [
-        'Si asiste a capacitación WIOA por medio de un centro de empleo, el centro informa su asistencia a EDD y el programa suele estar aprobado de antemano para CTB.',
+        "Informa al EDD la semana en que empieces la capacitación. En programas WIOA, tu asesor laboral también envía la verificación de inscripción. El EDD decide sobre tu solicitud.",
         "Pregunte en la oficina de ayuda financiera qué opciones corresponden al certificado y los cursos que piensa tomar.",
         "Entre quienes habían interrumpido sus estudios, el 47% consideró que la flexibilidad de los cursos era muy importante para volver a estudiar. Otro factor igual de importante para el 47% fue poder terminar pronto (Gallup y Lumina Foundation, 2026, gráfico 7)."
       ],
@@ -191,7 +191,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     e: {
       keepInMind: [
         'Si necesita ayuda para preparar una entrevista, pregunte en su America’s Job Center local si puede practicar con un asesor laboral.',
-        "Pregunte en el centro de empleo cómo planificar la capacitación y cuándo contactar al EDD sobre los Beneficios de Capacitación de California."
+        "Practica un ejemplo en voz alta y pide comentarios sobre lo que hiciste y el resultado."
       ],
       options: [
         { label: 'Reservar una cita con un asesor laboral después de la orientación', why: 'Los asesores revisan si puede calificar, buscan programas financiados y coordinan CTB con EDD. Lleve preguntas sobre duración, horario, costo y empleo.', prepare: 'Currículum, carta de despido y lista de ocupaciones meta del Perfil de Intereses O*NET' },

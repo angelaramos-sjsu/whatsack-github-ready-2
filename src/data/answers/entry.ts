@@ -239,7 +239,7 @@ You can explore local organizations without creating an account or sharing perso
 
 **Important:** WhatSack does not verify live event schedules. Check directly with each organization before visiting. 211 Bay Area can help connect residents with local health and human services; ask for community activities and social-connection options in your city.
 
-**For older adults near Redwood City:** Use the suggested question below to find official county food-resource information and ask providers about current activities, meal options, language access, and transportation.`,
+Use your city or ZIP code to narrow the search to activities nearby.`,
       es: `**¿Busca compañía o actividades para conocer a otras personas?**
 
 Puede explorar organizaciones locales sin crear una cuenta ni compartir datos personales.
@@ -250,7 +250,7 @@ Puede explorar organizaciones locales sin crear una cuenta ni compartir datos pe
 
 **Importante:** WhatSack no verifica los horarios de eventos en vivo. Confirme directamente con cada organización antes de ir. 211 Bay Area puede conectar a residentes con servicios locales de salud y humanos; pregunta por actividades comunitarias y opciones de conexión social en tu ciudad.
 
-**Para adultos mayores cerca de Redwood City:** Use la pregunta sugerida a continuación para encontrar información oficial del condado sobre recursos de alimentos y preguntar a los proveedores sobre actividades, comidas, atención en español y transporte actuales.`
+Usa tu ciudad o código postal para buscar actividades cercanas.`
     },
     context: [
       { en: 'Community activities and social connection', es: 'Actividades comunitarias y conexión social' },
@@ -283,7 +283,7 @@ Puede explorar organizaciones locales sin crear una cuenta ni compartir datos pe
         }
       ]
     },
-    followUpIds: ['ans-senior-cultural-circles']
+    followUpIds: []
   },
   {
     id: 'ans-senior-cultural-circles',
@@ -293,48 +293,19 @@ Puede explorar organizaciones locales sin crear una cuenta ni compartir datos pe
       es: '¿Dónde hay convivencias para adultos mayores en español cerca de Redwood City?'
     },
     answer: {
-      en: `I can't verify a particular Spanish-speaking senior gathering, its schedule, cost, or availability near Redwood City. San Mateo County says adults age 60 and older may qualify for congregate or home-delivered meals; contact the county or local provider to ask what is currently offered, including language access and eligibility. For accessible transit, review SamTrans' official paratransit information; eligibility and service areas apply, so confirm details directly.`,
-      es: `No puedo confirmar una convivencia específica en español, su horario, costo o disponibilidad cerca de Redwood City. El Condado de San Mateo indica que las personas de 60 años o más pueden calificar para comidas en grupo o a domicilio; comunícate con el condado o proveedor local para preguntar qué se ofrece actualmente, incluso atención en español y requisitos. Para transporte accesible, revisa la información oficial de paratransit de SamTrans; aplican requisitos y zonas de servicio, así que confirma los detalles directamente.`
+      en: "Start with the City of Redwood City’s senior center activity listings. Ask the center which gatherings are offered in Spanish and whether you need to register. Confirm the location, time, cost, and accessibility before visiting.",
+      es: "Consulta las actividades del centro para personas mayores de Redwood City. Pregunta qué reuniones se ofrecen en español y si debes inscribirte. Antes de ir, confirma el lugar, horario, costo y accesibilidad."
     },
     context: [
       { en: 'Redwood City & North Fair Oaks', es: 'Redwood City y North Fair Oaks' },
       { en: 'Spanish-speaking', es: 'En español' },
       { en: 'Older adults', es: 'Adultos mayores' }
     ],
-    links: [
-      {
-        label: { en: 'SamTrans Redi-Wheels paratransit', es: 'Transporte Redi-Wheels de SamTrans' },
-        source: { en: 'SamTrans', es: 'SamTrans' },
-        url: 'https://www.samtrans.com/accessibility/paratransit'
-      },
-      {
-        label: { en: 'San Mateo County — Food Resources', es: 'Condado de San Mateo — Recursos de alimentos' },
-        source: { en: 'San Mateo County', es: 'Condado de San Mateo' },
-        url: 'https://www.smcgov.org/hsa/food-resources'
-      }
-    ],
-    nextStep: {
-      title: { en: 'Check official service and transportation information', es: 'Consulte la información oficial de servicios y transporte' },
-      detail: {
-        en: 'Ask the county about current meal programs, eligibility, and language access; confirm transit eligibility and area with SamTrans.',
-        es: 'Pregunta al condado sobre programas de comidas actuales, requisitos y atención en español; confirma con SamTrans la elegibilidad y zona de transporte.'
-      },
-      actions: [
-        {
-          id: 'senior-entry-save',
-          kind: 'save-plan',
-          label: { en: 'Save senior food resources to my plan', es: 'Guardar recursos de alimentos para adultos mayores' },
-          resourceId: 'res-comm-1'
-        },
-        {
-          id: 'senior-entry-site',
-          kind: 'open-link',
-          label: { en: 'Open Redi-Wheels page', es: 'Abrir la página de Redi-Wheels' },
-          url: 'https://www.samtrans.com/accessibility/paratransit'
-        }
-      ]
-    },
-    resourceIds: ['res-food-3'],
+    links: [{
+      label: { en: 'Redwood City senior center activities', es: 'Actividades para personas mayores de Redwood City' },
+      source: { en: 'City of Redwood City', es: 'Ciudad de Redwood City' },
+      url: 'https://www.redwoodcity.org/departments/parks-recreation-and-community-services/seniors'
+    }],
     followUpIds: ['ans-senior-redi-wheels', 'ans-senior-caregiver-companion', 'ans-senior-lunch-menu']
   },
   {
@@ -345,20 +316,8 @@ Puede explorar organizaciones locales sin crear una cuenta ni compartir datos pe
       es: 'Practicar llamada para pedir despensa'
     },
     answer: {
-      en: `**[Intake Specialist Roleplay Mode Active]**
-
-*"Good morning! Welcome to the Silicon Valley Community Support Desk. My name is Elena. Thank you for calling today — please take your time, we are here to support you without any judgment.*
-
-*Could you share with me what neighborhood you are calling from, and whether you are looking for groceries, job training, or health support today?"*
-
-*(Notice how warm and straightforward the intake is? Reply to me as you would on the phone to practice!)*`,
-      es: `**[Modo de Ensayo de Registro Activo]**
-
-*"¡Buenos días! Bienvenido a la Mesa de Apoyo Comunitario de Silicon Valley. Mi nombre es Elena. Gracias por comunicarse con nosotros hoy — tómese todo su tiempo, estamos aquí para servirle con respeto y sin juzgar.*
-
-*¿Podría decirme desde qué área nos llama y si busca alimentos, capacitación o apoyo emocional hoy?"*
-
-*(¿Ve qué sencillo y cálido es el trato? Respóndame como si estuviera en la llamada para seguir practicando).*`
+      en: "Practice a call with this opening line: “Hi, I’m looking for groceries. When is your next distribution, and what should I bring?” This is a fictional rehearsal. Choose a follow-up below to practice the next part using made-up details.",
+      es: "Practica una llamada con esta frase: «Hola, busco alimentos. ¿Cuándo será la próxima distribución y qué debo llevar?». Este es un ensayo ficticio. Elige una de las preguntas siguientes para practicar con datos inventados."
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },

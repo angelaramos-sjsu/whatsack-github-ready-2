@@ -55,9 +55,8 @@ const mappings: NodeMapping[] = [
   { persona: 'daniel', nodeId: 'a', targets: [{ answerId: 'ans-roleplay-milpitas-layoff' }] },
   { persona: 'daniel', nodeId: 'b', targets: [{ answerId: 'ans-work-edd-impact' }] },
   { persona: 'daniel', nodeId: 'c', targets: [{ answerId: 'ans-work-tech-certificates' }] },
-  { persona: 'daniel', nodeId: 'd', targets: [{ answerId: 'ans-work-evening-classes' }] },
-  { persona: 'daniel', nodeId: 'e', targets: [{ answerId: 'ans-work-interview-practice' }] },
-  { persona: 'daniel', nodeId: 'x', targets: [{ answerId: 'ans-roleplay-milpitas-layoff', optionIndexes: [0] }, { answerId: 'ans-work-tech-certificates', optionIndexes: [1] }] }
+  { persona: 'daniel', nodeId: 'e', targets: [{ answerId: 'ans-work-interview-practice', optionIndexes: [] }] },
+  { persona: 'daniel', nodeId: 'x', targets: [{ answerId: 'ans-work-tech-certificates', optionIndexes: [1] }] }
 ];
 
 const bilingual = (en: string, es: string): BilingualText => ({ en, es });

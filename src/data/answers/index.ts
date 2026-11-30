@@ -40,7 +40,7 @@ const answersById = new Map(scriptedAnswers.map((answer) => [answer.id, answer])
 export const getScriptedAnswer = (id: string): ScriptedAnswer | undefined => answersById.get(id);
 
 const normalizeScriptedQuestion = (question: string): string =>
-  question.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  question.replace(/^\s*\d{1,3}[.)]\s+/, '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[’‘]/g, "'").replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 
 /** Match a submitted question to a reviewed answer before broad topic detection. */

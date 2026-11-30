@@ -1090,8 +1090,8 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "es": "Si regreso a estudiar o capacitarme, ¿qué pasa con el desempleo?"
     },
     "answer": {
-      "en": "School or training **does not automatically end your unemployment benefits**. California Training Benefits (CTB) may let eligible people continue receiving unemployment insurance while completing approved training. **Report your training to EDD in the week it begins.** Ask EDD whether training-extension rules apply; the **before-week-16 notification** is specifically for potential extensions, not a universal deadline to report training. CTB **does not pay tuition, books or supplies**. EDD determines eligibility.",
-      "es": "Estudiar **no termina automáticamente los beneficios de desempleo**. **California Training Benefits (CTB)** puede permitir continuar con beneficios durante capacitación aprobada. **Informe al EDD la semana en que inicia**. La regla de avisar antes de la semana 16 corresponde a posibles extensiones, no a todo aviso de capacitación. CTB **no paga matrícula, libros ni materiales**. EDD decide elegibilidad."
+      "en": "Report school or training to EDD the week you start. If EDD approves California Training Benefits, you can continue receiving unemployment benefits during approved training while meeting certification requirements. CTB does not pay tuition, books, or supplies. For a training extension, contact EDD before your 16th week of benefit payments. If your claim awards fewer than 16 weeks, contact EDD before the balance reaches zero.",
+      "es": "Informa al EDD la semana en que empieces a estudiar o capacitarte. Si el EDD aprueba California Training Benefits, puedes seguir recibiendo beneficios durante la capacitación aprobada mientras cumples los requisitos de certificación. CTB no paga matrícula, libros ni materiales. Para una extensión, avisa al EDD antes de la semana 16 de pagos. Si tu solicitud concede menos de 16 semanas, avisa antes de que el saldo llegue a cero."
     },
     "context": [],
     "links": [
@@ -1667,22 +1667,11 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "es": "¿Hay programas de capacitación conectados con empleo?"
     },
     "answer": {
-      "en": "Some employer-college programs connect training to possible jobs, but no training program should be described as a guaranteed offer. Tesla MDP is an example with an early-career target; check current age/experience eligibility and compare other regional employer partnerships.",
-      "es": "Algunas alianzas entre empresas y colegios conectan capacitación con posibles empleos, sin garantizar ofertas. Tesla MDP se enfoca en carreras iniciales; confirme requisitos y compare alternativas."
+      "en": "Yes. Ask a local workforce center which employers offer paid training in your field. Before applying, ask when pay starts, what qualifications you need, and whether employment continues after training or requires a separate hiring decision.",
+      "es": "Sí. Pregunta en un centro de empleo qué empresas ofrecen capacitación remunerada en tu área de interés. Antes de postularte, pregunta cuándo empieza el pago, qué requisitos hay y si el empleo continúa después de la capacitación o requiere otro proceso de contratación."
     },
     "context": [],
     "links": [
-      {
-        "label": {
-          "en": "Tesla — Manufacturing Development Program",
-          "es": "Tesla — Manufacturing Development Program"
-        },
-        "source": {
-          "en": "Tesla",
-          "es": "Tesla"
-        },
-        "url": "https://www.tesla.com/careers/manufacturing-development-program"
-      },
       {
         "label": {
           "en": "California EDD — eligible training programs",
@@ -1723,7 +1712,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
             "en": "Open official guidance",
             "es": "Abrir información oficial"
           },
-          "url": "https://www.tesla.com/careers/manufacturing-development-program"
+          "url": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/american-job-centers.aspx"
         }
       ]
     },

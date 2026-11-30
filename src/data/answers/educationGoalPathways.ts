@@ -369,8 +369,8 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "es": "Me interesan la biología y la salud. ¿Qué estudios conducen a esas profesiones?"
     },
     "answer": {
-      "en": "Healthcare careers require different qualifications: some use certificates or associate degrees; others need a bachelor's degree, clinical training or a license. Start with two occupations you find interesting, check their actual training requirements, and only then compare institutions and majors. A biology degree alone does not qualify someone for every regulated healthcare role.",
-      "es": "Las profesiones de salud exigen distintas credenciales: algunas usan certificados o títulos de asociado; otras requieren licenciatura, práctica clínica o licencia. Primero investiga dos profesiones y sus requisitos; después compara instituciones y carreras. Un título en biología no habilita por sí solo para todos los trabajos regulados."
+      "en": "Pick a healthcare occupation you are curious about and check its education and licensing requirements in the Occupational Outlook Handbook. Then use College Navigator to search by program and location. On each college’s website, check whether the program prepares students for that occupation, what prerequisites it has, and whether a separate application is required.",
+      "es": "Elige una ocupación de salud que te interese y consulta sus requisitos de estudios y licencia en el Occupational Outlook Handbook. Después, busca programas por especialidad y ubicación en College Navigator. En el sitio de cada institución, revisa para qué ocupación prepara el programa, sus requisitos previos y si pide una solicitud aparte."
     },
     "context": [],
     "links": [
@@ -1623,7 +1623,7 @@ export const routeGoalDetailQuestion = (input: string): string | undefined => {
     [/(?:straight|directly|right after high school).*(?:four year|university|csu|uc)|(?:four year|university).*(?:straight|directly).*high school/, 'ans-pathway-sofia-s1'],
     [/(?:difference|compare).*(?:community college|csu|uc|private universit)/, 'ans-pathway-sofia-s2'],
     [/(?:afford|pay for).*(?:four year|university)/, 'ans-pathway-sofia-s3'],
-    [/(?:biology|healthcare).*(?:colleges|university|degrees|programs|careers)/, 'ans-pathway-sofia-s4'],
+    [/(?:biology|healthcare).*(?:colleges|university|degrees|programs|careers)|(?:colleges|universities).*healthcare career/, 'ans-pathway-sofia-s4'],
     [/(?:out of state|outside california).*(?:university|college)|(?:university|college).*(?:outside california|out of state)/, 'ans-pathway-sofia-s5'],
     [/apply.*(?:universit|csu|uc).*(?:community college)|apply.*(?:community college).*(?:universit|csu|uc)/, 'ans-pathway-sofia-s6'],
     [/(?:iep|504 plan|disability accommodations).*(?:college|university|csu|uc)/, 'ans-pathway-sofia-s7'],

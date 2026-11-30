@@ -39,7 +39,7 @@ California community college students can apply to transfer to CSU and UC campus
 - **Official course agreements.** ASSIST.org shows, campus by campus, which community college courses satisfy which university requirements.
 - **A transfer counselor.** They build the sequence with you so you are not guessing.
 
-Starting nearby and transferring later is normal, and it is often the lowest-cost route to a four-year degree.
+Compare the total cost of each route after grants and scholarships, including housing and travel.
 
 Want to see what the money side looks like at each step?`,
     es: `**Sí, es una ruta real — la transferencia no está garantizada, por eso importa planear.**
@@ -50,7 +50,7 @@ Los estudiantes de community colleges de California pueden solicitar transferenc
 - **Los acuerdos oficiales de cursos.** ASSIST.org muestra, campus por campus, qué clases del community college cumplen qué requisitos universitarios.
 - **Un consejero de transferencia.** Arma la secuencia con usted para que no esté adivinando.
 
-Empezar cerca y transferirse después es normal, y suele ser la ruta más económica hacia un título de cuatro años.
+Compara el costo total de cada opción después de las becas y subvenciones, incluidos el alojamiento y el transporte.
 
 ¿Quiere ver cómo se ve el lado del dinero en cada paso?`
   },
@@ -95,7 +95,7 @@ export const saraCollegePathwayAnswers: ScriptedAnswer[] = [
 
 Two things are usually true at the same time:
 
-- A **California community college** is the lowest-cost place to start, and the California College Promise Grant can waive enrollment fees for eligible students.
+- A **California community college** may be an affordable place to start, and the California College Promise Grant can waive enrollment fees for eligible students.
 - **Financial aid** can also help with the cost of a four-year university, so starting nearby does not close that door.
 
 Three questions are worth answering first: what is near you, how you would pay for it, and whether you can transfer later. You don't need to solve all of it today. Which one would you like to look at first?`,
@@ -103,7 +103,7 @@ Three questions are worth answering first: what is near you, how you would pay f
 
 Dos cosas suelen ser ciertas a la vez:
 
-- Un **community college de California** es el punto de partida más económico, y el California College Promise Grant puede eximir las cuotas de inscripción a estudiantes elegibles.
+- Un **community college de California** puede ser una opción asequible para empezar, y el California College Promise Grant puede eximir las cuotas de inscripción a estudiantes elegibles.
 - La **ayuda financiera** también puede ayudar con el costo de una universidad de cuatro años, así que empezar cerca no cierra esa puerta.
 
 Vale la pena responder tres preguntas primero: qué hay cerca de usted, cómo lo pagaría y si podría transferirse después. No necesita resolverlo todo hoy. ¿Cuál le gustaría revisar primero?`
@@ -218,7 +218,7 @@ El **Perfil de Intereses O*NET** es una herramienta gratuita en español e ingl�
     answer: {
       en: `**Tuition can be waived. The rest is a real budget, so plan for it.**
 
-- **California College Promise Grant** waives community college enrollment fees for eligible California residents. It does not automatically cover books, supplies, or transportation.
+- **California College Promise Grant** waives community college enrollment fees for eligible students, including some who qualify for a nonresident tuition exemption. It does not automatically cover books, supplies, or transportation.
 - **College Promise programs** vary by campus and entry term. Ask which fees your program covers and whether it offers help with books.
 - **Books, food, transit, and supplies** are usually paid for through financial aid, campus programs, and Promise benefits rather than tuition waivers.
 - **Scholarships** from college foundations, Silicon Valley Community Foundation and Scholarship America may help eligible students with approved educational expenses; check each application.
@@ -228,7 +228,7 @@ So "free" is accurate for enrollment fees if you qualify, and the rest is what f
 The next step is figuring out which aid application fits your situation.`,
       es: `**La matrícula puede eximirse. El resto es un presupuesto real, conviene planearlo.**
 
-- **El California College Promise Grant** exime las cuotas de inscripción del community college a residentes de California elegibles. No cubre automáticamente libros, útiles ni transporte.
+- **El California College Promise Grant** exime las cuotas de inscripción del community college para estudiantes elegibles, incluidos quienes califican para ciertas exenciones de matrícula de no residentes. No cubre automáticamente libros, útiles ni transporte.
 - **Los programas College Promise** varían según el campus y el período de ingreso. Pregunte qué cuotas cubre su programa y si ofrece ayuda para libros.
 - **Libros, comida, transporte y útiles** suelen pagarse con ayuda financiera, programas del campus y beneficios Promise, no con la exención de matrícula.
 - **Las becas** de fundaciones universitarias, Silicon Valley Community Foundation y Scholarship America pueden ayudar con gastos autorizados. Revise cada solicitud.
@@ -267,7 +267,7 @@ El siguiente paso es ver qué solicitud de ayuda corresponde a su situación.`
       en: `**It depends on which aid you are eligible for. Both applications are free, and you only file one.**
 
 - **FAFSA** is generally the route for U.S. citizens and eligible noncitizens. It is also the application that unlocks most federal and state aid.
-- **CADAA (California Dream Act Application)** serves students who qualify for California aid but are not eligible for federal aid, including many undocumented students. It includes guidance for mixed-status families.
+- **CADAA (California Dream Act Application)** serves students who qualify for California aid but are not eligible for federal aid, including many undocumented students. Students from mixed-status families may also choose CADAA for state and institutional aid. Federal aid requires FAFSA.
 - **You submit one, not both.** Filing the wrong one costs you time, so confirm eligibility before you start.
 
 **Before you file:** create your account, have your (or your parents') tax and income information ready, and list every college you are considering. You can add campuses later, but the earlier you file, the more aid is still available.
@@ -276,7 +276,7 @@ If your family's income changed recently, that matters here too.`,
       es: `**Depende de para qué ayuda sea elegible. Ambas solicitudes son gratuitas y solo se presenta una.**
 
 - **FAFSA** es generalmente la vía para ciudadanos estadounidenses y no ciudadanos elegibles. También es la solicitud que abre la mayor parte de la ayuda federal y estatal.
-- **CADAA (California Dream Act Application)** es para estudiantes que califican para ayuda de California pero no para ayuda federal, incluyendo a muchos estudiantes indocumentados. Incluye orientación para familias de estatus mixto.
+- **CADAA (California Dream Act Application)** es para estudiantes que califican para ayuda de California pero no para ayuda federal, incluyendo a muchos estudiantes indocumentados. Estudiantes de familias de estatus mixto también pueden elegir la CADAA para ayuda estatal e institucional. Para solicitar ayuda federal se necesita la FAFSA.
 - **Se presenta una, no las dos.** Presentar la equivocada cuesta tiempo, así que confirme su elegibilidad antes de empezar.
 
 **Antes de presentarla:** cree su cuenta, tenga a la mano la información fiscal y de ingresos suya (o de sus padres) y anote todos los colegios que está considerando. Puede agregar campus después, pero mientras antes presente, más ayuda estará disponible.

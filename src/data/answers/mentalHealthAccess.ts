@@ -124,8 +124,8 @@ export const mentalHealthAccessAnswers: ScriptedAnswer[] = [
       es: '¿Qué hago después de una sesión de consejería?'
     },
     answer: {
-      en: 'After a counseling session, ask your provider when you should return and what steps you should take next. If you are receiving ongoing, non-urgent mental-health related counseling, DHCS says your county must offer a follow-up appointment within 10 business days of your previous appointment.',
-      es: 'Después de una sesión de consejería, pregunta a tu proveedor cuándo deberías regresar y qué pasos deberías seguir. Si recibes consejería continua de salud mental que no es urgente, el DHCS indica que tu condado debe ofrecer una cita de seguimiento dentro de los 10 días hábiles posteriores a la cita anterior.'
+      en: "Before you leave, ask when to follow up, how to schedule, and whom to contact if you need help sooner. If you receive care through a county mental health plan, you can also ask the plan about its appointment access standards.",
+      es: "Antes de salir, pregunta cuándo debes volver, cómo programar otra cita y a quién contactar si necesitas ayuda antes. Si recibes atención mediante un plan de salud mental del condado, también puedes preguntar al plan qué plazos se aplican para conseguir una cita."
     },
     context: [
       { en: 'Medi-Cal', es: 'Medi-Cal' },

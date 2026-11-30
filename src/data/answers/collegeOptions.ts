@@ -25,14 +25,14 @@ export const collegeOptionAnswers: ScriptedAnswer[] = [
     answer: {
       en: `**California has three public college systems, and each one has its own application.** In short:
 
-- **Community colleges (CCC)** — 115 colleges, open admission, certificates, associate degrees and transfer preparation. Apply through CCCApply/OpenCCC.
+- **Community colleges (CCC)** — open admission, certificates, associate degrees and transfer preparation. Apply through CCCApply/OpenCCC.
 - **California State University (CSU)** — 22 campuses, one Cal State Apply application.
 - **University of California (UC)** — nine undergraduate campuses, one UC application.
 
 Private and out-of-state colleges each run their own application. **Which system would you like to look at?** I can show you the official page for its application dates and deadlines.`,
       es: `**California tiene tres sistemas públicos de educación superior y cada uno usa su propia solicitud.** En resumen:
 
-- **Colegios comunitarios (CCC)** — 115 colegios, admisión abierta, certificados, títulos de asociado y preparación para transferirse. Se solicita por CCCApply/OpenCCC.
+- **Colegios comunitarios (CCC)** — admisión abierta, certificados, títulos de asociado y preparación para transferirse. Se solicita por CCCApply/OpenCCC.
 - **California State University (CSU)** — 22 campus, una sola solicitud de Cal State Apply.
 - **University of California (UC)** — nueve campus de licenciatura, una sola solicitud de UC.
 
@@ -91,16 +91,16 @@ Las universidades privadas y las de otros estados tienen su propia solicitud. **
       es: '¿Dónde encuentro las fechas y plazos de solicitud de los colegios comunitarios (CCC)?'
     },
     answer: {
-      en: `**Community colleges (CCC).** There is no single statewide deadline: each of the 115 community colleges sets its own application period, and many accept applications close to the start of the term.
+      en: `**Community colleges (CCC).** There is no single statewide deadline: each college sets its own application period, and many accept applications close to the start of the term.
 
-- **Where to apply:** one free CCCApply/OpenCCC account works for every college.
+- **Where to apply:** start on the admissions page of the college you want to attend and follow its application instructions.
 - **Where to check dates:** open the college on the California Community Colleges "Find a College" page, then use that college's own admissions and registration calendar. Selective programs such as nursing usually close much earlier than general admission.
 - **Transferring later:** if you plan to finish at a UC or CSU, that system's deadline applies to the transfer application, not to the community college one.
 
 Confirm the term, program and deadline with the college's admissions office.`,
-      es: `**Colegios comunitarios (CCC).** No hay un solo plazo estatal: cada uno de los 115 colegios comunitarios fija su propio periodo de solicitud, y muchos aceptan solicitudes poco antes del inicio del semestre.
+      es: `**Colegios comunitarios (CCC).** No hay un solo plazo estatal: cada colegio fija su propio periodo de solicitud, y muchos aceptan solicitudes poco antes del inicio del semestre.
 
-- **Dónde solicitar:** una cuenta gratuita de CCCApply/OpenCCC sirve para todos los colegios.
+- **Dónde solicitar:** empiece en la página de admisiones del colegio que le interesa y siga sus instrucciones.
 - **Dónde revisar las fechas:** abra el colegio en la página "Find a College" de California Community Colleges y luego use el calendario de admisiones y registro de ese colegio. Los programas selectivos, como enfermería, suelen cerrar mucho antes que la admisión general.
 - **Si se transferirá después:** si piensa terminar en una UC o CSU, el plazo de ese sistema aplica a la solicitud de transferencia, no a la del colegio comunitario.
 

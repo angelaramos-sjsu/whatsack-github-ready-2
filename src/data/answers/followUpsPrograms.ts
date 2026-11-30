@@ -56,8 +56,8 @@ export const programFollowUpAnswers: ScriptedAnswer[] = [
       es: '¿Tienen pañales o leche infantil?'
     },
     answer: {
-      en: `I can't verify whether a particular pantry has diapers or infant formula, and availability can vary. **WIC provides nutrition assistance to eligible families with infants and young children.** Contact Santa Clara County WIC to ask about eligibility and current services; do not rely on a pantry having formula in stock.`,
-      es: `No puedo confirmar si una despensa específica tiene pañales o fórmula infantil, y la disponibilidad puede variar. **WIC ofrece asistencia de nutrición a familias elegibles con bebés y niños pequeños.** Comunícate con WIC del Condado de Santa Clara para preguntar sobre los requisitos y servicios actuales; no cuentes con que una despensa tenga fórmula disponible.`
+      en: "For infant formula, contact your local WIC office to ask about eligibility and available formula. For diapers, ask a diaper bank or family resource center about sizes, pickup times, and availability before visiting.",
+      es: "Para conseguir fórmula infantil, pregunta en la oficina local de WIC sobre los requisitos y la fórmula disponible. Para conseguir pañales, pregunta en un banco de pañales o centro de recursos familiares qué tallas tienen y cuándo puedes recogerlos."
     },
     context: [
       { en: 'Food access', es: 'Acceso a alimentos' }
@@ -203,41 +203,16 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       es: '¿Hay clases nocturnas para adultos?'
     },
     answer: {
-      en: `I can't verify that NOVAworks or a particular training provider currently offers evening classes. Schedules depend on the program and cohort. Check NOVAworks' current training information and ask the provider directly about evening or weekend options before enrolling.`,
-      es: `No puedo confirmar que NOVAworks o un proveedor específico ofrezca clases nocturnas actualmente. Los horarios dependen del programa y la cohorte. Revisa la información vigente de capacitación de NOVAworks y pregunta directamente al proveedor si hay opciones nocturnas o de fin de semana antes de inscribirte.`
+      en: "Some colleges and training providers offer evening sections. Search the class schedule for the course and term you want, then ask which sessions require attendance and whether labs or exams take place during the day.",
+      es: "Algunos colegios y centros de capacitación ofrecen clases nocturnas. Busca el curso en el horario del período que te interesa. Pregunta qué sesiones requieren asistencia y si hay laboratorios o exámenes durante el día."
     },
-    context: [
-    ],
-    links: [
-      {
-        label: { en: 'NOVAworks career centers', es: 'Centros de carrera NOVAworks' },
-        source: { en: 'NOVAworks', es: 'NOVAworks' },
-        url: 'https://www.novaworks.org/'
-      }
-    ],
+    context: [],
     nextStep: {
-      title: { en: 'Ask for the evening cohort list', es: 'Pide la lista de cohortes nocturnas' },
-      detail: {
-        en: 'Ask NOVAworks and the training provider which schedules are currently offered; do not rely on an old cohort listing.',
-        es: 'Pregunta a NOVAworks y al proveedor qué horarios ofrecen actualmente; no te bases en una lista antigua de cohortes.'
-      },
-      actions: [
-        {
-          id: 'work-evening-link',
-          kind: 'open-link',
-          label: { en: 'Open NOVAworks site', es: 'Abrir el sitio de NOVAworks' },
-          url: 'https://www.novaworks.org/'
-        },
-        {
-          id: 'work-evening-save',
-          kind: 'save-plan',
-          label: { en: 'Save retraining program to my plan', es: 'Guardar el programa en mi plan' },
-          resourceId: 'res-work-1'
-        }
-      ]
+      title: { en: 'Check the class schedule', es: 'Consulta el horario del curso' },
+      detail: { en: 'Check meeting times for every required section before enrolling.', es: 'Confirma los horarios de todas las secciones obligatorias antes de inscribirte.' },
+      actions: []
     },
-    resourceIds: ['res-work-1'],
-    followUpIds: ['ans-work-interview-practice', 'ans-work-edd-impact']
+    followUpIds: ['ans-ew-support-shortcert']
   },
   {
     id: 'ans-work-interview-practice',
@@ -284,18 +259,8 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       es: '¿Cómo sé si me corresponde CADAA o FAFSA?'
     },
     answer: {
-      en: `The choice depends on the aid you may qualify for and your circumstances:
-
-- **FAFSA** is used to apply for federal student aid and may also be used for state or campus aid.
-- **CADAA (California Dream Act Application)** is for eligible students who cannot receive federal student aid but may qualify for California aid.
-
-The rules can depend on immigration, residency, and other factors. I can't determine which application is right for you; check the official application guidance or ask a college financial aid office before filing.`,
-      es: `La decisión depende de la ayuda para la que podrías calificar y de tus circunstancias:
-
-- **FAFSA** se usa para solicitar ayuda federal para estudiantes y también puede servir para ayuda estatal o del campus.
-- **CADAA (Solicitud de la Ley Dream de California)** es para estudiantes elegibles que no pueden recibir ayuda federal, pero quizá califiquen para ayuda de California.
-
-Las reglas pueden depender de inmigración, residencia y otros factores. No puedo determinar qué solicitud te corresponde; revisa la guía oficial o pregunta en la oficina de ayuda financiera antes de presentarla.`
+      en: "If you are eligible for federal student aid, use FAFSA to apply for federal grants, work-study, and loans. California also uses FAFSA for state aid. Eligible students who cannot receive federal aid can use CADAA for California and college aid. Students from mixed-status families may also choose CADAA for state and institutional aid. A financial aid counselor can help you decide which application to file.",
+      es: "Si puedes recibir ayuda federal, usa la FAFSA para solicitar becas federales, empleo estudiantil y préstamos. California también usa la FAFSA para la ayuda estatal. Los estudiantes elegibles que no pueden recibir ayuda federal pueden usar la CADAA para la ayuda estatal e institucional. Los estudiantes de familias de estatus migratorio mixto también pueden elegir la CADAA para esa ayuda. Un asesor de ayuda financiera puede ayudarte a elegir el formulario."
     },
     context: [
       { en: 'College goal', es: 'Meta universitaria' },

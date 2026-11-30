@@ -10,7 +10,7 @@
           "id": "a",
           "stage": "Where do I start? (Q1, Q9)",
           "keep_in_mind": [
-            "The aid application comes first: every state program, including the fee waiver, flows from a FAFSA or CADAA, and community colleges tell students to apply for aid before applying to the college.",
+            "Start your college application and check financial aid separately. Your college can also help you apply directly for the California College Promise Grant.",
             "California now expects every high school senior to complete a FAFSA or CADAA unless the family opts out, so ask your school counselor how to complete this step.",
             "Use each college’s financial aid checklist to confirm its school code and deadlines for the year you plan to enroll."
           ],
@@ -87,7 +87,7 @@
           "id": "c",
           "stage": "Colleges & true cost (Q2, Q5 + new)",
           "keep_in_mind": [
-            "'Free' means the $46-per-unit enrollment fee is waived if you qualify; books, food, rent, and transportation are separate and need a FAFSA/CADAA.",
+            "Books, food, rent, and transportation are separate from enrollment fees. Ask which grants and campus services can help with each expense.",
             "Book and supply costs vary by course. Check the materials list for each class and look for sections marked Zero Textbook Cost.",
             "In fall 2024, 136,868 California community college students used services through a Basic Needs Center (California Community Colleges Chancellor’s Office, 2024–25 Basic Needs Centers Report).",
             "Among enrolled students surveyed, 46% cited proximity to home and 39% cited cost when choosing their school. Students could select up to three reasons (Gallup & Lumina Foundation, 2026, Chart 8)."
@@ -141,7 +141,7 @@
           "stage": "Transfer path (Q4)",
           "keep_in_mind": [
             "An Associate Degree for Transfer guarantees priority admission to the CSU system, not to SJSU specifically; SJSU is impacted in every major and ranks transfers by GPA.",
-            "SJSU gives a 0.25 GPA boost to 'local' transfers who earn most units at a Santa Clara or Santa Cruz County college. Check which colleges count as local when planning where to earn your transferable units.",
+            "For SJSU, check the transfer impaction page for your major and entry term to see how the university considers local coursework.",
             "If you are considering a UC Transfer Admission Guarantee (TAG), check which campuses and majors participate. TAG and the regular UC application have separate filing windows.",
             "The Cal Grant Transfer Entitlement needs a 2.4 community college GPA and age under 28."
           ],
@@ -171,8 +171,8 @@
               "source": "https://www.calstate.edu/apply/transfer/Pages/tsp-faq.aspx"
             },
             {
-              "label": "If SJSU is the goal, plan units at a Santa Clara County college",
-              "why": "SJSU's impaction rules add 0.25 GPA for transfers who complete the majority of transferable units in Santa Clara or Santa Cruz County.",
+              "label": "Review SJSU transfer criteria for your term",
+              "why": "Select your entry term and major on the transfer impaction page. Check how local coursework is considered.",
               "who": "San José State University Admissions",
               "area": "Santa Clara & Santa Cruz counties",
               "contact": "sjsu.edu/admissions/impaction",
@@ -449,7 +449,7 @@
           "stage": "Laid off (intake)",
           "keep_in_mind": [
             "Ask city before anything else: NOVAworks (Sunnyvale) and work2future (San José) are the two America's Job Centers in Santa Clara County and serve different areas.",
-            "Report your interest in California Training Benefits early; the 16-week clock starts with your first benefit payment.",
+            "For a training extension, contact EDD before your 16th week of benefit payments. If your claim awards fewer than 16 weeks, contact EDD before the balance reaches zero.",
             "EDD pays no tuition, fees, books, or transportation; funding comes from the job centers, financial aid, or employer programs."
           ],
           "options": [
@@ -487,7 +487,7 @@
           "stage": "Training & EDD rules",
           "keep_in_mind": [
             "With CTB approval you keep collecting benefits while in approved training and are exempt from looking for or accepting work.",
-            "You must tell EDD you are interested in CTB before your 16th week of payments to be considered for a training extension (extra weeks).",
+            "For a training extension, contact EDD before your 16th week of benefit payments. If your claim awards fewer than 16 weeks, contact EDD before the balance reaches zero.",
             "Self-arranged training must be full time (about 20 hours a week or 12 units), from an accredited or approved provider, in an in-demand field, and finishable in 24 months. Online training can qualify."
           ],
           "options": [
@@ -536,7 +536,7 @@
           "id": "c",
           "stage": "Funded training",
           "keep_in_mind": [
-            "If you attend WIOA-funded training through a job center, the job center representative reports your attendance to EDD and the program is usually pre-approved for CTB.",
+            "Report school or training to EDD during the week you start. For WIOA training, your career planner also sends enrollment verification. EDD decides your claim.",
             "Ask the financial aid office which aid options apply to the certificate and courses you plan to take.",
             "Among adults who paused their studies, 47% rated flexible course options as very important to returning, and 47% said the same about finishing quickly (Gallup & Lumina Foundation, 2026, Chart 7)."
           ],
@@ -616,7 +616,7 @@
           "stage": "Career navigator",
           "keep_in_mind": [
             "For help preparing for an interview, ask a career advisor at your local America's Job Center about interview practice.",
-            "Ask a career adviser how to plan training and when to contact EDD about California Training Benefits."
+            "Practice one example aloud and ask for feedback on what you did and what changed."
           ],
           "options": [
             {
