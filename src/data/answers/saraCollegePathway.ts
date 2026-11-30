@@ -14,6 +14,7 @@ export const saraCollegeStageIds = {
   nearby: 'ans-sara-nearby-colleges',
   majors: 'ans-sara-majors',
   transfer: 'ans-sara-transfer',
+  generalTransfer: 'ans-college-general-transfer',
   affordability: 'ans-sara-affordability',
   fafsa: 'ans-sara-fafsa-cadaa',
   familyIncome: 'ans-sara-family-income',
@@ -21,6 +22,65 @@ export const saraCollegeStageIds = {
   afterGraduation: 'ans-sara-after-graduation',
   nextSteps: 'ans-sara-next-steps'
 } as const;
+
+const transferAnswer: ScriptedAnswer = {
+  id: saraCollegeStageIds.transfer,
+  topic: 'college',
+  question: {
+    en: 'If I start at a community college, can I transfer to San José State or a UC?',
+    es: 'Si empiezo en un community college, ¿puedo transferirme a San José State o a una UC?'
+  },
+  answer: {
+    en: `**Yes, that is a real pathway — transfer is not guaranteed, so planning matters.**
+
+California community college students can apply to transfer to CSU and UC campuses. What decides most of it:
+
+- **The courses you take.** They must match the requirements of your intended major at the destination campus.
+- **Official course agreements.** ASSIST.org shows, campus by campus, which community college courses satisfy which university requirements.
+- **A transfer counselor.** They build the sequence with you so you are not guessing.
+
+Starting nearby and transferring later is normal, and it is often the lowest-cost route to a four-year degree.
+
+Want to see what the money side looks like at each step?`,
+    es: `**Sí, es una ruta real — la transferencia no está garantizada, por eso importa planear.**
+
+Los estudiantes de community colleges de California pueden solicitar transferencia a campus de CSU y UC. Lo que más lo define:
+
+- **Las clases que toma.** Deben coincidir con los requisitos de su especialidad en el campus de destino.
+- **Los acuerdos oficiales de cursos.** ASSIST.org muestra, campus por campus, qué clases del community college cumplen qué requisitos universitarios.
+- **Un consejero de transferencia.** Arma la secuencia con usted para que no esté adivinando.
+
+Empezar cerca y transferirse después es normal, y suele ser la ruta más económica hacia un título de cuatro años.
+
+¿Quiere ver cómo se ve el lado del dinero en cada paso?`
+  },
+  context: [
+    { en: 'University transfer planning', es: 'Planificación de transferencia universitaria' }
+  ],
+  links: [
+    {
+      label: { en: 'ASSIST — official course transfer agreements', es: 'ASSIST — acuerdos oficiales de transferencia de cursos' },
+      source: { en: 'ASSIST', es: 'ASSIST' },
+      url: 'https://assist.org/'
+    }
+  ],
+  nextStep: {
+    title: { en: 'Check one major agreement on ASSIST', es: 'Revise un acuerdo de especialidad en ASSIST' },
+    detail: {
+      en: 'Choose your community college, the university you want to transfer to, and a major you are considering. Save the course agreement and review it with a transfer counselor.',
+      es: 'Seleccione su colegio comunitario, la universidad a la que desea transferirse y una especialidad que le interese. Guarde el acuerdo de cursos y revíselo con un consejero de transferencia.'
+    },
+    actions: [
+      {
+        id: 'sara-transfer-assist',
+        kind: 'open-link',
+        label: { en: 'Open ASSIST.org', es: 'Abrir ASSIST.org' },
+        url: 'https://assist.org/'
+      }
+    ]
+  },
+  followUpIds: [saraCollegeStageIds.affordability, saraCollegeStageIds.firstGeneration]
+};
 
 export const saraCollegePathwayAnswers: ScriptedAnswer[] = [
   {
@@ -139,63 +199,14 @@ El **Perfil de Intereses O*NET** es una herramienta gratuita en español e ingl�
       saraCollegeStageIds.fafsa
     ]
   },
+  transferAnswer,
   {
-    id: saraCollegeStageIds.transfer,
-    topic: 'college',
+    ...transferAnswer,
+    id: saraCollegeStageIds.generalTransfer,
     question: {
-      en: 'If I start at a community college, can I transfer to San José State or a UC?',
-      es: 'Si empiezo en un community college, ¿puedo transferirme a San José State o a una UC?'
-    },
-    answer: {
-      en: `**Yes, that is a real pathway — transfer is not guaranteed, so planning matters.**
-
-California community college students can apply to transfer to CSU and UC campuses. What decides most of it:
-
-- **The courses you take.** They must match the requirements of your intended major at the destination campus.
-- **Official course agreements.** ASSIST.org shows, campus by campus, which community college courses satisfy which university requirements.
-- **A transfer counselor.** They build the sequence with you so you are not guessing.
-
-Starting nearby and transferring later is normal, and it is often the lowest-cost route to a four-year degree.
-
-Want to see what the money side looks like at each step?`,
-      es: `**Sí, es una ruta real — la transferencia no está garantizada, por eso importa planear.**
-
-Los estudiantes de community colleges de California pueden solicitar transferencia a campus de CSU y UC. Lo que más lo define:
-
-- **Las clases que toma.** Deben coincidir con los requisitos de su especialidad en el campus de destino.
-- **Los acuerdos oficiales de cursos.** ASSIST.org muestra, campus por campus, qué clases del community college cumplen qué requisitos universitarios.
-- **Un consejero de transferencia.** Arma la secuencia con usted para que no esté adivinando.
-
-Empezar cerca y transferirse después es normal, y suele ser la ruta más económica hacia un título de cuatro años.
-
-¿Quiere ver cómo se ve el lado del dinero en cada paso?`
-    },
-    context: [
-      { en: 'University transfer planning', es: 'Planificación de transferencia universitaria' }
-    ],
-    links: [
-      {
-        label: { en: 'ASSIST — official course transfer agreements', es: 'ASSIST — acuerdos oficiales de transferencia de cursos' },
-        source: { en: 'ASSIST', es: 'ASSIST' },
-        url: 'https://assist.org/'
-      }
-    ],
-    nextStep: {
-      title: { en: 'Check one major agreement on ASSIST', es: 'Revise un acuerdo de especialidad en ASSIST' },
-      detail: {
-        en: 'Choose your community college, the university you want to transfer to, and a major you are considering. Save the course agreement and review it with a transfer counselor.',
-        es: 'Seleccione su colegio comunitario, la universidad a la que desea transferirse y una especialidad que le interese. Guarde el acuerdo de cursos y revíselo con un consejero de transferencia.'
-      },
-      actions: [
-        {
-          id: 'sara-transfer-assist',
-          kind: 'open-link',
-          label: { en: 'Open ASSIST.org', es: 'Abrir ASSIST.org' },
-          url: 'https://assist.org/'
-        }
-      ]
-    },
-    followUpIds: [saraCollegeStageIds.affordability, saraCollegeStageIds.firstGeneration]
+      en: 'Can I start at community college and transfer to a university?',
+      es: '¿Puedo empezar en un colegio comunitario y luego transferirme a una universidad?'
+    }
   },
   {
     id: saraCollegeStageIds.affordability,
@@ -231,11 +242,6 @@ El siguiente paso es ver qué solicitud de ayuda corresponde a su situación.`
       { en: 'Tuition vs. books and living costs', es: 'Matrícula frente a libros y gastos' }
     ],
     links: [
-      {
-        label: { en: 'De Anza College Promise — tuition and fee coverage', es: 'De Anza College Promise — cobertura de matrícula y cuotas' },
-        source: { en: 'De Anza College', es: 'De Anza College' },
-        url: 'https://www.deanza.edu/promise/'
-      },
       {
         label: { en: 'California Student Aid Commission', es: 'Comisión de Ayuda Estudiantil de California' },
         source: { en: 'California Student Aid Commission', es: 'California Student Aid Commission' },
@@ -573,8 +579,9 @@ export const routeSaraCollegeQuestion = (lower: string): string | undefined => {
   if (has('where do i start', 'where should i start', 'where to start', 'por donde empiezo', 'por dónde empiezo')) {
     return saraCollegeStageIds.start;
   }
-  if (has('transfer', 'transferir', 'sjsu', 'csu', 'assist.org') || /\buc\b/.test(lower)) {
-    return saraCollegeStageIds.transfer;
+  if (has('sjsu', 'san jose state', 'san josé state')) return saraCollegeStageIds.transfer;
+  if (has('transfer', 'csu', 'assist.org') || /\buc\b/.test(lower)) {
+    return saraCollegeStageIds.generalTransfer;
   }
   if (has('fafsa', 'cadaa', 'dream act', 'dreamer', 'undocumented', 'indocumentad')) {
     return saraCollegeStageIds.fafsa;

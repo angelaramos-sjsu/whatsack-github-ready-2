@@ -115,15 +115,14 @@
               "language": "unknown"
             },
             {
-              "label": "Compare Santa Clara County Promise programs if you'd rather study in San José",
-              "why": "San José Promise 60 (SJCC) covers tuition, fees, books, and a VTA pass; First 2 Free (EVC) covers tuition only. Both require first-time, full-time enrollment and a 2.0 GPA to continue.",
-              "who": "San José City College / Evergreen Valley College",
-              "area": "San José",
-              "contact": "See SJPL comparison page",
-              "deadline": "Program-specific",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.sjpl.org/college-promise-comparison/"
+              "label": "Compare Promise programs near you",
+              "why": "Ask each college which expenses its program covers and what you need to do to stay eligible.",
+              "who": "Your college",
+              "area": "Your area",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
               "label": "Ask about basic needs support",
@@ -173,7 +172,7 @@
             },
             {
               "label": "If SJSU is the goal, plan units at a Santa Clara County college",
-              "why": "SJSU's impaction rules add 0.25 GPA for transfers who complete the majority of transferable units in Santa Clara or Santa Cruz County (De Anza, Mission, SJCC, EVC, Foothill, West Valley, Gavilan, Cabrillo).",
+              "why": "SJSU's impaction rules add 0.25 GPA for transfers who complete the majority of transferable units in Santa Clara or Santa Cruz County.",
               "who": "San José State University Admissions",
               "area": "Santa Clara & Santa Cruz counties",
               "contact": "sjsu.edu/admissions/impaction",
@@ -186,7 +185,7 @@
               "label": "File a UC Transfer Admission Guarantee if a UC is the goal",
               "why": "Six UC campuses guarantee admission to community college students who meet GPA and course terms; needs 30 UC-transferable units at submission and 60 by the spring before transfer.",
               "who": "University of California (UC TAP)",
-              "area": "Davis, Irvine, Merced, Riverside, Santa Barbara, Santa Cruz",
+              "area": "Participating UC campuses",
               "contact": "UC Transfer Admission Planner",
               "deadline": "Check the UC transfer calendar for your entry term / Consulte el calendario de transferencias de la UC para su período de ingreso",
               "cost": "Free",

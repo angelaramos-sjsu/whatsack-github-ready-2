@@ -35,7 +35,7 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
           "en": "Start at community college and transfer",
           "es": "Comenzar en un colegio comunitario y transferirme"
         },
-        "answerId": "ans-sara-transfer"
+        "answerId": "ans-college-general-transfer"
       },
       {
         "id": "sofia-compare",

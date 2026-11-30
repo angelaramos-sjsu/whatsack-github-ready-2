@@ -49,7 +49,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       options: [
         { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'La California College Promise Grant puede eximir las cuotas de inscripción a estudiantes que cumplan los requisitos. Consulte en su colegio cómo solicitarla para el año en que piensa estudiar.' },
         { label: "Busque becas en los colegios que le interesan", why: "Consulte en cada colegio los requisitos, los documentos y el período de solicitud de becas para su año de ingreso." },
-        { label: 'Comparar los programas Promise del condado de Santa Clara si prefiere estudiar en San José', why: 'San José Promise 60 (SJCC) cubre matrícula, cuotas, libros y un pase VTA. First 2 Free (EVC) cubre solo la matrícula. Ambos requieren que sea estudiante nuevo de tiempo completo y mantenga un promedio de 2.0.' },
+        { label: 'Comparar los programas Promise cercanos', why: 'Pregunte en cada colegio qué gastos cubre el programa y qué requisitos debe cumplir para conservar el apoyo.' },
         { label: "Pregunte por el apoyo para necesidades básicas", why: "Pregunte en el centro de necesidades básicas del campus por alimentos, transporte y ayuda de emergencia. Los servicios y requisitos varían según el colegio." }
       ]
     },
@@ -64,7 +64,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       options: [
         { label: 'Elegir pronto una especialidad Associate Degree for Transfer (AA-T/AS-T)', why: 'Con 60 unidades y promedio de 2.0, un ADT puede dar consideración prioritaria en el sistema CSU, entrada como estudiante de tercer año y una ruta para terminar una licenciatura en 60 unidades más. SJSU da consideración prioritaria a quienes tienen ADT en una especialidad similar.' },
         { label: 'Firmar un acuerdo CSU Transfer Success Pathway para elegir un campus y especialidad', why: 'A diferencia del ADT, TSP puede garantizar un lugar en un campus y especialidad específicos de CSU si cumple el acuerdo en tres años. Está disponible para estudiantes nuevos de community college.' },
-        { label: 'Si su meta es SJSU, planear las unidades en un colegio del condado de Santa Clara', why: 'Las reglas de admisión competitiva de SJSU suman 0.25 al promedio si completa la mayoría de las unidades transferibles en Santa Clara o Santa Cruz County (De Anza, Mission, SJCC, EVC, Foothill, West Valley, Gavilan o Cabrillo).' },
+        { label: 'Si su meta es SJSU, planear las unidades en un colegio del condado de Santa Clara', why: 'Las reglas de admisión competitiva de SJSU suman 0.25 al promedio si completa la mayoría de las unidades transferibles en Santa Clara o Santa Cruz County.' },
         { label: 'Presentar UC Transfer Admission Guarantee si su meta es una UC', why: 'Seis campus UC garantizan admisión a estudiantes de community college que cumplen los requisitos de promedio y cursos. Necesita 30 unidades transferibles a UC al presentar la solicitud y 60 para la primavera antes de transferirse.' }
       ]
     },

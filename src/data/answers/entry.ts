@@ -144,16 +144,6 @@ Empieza con las páginas oficiales de ayuda y pregunta en la oficina de ayuda fi
         source: { en: 'California Student Aid Commission', es: 'Comisión de Ayuda Estudiantil de California' },
         url: 'https://dream.csac.ca.gov/'
       },
-      {
-        label: { en: 'De Anza College Promise requirements', es: 'Requisitos de De Anza College Promise' },
-        source: { en: 'De Anza College', es: 'De Anza College' },
-        url: 'https://www.deanza.edu/promise/'
-      },
-      {
-        label: { en: 'Foothill College Promise requirements', es: 'Requisitos de Foothill College Promise' },
-        source: { en: 'Foothill College', es: 'Foothill College' },
-        url: 'https://www.foothill.edu/promise/'
-      }
     ],
     nextStep: {
       title: { en: 'Check the aid options for your college', es: 'Consulta las opciones de ayuda de tu colegio' },
@@ -168,12 +158,6 @@ Empieza con las páginas oficiales de ayuda y pregunta en la oficina de ayuda fi
           label: { en: 'Save college aid information to my plan', es: 'Guardar información de ayuda universitaria en mi plan' },
           resourceId: 'res-work-3'
         },
-        {
-          id: 'college-entry-site',
-          kind: 'open-link',
-          label: { en: 'Open De Anza College Promise', es: 'Abrir De Anza College Promise' },
-          url: 'https://www.deanza.edu/promise/'
-        }
       ]
     },
     resourceIds: ['res-work-3'],

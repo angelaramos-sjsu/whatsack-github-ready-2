@@ -79,7 +79,7 @@ Las universidades privadas y las de otros estados tienen su propia solicitud. **
           en: 'Start at community college, then transfer',
           es: 'Empezar en un colegio comunitario y transferirme'
         },
-        answerId: 'ans-sara-transfer'
+        answerId: 'ans-college-general-transfer'
       }
     ]
   },

@@ -369,25 +369,13 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
       es: '¿Hay asesoría personalizada en el campus?'
     },
     answer: {
-      en: `If you mean one-on-one financial aid or counseling help, contact the college office directly; this is not a medical clinic. Appointment and drop-in formats vary by campus and date. De Anza currently posts its own office hours and appointment information on the official page below. Ask the college what to bring and whether help with FAFSA, CADAA, or Promise programs is available.`,
-      es: `Si te refieres a asesoría individual de ayuda financiera o académica, comunícate directamente con la oficina del colegio; no es una clínica médica. Las citas y la atención sin cita varían según el campus y la fecha. De Anza publica sus horarios e información de citas en la página oficial de abajo. Pregunta qué debes llevar y si ofrecen ayuda con FAFSA, CADAA o programas Promise.`
+      en: `If you mean one-on-one financial aid or counseling help, contact the college office directly; this is not a medical clinic. Appointment and drop-in formats vary by campus and date. Ask the college what to bring and whether help with FAFSA, CADAA, or Promise programs is available.`,
+      es: `Si te refieres a asesoría individual de ayuda financiera o académica, comunícate directamente con la oficina del colegio; no es una clínica médica. Las citas y la atención sin cita varían según el campus y la fecha. Pregunta qué debes llevar y si ofrecen ayuda con FAFSA, CADAA o programas Promise.`
     },
     context: [
       { en: 'College goal', es: 'Meta universitaria' },
       { en: '1-on-1 advising', es: 'Asesoría personalizada' },
       { en: 'Cost & financial aid', es: 'Costo y ayuda financiera' }
-    ],
-    links: [
-      {
-        label: { en: 'De Anza College financial aid office', es: 'Oficina de ayuda financiera de De Anza College' },
-        source: { en: 'De Anza College', es: 'De Anza College' },
-        url: 'https://www.deanza.edu/financialaid/'
-      },
-      {
-        label: { en: 'Foothill College financial aid office', es: 'Oficina de ayuda financiera de Foothill College' },
-        source: { en: 'Foothill College', es: 'Foothill College' },
-        url: 'https://www.foothill.edu/financialaid/'
-      }
     ],
     nextStep: {
       title: { en: 'Check the college office’s current help options', es: 'Revisa las opciones actuales de ayuda del colegio' },
@@ -396,12 +384,6 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
         es: 'Usa la página oficial del campus para confirmar si actualmente hay citas o atención sin cita.'
       },
       actions: [
-        {
-          id: 'college-campus-link',
-          kind: 'open-link',
-          label: { en: 'Open De Anza financial aid page', es: 'Abrir la página de ayuda financiera de De Anza' },
-          url: 'https://www.deanza.edu/financialaid/'
-        },
         {
           id: 'college-campus-save',
           kind: 'save-plan',
@@ -429,18 +411,6 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
       { en: 'Cost & financial aid', es: 'Costo y ayuda financiera' },
       { en: 'Full-time enrollment', es: 'Inscripción de tiempo completo' }
     ],
-    links: [
-      {
-        label: { en: 'De Anza College Promise requirements', es: 'Requisitos de De Anza College Promise' },
-        source: { en: 'De Anza College', es: 'De Anza College' },
-        url: 'https://www.deanza.edu/promise/'
-      },
-      {
-        label: { en: 'Foothill College Promise requirements', es: 'Requisitos de Foothill College Promise' },
-        source: { en: 'Foothill College', es: 'Foothill College' },
-        url: 'https://www.foothill.edu/promise/'
-      }
-    ],
     nextStep: {
       title: { en: 'Check your Promise cohort eligibility before registering', es: 'Revisa tu elegibilidad antes de inscribirte' },
       detail: {
@@ -448,12 +418,6 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
         es: 'Antes de elegir cuántos cursos tomar, consulta los requisitos para tu campus y año de ingreso.'
       },
       actions: [
-        {
-          id: 'college-promise-link',
-          kind: 'open-link',
-          label: { en: 'Open De Anza Promise page', es: 'Abrir la página de De Anza Promise' },
-          url: 'https://www.deanza.edu/promise/'
-        },
         {
           id: 'college-promise-save',
           kind: 'save-plan',
