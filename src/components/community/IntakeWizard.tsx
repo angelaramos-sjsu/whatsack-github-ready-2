@@ -172,10 +172,10 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
   );
 
   return (
-    <section aria-labelledby="connector-intake-heading" className="rounded-3xl border-2 border-purple-200 bg-white p-5 shadow-sm sm:p-6">
+    <section aria-labelledby="connector-intake-heading" className="rounded-3xl border-2 border-emerald-200 bg-white p-5 shadow-sm sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-xs font-extrabold uppercase tracking-wider text-purple-800">
+          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-800">
             {c.questionOf} {position} / {total}
           </p>
           <h2 id="connector-intake-heading" className="text-lg font-extrabold text-slate-900">
@@ -198,9 +198,9 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
         aria-valuemax={total}
         aria-valuenow={position}
         aria-label={uiLanguage === 'en' ? 'Question progress' : 'Progreso de preguntas'}
-        className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-purple-100"
+        className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-emerald-100"
       >
-        <div className="h-full rounded-full bg-purple-700 transition-all" style={{ width: `${(position / total) * 100}%` }} />
+        <div className="h-full rounded-full bg-emerald-700 transition-all" style={{ width: `${(position / total) * 100}%` }} />
       </div>
 
       <h3
@@ -228,12 +228,12 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
                   aria-pressed={selected}
                   className={`flex min-h-[56px] items-center justify-between gap-3 rounded-2xl border-2 px-4 py-3 text-left text-sm font-bold transition-colors ${
                     selected
-                      ? 'border-purple-700 bg-purple-50 text-purple-950 ring-2 ring-purple-700/20'
+                      ? 'border-emerald-700 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-700/20'
                       : 'border-slate-300 bg-white text-slate-900 hover:bg-slate-50'
                   }`}
                 >
                   <span>{option.label[uiLanguage]}</span>
-                  {selected && <Check className="h-5 w-5 shrink-0 text-purple-800" aria-hidden="true" />}
+                  {selected && <Check className="h-5 w-5 shrink-0 text-emerald-800" aria-hidden="true" />}
                 </button>
               );
             })}
@@ -253,7 +253,7 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
                   aria-pressed={selected}
                   className={`flex min-h-[56px] items-center justify-between gap-3 rounded-2xl border-2 px-4 py-3 text-left text-sm font-bold transition-colors ${
                     selected
-                      ? 'border-purple-700 bg-purple-50 text-purple-950 ring-2 ring-purple-700/20'
+                      ? 'border-emerald-700 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-700/20'
                       : 'border-slate-300 bg-white text-slate-900 hover:bg-slate-50'
                   }`}
                 >
@@ -261,7 +261,7 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
                   <span
                     aria-hidden="true"
                     className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border-2 text-[11px] font-black ${
-                      selected ? 'border-purple-700 bg-purple-700 text-white' : 'border-slate-400 text-transparent'
+                      selected ? 'border-emerald-700 bg-emerald-700 text-white' : 'border-slate-400 text-transparent'
                     }`}
                   >
                     ✓
@@ -324,7 +324,7 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
                     zip: event.target.checked ? undefined : (draft as LocationPreference)?.zip
                   })
                 }
-                className="h-5 w-5 accent-purple-700"
+                className="h-5 w-5 accent-emerald-700"
               />
               <span className="text-sm font-bold text-slate-900">
                 {uiLanguage === 'en' ? 'Virtual — I would rather join from home' : 'Virtual — prefiero participar desde casa'}
@@ -372,7 +372,7 @@ export const IntakeWizard: React.FC<IntakeWizardProps> = ({
         <button
           type="button"
           onClick={handleContinue}
-          className="ml-auto inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-purple-700 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-purple-800"
+          className="ml-auto inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-emerald-800"
         >
           <span>{isLast ? c.finish : c.next}</span>
           <ArrowRight className="h-4 w-4" aria-hidden="true" />

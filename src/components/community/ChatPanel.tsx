@@ -50,7 +50,7 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
     <section aria-labelledby="connector-chat-heading" className="overflow-hidden rounded-3xl border-2 border-slate-200 bg-white">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-4 py-3">
         <h2 id="connector-chat-heading" className="flex items-center gap-2 text-base font-extrabold text-slate-900">
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-purple-700 text-white" aria-hidden="true">
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-700 text-white" aria-hidden="true">
             <Bot className="h-4 w-4" />
           </span>
           {c.chatTitle}
@@ -63,7 +63,7 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
               aria-pressed={readAloud}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl border-2 px-3 py-2 text-xs font-extrabold ${
                 readAloud
-                  ? 'border-purple-700 bg-purple-50 text-purple-950'
+                  ? 'border-emerald-700 bg-emerald-50 text-emerald-950'
                   : 'border-slate-300 bg-white text-slate-800 hover:bg-slate-100'
               }`}
             >
@@ -74,7 +74,7 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
           <button
             type="button"
             onClick={onOpenIntake}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-2 border-purple-700 bg-white px-3 py-2 text-xs font-extrabold text-purple-900 hover:bg-purple-50"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-2 border-emerald-700 bg-white px-3 py-2 text-xs font-extrabold text-emerald-900 hover:bg-emerald-50"
           >
             <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
             {c.startIntake}
@@ -92,14 +92,14 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
         {messages.map((message) => (
           <div key={message.id} className={`flex gap-2.5 ${message.sender === 'user' ? 'justify-end' : 'justify-start'}`}>
             {message.sender === 'assistant' && (
-              <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-900" aria-hidden="true">
+              <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-900" aria-hidden="true">
                 🌱
               </span>
             )}
             <div
               className={`max-w-[52rem] rounded-2xl px-4 py-3 ${
                 message.sender === 'user'
-                  ? 'bg-purple-700 text-white'
+                  ? 'bg-emerald-700 text-white'
                   : 'border border-slate-200 bg-slate-50 text-slate-900'
               }`}
             >
@@ -111,7 +111,7 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
                       key={chip}
                       type="button"
                       onClick={() => onChip(chip)}
-                      className="min-h-[40px] rounded-lg border border-purple-300 bg-white px-3 py-1.5 text-left text-xs font-bold text-purple-900 hover:bg-purple-50"
+                      className="min-h-[40px] rounded-lg border border-emerald-300 bg-white px-3 py-1.5 text-left text-xs font-bold text-emerald-900 hover:bg-emerald-50"
                     >
                       {chip}
                     </button>
@@ -165,7 +165,7 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
           <button
             type="submit"
             disabled={!input.trim()}
-            className="inline-flex min-h-[52px] items-center gap-2 rounded-xl bg-purple-700 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-purple-800 disabled:cursor-not-allowed disabled:opacity-40"
+            className="inline-flex min-h-[52px] items-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-40"
           >
             <Send className="h-4 w-4" aria-hidden="true" />
             {c.send}

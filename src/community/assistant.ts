@@ -53,20 +53,6 @@ export function describePreferences(preferences: ConnectorPreferences, language:
   return items;
 }
 
-function costText(program: CommunityProgram, language: Lang): string {
-  if (program.cost.free === true) return language === 'en' ? 'Free' : 'Gratis';
-  if (program.cost.detail) return program.cost.detail[language];
-  return language === 'en' ? 'Not confirmed.' : 'No confirmado.';
-}
-
-function scheduleText(program: CommunityProgram, language: Lang): string {
-  return (
-    program.time.detail?.[language] ??
-    program.time.days ??
-    (language === 'en' ? 'Not confirmed.' : 'No confirmado.')
-  );
-}
-
 function contactText(program: CommunityProgram, language: Lang): string | null {
   const c = connectorCopy[language];
   if (program.contact.phone && program.contact.phoneStatus === 'verified') {
@@ -99,8 +85,8 @@ function empathyFor(intent: RecognizedIntent | null | undefined, language: Lang)
   if (intent.signals.includes('cost')) {
     lines.push(
       language === 'en'
-        ? 'I will show free options first and mark anything whose cost is not confirmed.'
-        : 'Le mostraré primero las opciones gratuitas y marcaré lo que no tenga costo confirmado.'
+        ? 'I can look for activities listed as free.'
+        : 'Puedo buscar actividades que figuren como gratuitas.'
     );
   }
   if (intent.signals.includes('tech-trouble')) {
@@ -113,8 +99,8 @@ function empathyFor(intent: RecognizedIntent | null | undefined, language: Lang)
   if (intent.signals.includes('language-barrier')) {
     lines.push(
       language === 'en'
-        ? 'You can search in the language you prefer. I will only show programs that state they offer it, and I will mark language details that are not confirmed.'
-        : 'Puede buscar en el idioma que prefiera. Solo mostraré programas que indiquen que lo ofrecen y marcaré los idiomas que no estén confirmados.'
+        ? 'You can search in the language you prefer. Ask the organization about language support for the activity you choose.'
+        : 'Puede buscar en el idioma que prefiera. Pregunte a la organización por los idiomas disponibles para la actividad que elija.'
     );
   }
   if (intent.signals.includes('no-interests')) {
@@ -138,8 +124,7 @@ function matchSummaryLines(matches: ProgramMatch[], language: Lang): string[] {
       : program.city ?? (language === 'en' ? 'Not confirmed.' : 'No confirmado.');
     const parts = [
       `${index + 1}. ${program.organization}`,
-      `${program.activityName[language]} — ${where}`,
-      `${scheduleText(program, language)} · ${costText(program, language)}`
+      `${program.activityName[language]} — ${where}`
     ];
     const contact = contactText(program, language);
     if (contact) parts.push(contact);
@@ -180,8 +165,8 @@ export function composeAssistantReply(input: ReplyInput): AssistantReply {
   if (understood.length > 0) {
     paragraphs.push(
       language === 'en'
-        ? `I understood: ${joinList(understood, language)}.`
-        : `Entendí: ${joinList(understood, language)}.`
+        ? `Your search: ${joinList(understood, language)}.`
+        : `Su búsqueda: ${joinList(understood, language)}.`
     );
   }
 
@@ -192,11 +177,6 @@ export function composeAssistantReply(input: ReplyInput): AssistantReply {
         : `Encontré ${matches.length} ${matches.length === 1 ? 'opción posible' : 'opciones posibles'}. ${c.resultsSubtitle}`
     );
     paragraphs.push(matchSummaryLines(matches, language).join('\n\n'));
-    paragraphs.push(
-      language === 'en'
-        ? 'Open a card below for the full record, the official source, and contact options. Anything I could not confirm is marked “Not confirmed.”'
-        : 'Abra una tarjeta abajo para ver el registro completo, la fuente oficial y las opciones de contacto. Todo lo que no pude confirmar aparece como “No confirmado”.'
-    );
   } else if (matches && matches.length === 0) {
     paragraphs.push(`${c.noResultsTitle}\n${c.noResultsBody}`);
     paragraphs.push(c.noResultsTips.map((tip) => `• ${tip}`).join('\n'));
@@ -211,8 +191,8 @@ export function composeAssistantReply(input: ReplyInput): AssistantReply {
         ? `You can reach ${first.organization}: ${contact}`
         : `Puede comunicarse con ${first.organization}: ${contact}`
       : language === 'en'
-        ? `${first.organization} does not publish a confirmed phone number in this prototype. Use “View official source” or call 2-1-1.`
-        : `${first.organization} no publica un teléfono confirmado en este prototipo. Use “Ver fuente oficial” o llame al 2-1-1.`;
+        ? `${first.organization} has an official website with contact information. Select “Visit official website” on its card.`
+        : `${first.organization} tiene un sitio oficial con información de contacto. Seleccione «Visitar el sitio oficial» en su tarjeta.`;
     paragraphs.push(`${c.contactFirstTitle}\n${contactLine}`);
   }
 
@@ -274,7 +254,7 @@ export function composeContactReply(matches: ProgramMatch[], language: Lang): As
     return [
       `${program.organization}`,
       `  ${program.activityName[language]}`,
-      `  ${contact ?? (language === 'en' ? 'Phone: Not confirmed.' : 'Teléfono: No confirmado.')}`,
+      ...(contact ? [`  ${contact}`] : []),
       `  ${source}`
     ].join('\n');
   });

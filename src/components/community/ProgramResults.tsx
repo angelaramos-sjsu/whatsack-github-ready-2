@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { connectorCopy } from '../../community/copy';
 import { ProgramMatch, UiLanguage } from '../../community/types';
 import { ProgramCard } from './ProgramCard';
@@ -20,7 +20,6 @@ export const ProgramResults: React.FC<ProgramResultsProps> = ({
   onTalkToPerson
 }) => {
   const c = connectorCopy[uiLanguage];
-  const [openDetailsId, setOpenDetailsId] = useState<string | null>(null);
 
   return (
     <section aria-labelledby="connector-results-heading" className="space-y-4">
@@ -56,7 +55,7 @@ export const ProgramResults: React.FC<ProgramResultsProps> = ({
             <button
               type="button"
               onClick={onChangePreferences}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-purple-700 px-4 py-2.5 text-sm font-extrabold text-white hover:bg-purple-800"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-extrabold text-white hover:bg-emerald-800"
             >
               <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
               {c.changePreferences}
@@ -80,10 +79,6 @@ export const ProgramResults: React.FC<ProgramResultsProps> = ({
               key={match.program.id}
               match={match}
               uiLanguage={uiLanguage}
-              detailsOpen={openDetailsId === match.program.id}
-              onToggleDetails={() =>
-                setOpenDetailsId((current) => (current === match.program.id ? null : match.program.id))
-              }
               onChangePreferences={onChangePreferences}
             />
           ))}

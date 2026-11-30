@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { communityPrograms } from '../../data/communityPrograms';
+import { communityPrograms } from './programFixtures';
 import { composeAssistantReply, composeContactReply, composeWelcome } from '../assistant';
 import { connectorCopy } from '../copy';
 import { detectIntent, seedPreferencesFromIntent } from '../intent';
@@ -41,7 +41,7 @@ describe('language personalization', () => {
       language: 'es'
     });
 
-    expect(reply.text).toContain('Entendí');
+    expect(reply.text).toContain('Su búsqueda:');
     expect(reply.text).toContain('Casa Vecina');
     expect(reply.text).toContain('Español (Latinoamérica)');
     expect(reply.chips).toContain('Hablar con una persona');
@@ -63,7 +63,7 @@ describe('language personalization', () => {
 });
 
 describe('assistant result explanations', () => {
-  it('shows “Not confirmed.” for missing resource details', () => {
+  it('omits unavailable schedule and cost from summaries', () => {
     const matches = findMatchingPrograms(communityPrograms, emptyPreferences, { limit: 100 });
     const incomplete = matches.find((match) => match.program.id === 'demo-games-afternoon')!;
 
@@ -73,7 +73,7 @@ describe('assistant result explanations', () => {
       language: 'en'
     });
 
-    expect(reply.text).toContain('Not confirmed.');
+    expect(reply.text).not.toContain('Not confirmed. · Not confirmed.');
     expect(reply.text).toContain('Neighborhood Games Afternoon');
   });
 

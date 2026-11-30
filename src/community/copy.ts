@@ -33,8 +33,6 @@ export interface ConnectorCopy {
   readAloudOn: string;
   readAloudOff: string;
   listening: string;
-  demoPrompt: string;
-  rosaButton: string;
   resultsTitle: string;
   resultsSubtitle: string;
   showResults: string;
@@ -46,7 +44,6 @@ export interface ConnectorCopy {
   noResultsTips: string[];
   notConfirmed: string;
   verified: string;
-  demoRecord: string;
   realOrg: string;
   samplePhone: string;
   viewSource: string;
@@ -75,7 +72,6 @@ export interface ConnectorCopy {
   talkingToPersonTitle: string;
   talkingToPersonBody: string;
   twoOneOne: string;
-  warnings: string;
   warming: string;
   contactFirstTitle: string;
   detailsFor: string;
@@ -92,7 +88,7 @@ const en: ConnectorCopy = {
   badge: 'Community & social connection',
   title: 'Sprout Community Connector',
   subtitle:
-    'Find verified community programs, social groups and volunteer opportunities near you — with a real organization or person to contact.',
+    'Find a community organization and explore its activities on its official website.',
   intro:
     'Tell me what you are looking for in your own words. I can help find social groups, senior activities, cultural organizations, volunteering, and accessible events.',
   privacyTitle: 'Your privacy',
@@ -125,18 +121,16 @@ const en: ConnectorCopy = {
   readAloudOn: 'Read aloud on',
   readAloudOff: 'Read aloud off',
   listening: 'Listening…',
-  demoPrompt: 'Try an example',
-  rosaButton: 'Try Rosa’s situation',
   resultsTitle: 'Possible matches',
   resultsSubtitle:
-    'These are demonstration records unless marked as a real organization. Always confirm details with the organization before you go.',
+    'Visit an organization’s website for its current activities, hours and costs.',
   showResults: 'Show matching activities',
   talkToPerson: 'Speak with a person',
   changePreferences: 'Change preferences',
   matchesFound: 'matches shown',
-  noResultsTitle: 'No confirmed matches yet',
+  noResultsTitle: 'No matches in this directory',
   noResultsBody:
-    'I could not find a program that matches all of your preferences. I will not invent a result. You can widen the search or ask to speak with a person.',
+    'Try a nearby city or change a preference to search again.',
   noResultsTips: [
     'Try a nearby city or “virtual” instead of a specific ZIP code.',
     'Remove a time or accessibility preference to see more options.',
@@ -144,10 +138,9 @@ const en: ConnectorCopy = {
   ],
   notConfirmed: 'Not confirmed.',
   verified: 'Demo record reviewed',
-  demoRecord: 'Sample record — fictional organization',
   realOrg: 'Real organization — program details not confirmed',
   samplePhone: 'Sample number — not a real phone line',
-  viewSource: 'View official source',
+  viewSource: 'Visit official website',
   call: 'Call',
   noVerifiedPhone: 'No verified phone number',
   reviewDetails: 'Review details',
@@ -176,7 +169,6 @@ const en: ConnectorCopy = {
     'Here is how to reach the organizations above. If a program has no confirmed phone number, use its official website, or call 2-1-1 for free local navigation.',
   twoOneOne:
     'Call 2-1-1 for free community services navigation in Santa Clara County. Interpreters are available.',
-  warnings: 'Things to confirm',
   warming: '',
   contactFirstTitle: 'Talk to the organizer first',
   detailsFor: 'Details for',
@@ -193,7 +185,7 @@ const es: ConnectorCopy = {
   badge: 'Comunidad y conexión social',
   title: 'Conector Comunitario Sprout',
   subtitle:
-    'Encuentre programas comunitarios verificados, grupos sociales y oportunidades de voluntariado cerca de usted, con una organización o persona real para contactar.',
+    'Encuentre una organización comunitaria y explore sus actividades en su sitio web oficial.',
   intro:
     'Dígame qué busca con sus propias palabras. Puedo ayudarle a encontrar grupos sociales, actividades para adultos mayores, organizaciones culturales, voluntariado y eventos accesibles.',
   privacyTitle: 'Su privacidad',
@@ -226,18 +218,16 @@ const es: ConnectorCopy = {
   readAloudOn: 'Lectura en voz alta activada',
   readAloudOff: 'Lectura en voz alta desactivada',
   listening: 'Escuchando…',
-  demoPrompt: 'Ver un ejemplo',
-  rosaButton: 'Probar la situación de Rosa',
   resultsTitle: 'Posibles opciones',
   resultsSubtitle:
-    'Estos son registros de demostración, salvo que se indique que son una organización real. Confirme siempre los detalles con la organización antes de ir.',
+    'Consulte las actividades, los horarios y los costos actuales en el sitio web de cada organización.',
   showResults: 'Mostrar actividades',
   talkToPerson: 'Hablar con una persona',
   changePreferences: 'Cambiar preferencias',
   matchesFound: 'opciones mostradas',
-  noResultsTitle: 'Aún no hay opciones confirmadas',
+  noResultsTitle: 'No hay coincidencias en este directorio',
   noResultsBody:
-    'No encontré un programa que cumpla todas sus preferencias. No voy a inventar un resultado. Puede ampliar la búsqueda o pedir hablar con una persona.',
+    'Pruebe con una ciudad cercana o cambie una preferencia para volver a buscar.',
   noResultsTips: [
     'Pruebe una ciudad cercana o “virtual” en lugar de un código postal específico.',
     'Quite una preferencia de horario o accesibilidad para ver más opciones.',
@@ -245,10 +235,9 @@ const es: ConnectorCopy = {
   ],
   notConfirmed: 'No confirmado.',
   verified: 'Registro de demostración revisado',
-  demoRecord: 'Registro de ejemplo — organización ficticia',
   realOrg: 'Organización real — detalles del programa no confirmados',
   samplePhone: 'Número de ejemplo — no es una línea telefónica real',
-  viewSource: 'Ver fuente oficial',
+  viewSource: 'Visitar el sitio oficial',
   call: 'Llamar',
   noVerifiedPhone: 'Sin teléfono verificado',
   reviewDetails: 'Revisar detalles',
@@ -277,7 +266,6 @@ const es: ConnectorCopy = {
     'Así puede comunicarse con las organizaciones anteriores. Si un programa no tiene teléfono confirmado, use su sitio web oficial o llame al 2-1-1 para recibir orientación local gratuita.',
   twoOneOne:
     'Llame al 2-1-1 para orientación gratuita sobre servicios comunitarios en el Condado de Santa Clara. Hay intérpretes disponibles.',
-  warnings: 'Qué conviene confirmar',
   warming: '',
   contactFirstTitle: 'Hable primero con la organización',
   detailsFor: 'Detalles de',

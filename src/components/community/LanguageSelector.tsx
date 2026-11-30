@@ -39,7 +39,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
             id={`${idPrefix}-code`}
             value={value?.noPreference ? 'other' : value?.code ?? ''}
             onChange={(event) => handleCodeChange(event.target.value as ConnectorLanguageCode)}
-            className="w-full min-h-[52px] pl-10 pr-3 py-3 rounded-xl border-2 border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-purple-700"
+            className="w-full min-h-[52px] pl-10 pr-3 py-3 rounded-xl border-2 border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-emerald-700"
           >
             <option value="" disabled>
               {uiLanguage === 'en' ? 'Choose a language' : 'Elija un idioma'}
@@ -67,7 +67,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
                 variety: (event.target.value || null) as LanguagePreference['variety']
               })
             }
-            className="w-full min-h-[52px] px-3 py-3 rounded-xl border-2 border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-purple-700"
+            className="w-full min-h-[52px] px-3 py-3 rounded-xl border-2 border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-emerald-700"
           >
             <option value="">{uiLanguage === 'en' ? 'No variety specified' : 'Sin variedad específica'}</option>
             {varieties.map((variety) => (

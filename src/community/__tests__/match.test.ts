@@ -1,5 +1,6 @@
+import { communityPrograms as directory } from '../../data/communityPrograms';
 import { describe, expect, it } from 'vitest';
-import { communityPrograms } from '../../data/communityPrograms';
+import { communityPrograms } from './programFixtures';
 import { detectIntent, seedPreferencesFromIntent } from '../intent';
 import { emptyPreferences } from '../intake';
 import { findMatchingPrograms, getMissingFields, isStale } from '../match';
@@ -194,4 +195,12 @@ describe('no-result responses', () => {
     };
     expect(findMatchingPrograms(communityPrograms, preferences)).toEqual([]);
   });
+});
+
+it('publishes only directory organizations with official websites', () => {
+  expect(directory.length).toBeGreaterThan(0);
+  for (const program of directory) {
+    expect(program.recordType).toBe('directory');
+    expect(program.officialSource).toMatch(/^https:\/\//);
+  }
 });

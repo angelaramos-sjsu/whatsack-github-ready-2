@@ -29,7 +29,7 @@ import { useSpeech } from '../../community/useSpeech';
 import { ChatPanel } from './ChatPanel';
 import { IntakeWizard } from './IntakeWizard';
 import { ProgramResults } from './ProgramResults';
-import { Globe2, HeartHandshake, Lock, Phone, RotateCcw, Sparkles } from 'lucide-react';
+import { Globe2, HeartHandshake, Lock, Phone, RotateCcw } from 'lucide-react';
 
 interface CommunityConnectorProps {
   currentLanguage: Language;
@@ -41,6 +41,7 @@ interface SavedConversation {
   messages: ConnectorChatMessage[];
   preferences: typeof emptyPreferences;
   savedAt: string;
+  directoryOnly?: boolean;
 }
 
 function loadSaved(): SavedConversation | null {
@@ -50,6 +51,8 @@ function loadSaved(): SavedConversation | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as SavedConversation;
     if (!parsed || !Array.isArray(parsed.messages)) return null;
+    // Older assistant replies may recommend retired fictional listings.
+    if (!parsed.directoryOnly) parsed.messages = parsed.messages.filter(message => message.sender === 'user');
     return parsed;
   } catch {
     return null;
@@ -107,7 +110,7 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
       if (saveOnDevice) {
         window.localStorage.setItem(
           STORAGE_KEY,
-          JSON.stringify({ messages, preferences, savedAt: new Date().toISOString() })
+          JSON.stringify({ messages, preferences, directoryOnly: true, savedAt: new Date().toISOString() })
         );
       } else {
         window.localStorage.removeItem(STORAGE_KEY);
@@ -330,44 +333,13 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
     }
   };
 
-  const handleRosaExample = () => {
-    const rosaMessage =
-      'Me siento un poco sola durante la semana. Me gustaría encontrar actividades donde pueda conocer a otras personas que hablen español.';
-    const seed = {
-      ...emptyPreferences,
-      location: { city: 'San Jose', virtual: false },
-      language: { code: 'es' as const, variety: 'latin-america' as const },
-      goals: ['meet-people' as const]
-    };
-    const intent = detectIntent(rosaMessage);
-    const nextPreferences = seedPreferencesFromIntent(seed, intent);
-    setPreferences(nextPreferences);
-    setIntake(createIntakeState(answersFromPreferences(nextPreferences)));
-    pushUser(rosaMessage);
-
-    const found = findMatchingPrograms(communityPrograms, nextPreferences);
-    setMatches(found);
-    setHasSearched(true);
-    appendAssistant(
-      composeAssistantReply({
-        preferences: nextPreferences,
-        intent,
-        matches: found,
-        language: 'es',
-        nextQuestion: null
-      })
-    );
-    appendAssistant(composeContactReply(found, 'es'));
-    scrollToResults();
-  };
-
   const preferenceSummary = describePreferences(preferences, uiLanguage);
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <header className="border-b border-slate-200 bg-gradient-to-b from-purple-50 to-white">
+      <header className="border-b border-slate-200 bg-gradient-to-b from-emerald-50 to-white">
         <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 rounded-full border border-purple-300 bg-white px-3.5 py-1.5 text-xs font-extrabold text-purple-900">
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-300 bg-white px-3.5 py-1.5 text-xs font-extrabold text-emerald-900">
             <HeartHandshake className="h-4 w-4" aria-hidden="true" />
             <span>{c.badge}</span>
           </div>
@@ -377,14 +349,6 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
               <p className="mt-2 text-base font-medium leading-relaxed text-slate-700">{c.subtitle}</p>
             </div>
             <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={handleRosaExample}
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-purple-700 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-purple-800"
-              >
-                <Sparkles className="h-4 w-4" aria-hidden="true" />
-                {c.rosaButton}
-              </button>
               <button
                 type="button"
                 onClick={handleResetAll}
@@ -400,15 +364,15 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,1fr)_360px] lg:px-8">
         <main className="space-y-6">
-          <section aria-labelledby="connector-privacy-heading" className="rounded-2xl border border-purple-200 bg-white p-4">
+          <section aria-labelledby="connector-privacy-heading" className="rounded-2xl border border-emerald-200 bg-white p-4">
             <h2 id="connector-privacy-heading" className="flex items-center gap-2 text-sm font-extrabold text-slate-900">
-              <Lock className="h-4 w-4 text-purple-700" aria-hidden="true" />
+              <Lock className="h-4 w-4 text-emerald-700" aria-hidden="true" />
               {c.privacyTitle}
             </h2>
             <p className="mt-1 text-sm font-medium leading-relaxed text-slate-700">{c.privacyBody}</p>
             <p className="mt-1 text-xs font-semibold text-slate-600">{c.privacyDetail}</p>
             {restoredSession && (
-              <p className="mt-2 rounded-lg bg-purple-50 px-3 py-1.5 text-xs font-bold text-purple-900">
+              <p className="mt-2 rounded-lg bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-900">
                 {c.savedSession}
               </p>
             )}
@@ -457,22 +421,12 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
             />
           </div>
 
-          <section aria-labelledby="connector-about-data" className="rounded-2xl border border-amber-300 bg-amber-50 p-4">
-            <h2 id="connector-about-data" className="text-sm font-extrabold text-amber-950">
-              {uiLanguage === 'en' ? 'About this data' : 'Sobre estos datos'}
-            </h2>
-            <p className="mt-1 text-xs font-semibold leading-relaxed text-amber-950">
-              {uiLanguage === 'en'
-                ? 'Records marked “Sample record” are fictional demonstration data and are never presented as verified real-world results. Real organization entries come from the project directory and contain only published name, address and website; program details must be confirmed with the organization.'
-                : 'Los registros marcados “Registro de ejemplo” son datos ficticios de demostración y nunca se presentan como resultados reales verificados. Las organizaciones reales provienen del directorio del proyecto y solo contienen nombre, dirección y sitio web publicados; los detalles del programa deben confirmarse con la organización.'}
-            </p>
-          </section>
         </main>
 
         <aside className="space-y-4">
           <section aria-labelledby="connector-preferences-heading" className="rounded-3xl border-2 border-slate-200 bg-white p-5">
             <h2 id="connector-preferences-heading" className="flex items-center gap-2 text-base font-extrabold text-slate-900">
-              <Globe2 className="h-4 w-4 text-purple-700" aria-hidden="true" />
+              <Globe2 className="h-4 w-4 text-emerald-700" aria-hidden="true" />
               {uiLanguage === 'en' ? 'What Sprout knows' : 'Lo que Sprout sabe'}
             </h2>
             {preferenceSummary.length === 0 ? (
@@ -500,7 +454,7 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
               <button
                 type="button"
                 onClick={openIntake}
-                className="w-full min-h-[48px] rounded-xl bg-purple-700 px-4 py-2.5 text-sm font-extrabold text-white hover:bg-purple-800"
+                className="w-full min-h-[48px] rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-extrabold text-white hover:bg-emerald-800"
               >
                 {c.startIntake}
               </button>
@@ -532,7 +486,7 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
                 type="checkbox"
                 checked={saveOnDevice}
                 onChange={(event) => setSaveOnDevice(event.target.checked)}
-                className="mt-0.5 h-5 w-5 accent-purple-700"
+                className="mt-0.5 h-5 w-5 accent-emerald-700"
               />
               <span className="text-sm font-bold text-slate-900">{c.saveToggle}</span>
             </label>
@@ -574,7 +528,7 @@ export const CommunityConnector: React.FC<CommunityConnectorProps> = ({ currentL
                   key={example}
                   type="button"
                   onClick={() => handleSend(example)}
-                  className="rounded-xl border border-purple-200 bg-purple-50 px-3 py-2 text-left text-xs font-bold text-purple-950 hover:bg-purple-100"
+                  className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-left text-xs font-bold text-emerald-950 hover:bg-emerald-100"
                 >
                   {example}
                 </button>
