@@ -3,7 +3,6 @@ import { CategoryId, Language } from '../types';
 import { translations } from '../data/translations';
 import { directoryEntries } from '../data/directory';
 import { OhloneFinancialAidDialog } from './OhloneFinancialAidDialog';
-import { CommunityConnector } from './community/CommunityConnector';
 import { directoryCategoryLabels, directoryCategoryOrder } from './CategoryTabs';
 
 interface CommunityDirectoryProps {
@@ -152,25 +151,6 @@ export const CommunityDirectory: React.FC<CommunityDirectoryProps> = ({
           ))}
         </select>
       </div>
-
-      {/* The optional conversational Community Guide lives inside the Community resource filter. */}
-      {(selectedCategory === 'community' || (selectedCategory === 'all' && selectedNeeds.includes('community'))) && (
-        <details className="mt-5 rounded-2xl border border-[#cdeedd] bg-[#f7fdfa] p-4 sm:p-5">
-          <summary className="cursor-pointer text-base font-semibold text-[#03543b] focus-visible:outline-2 focus-visible:outline-offset-4">
-            {currentLanguage === 'en'
-              ? 'Explore community activities with the Community Guide'
-              : 'Explore actividades comunitarias con la guía comunitaria'}
-          </summary>
-          <p className="mt-3 text-sm text-[#414155]">
-            {currentLanguage === 'en'
-              ? 'Optional guided questions can help you explore social activities, language preferences, transportation and accessibility. Directory listings remain available below.'
-              : 'Las preguntas opcionales le ayudan a explorar actividades sociales, idiomas, transporte y accesibilidad. Los recursos del directorio siguen disponibles abajo.'}
-          </p>
-          <div className="mt-4 overflow-hidden rounded-xl">
-            <CommunityConnector currentLanguage={currentLanguage} />
-          </div>
-        </details>
-      )}
 
       {/* Listings */}
       {matches.length === 0 ? (
