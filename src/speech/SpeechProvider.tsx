@@ -17,6 +17,7 @@ export interface SpeechItem {
   label: string;
   text: string;
   kind: SpeechKind;
+  language?: Language;
 }
 
 export type SpeechStatus = 'idle' | 'playing' | 'paused';
@@ -58,8 +59,7 @@ const PREFERRED_VOICE = /natural|neural|enhanced|premium|google|samantha|aria|je
 const pickVoice = (voices: SpeechSynthesisVoice[], lang: string): SpeechSynthesisVoice | null => {
   if (voices.length === 0) return null;
   const base = lang.slice(0, 2).toLowerCase();
-  const matching = voices.filter((voice) => voice.lang.replace('_', '-').toLowerCase().startsWith(base));
-  const pool = matching.length > 0 ? matching : voices;
+  const pool = voices.filter(voice => voice.lang.toLowerCase().split(/[-_]/)[0] === base);
   return (
     pool.find((voice) => PREFERRED_VOICE.test(voice.name) && voice.localService) ??
     pool.find((voice) => PREFERRED_VOICE.test(voice.name)) ??
@@ -95,7 +95,7 @@ export const SpeechProvider: React.FC<SpeechProviderProps> = ({ language, resetK
     const synth = window.speechSynthesis;
     const loadVoices = () => {
       const available = synth.getVoices();
-      if (available.length > 0) voicesRef.current = available;
+      voicesRef.current = available;
     };
     loadVoices();
     synth.addEventListener('voiceschanged', loadVoices);
@@ -118,12 +118,22 @@ export const SpeechProvider: React.FC<SpeechProviderProps> = ({ language, resetK
     (item: SpeechItem) => {
       if (!supported) return;
       const synth = window.speechSynthesis;
-      // Never let two passages play over each other.
+      // Ignore cancellation events from a previous passage.
+      utteranceRef.current = null;
       synth.cancel();
 
       const utterance = new SpeechSynthesisUtterance(item.text);
-      utterance.lang = language === 'es' ? 'es-US' : 'en-US';
-      const voice = pickVoice(voicesRef.current, utterance.lang);
+      const spokenLanguage = item.language ?? language;
+      utterance.lang = spokenLanguage === 'es' ? 'es-US' : 'en-US';
+      const available = synth.getVoices();
+      const voice = pickVoice(available.length ? available : voicesRef.current, utterance.lang);
+      if (!voice && spokenLanguage === 'es') {
+        currentRef.current = item;
+        setCurrent(item);
+        setStatus('idle');
+        setProblem('Este navegador no tiene una voz en español disponible.');
+        return;
+      }
       if (voice) utterance.voice = voice;
       utterance.rate = 0.95;
       utterance.pitch = 1;
@@ -140,14 +150,14 @@ export const SpeechProvider: React.FC<SpeechProviderProps> = ({ language, resetK
       utterance.onerror = (event) => {
         if (utteranceRef.current !== utterance) return;
         // A failed start (often no installed voice) should say so, not go silent.
-        utteranceRef.current = null;
-        setStatus('idle');
         if (event.error === 'interrupted' || event.error === 'canceled') {
           finish();
           return;
         }
+        utteranceRef.current = null;
+        setStatus('idle');
         setProblem(
-          language === 'es'
+          spokenLanguage === 'es'
             ? 'No se pudo iniciar la lectura en este navegador. El texto sigue visible abajo.'
             : 'Read aloud could not start in this browser. The text stays visible below.'
         );

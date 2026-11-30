@@ -31,6 +31,17 @@ import { HomeHowItWorks } from './components/HomeHowItWorks';
 import { ExtensionSidebar } from './components/ExtensionSidebar';
 import type { CompanionState } from './components/ExtensionSidebar';
 
+const aboutSections = [
+  { id: 'about-how',
+    title: { en: 'How it works', es: 'Cómo funciona' },
+    text: { en: 'Ask a question or choose a category. Open the resource directory to view organization websites. Save useful items in My Next Steps.', es: 'Haga una pregunta o elija una categoría. Visite el directorio para ver sitios de organizaciones. Guarde recursos en Mis Próximos Pasos.' }
+  },
+  { id: 'about-listings',
+    title: { en: 'What is real?', es: '¿Qué es real?' },
+    text: { en: 'Organization listings link to real websites, but details can change. Chat answers and demonstrations are for class testing only. Check each organization website before making plans.', es: 'El directorio enlaza a sitios reales, pero los datos pueden cambiar. Las respuestas del chatbot y las demostraciones son solo para pruebas de clase. Revise el sitio oficial antes de hacer planes.' }
+  },
+];
+
 export function App() {
   const [currentLanguage, setCurrentLanguage] = useState<Language>('en');
   const [activeView, setActiveView] = useState<'home' | 'copilot' | 'resources' | 'about'>('home');
@@ -311,18 +322,14 @@ export function App() {
               ? 'WhatSack is a student-made website that helps people explore support for school, work, food, mental health, and community life in Silicon Valley.'
               : 'WhatSack es un sitio creado por estudiantes para explorar ayuda con estudios, trabajo, comida, salud mental y servicios comunitarios en Silicon Valley.'}
           </p>
-          <h2 className="qc-about-h2">{currentLanguage === 'en' ? 'How it works' : 'Cómo funciona'}</h2>
-          <p className="qc-dsub">
-            {currentLanguage === 'en'
-              ? 'Ask a question or choose a category. Open the resource directory to view organization websites. Save useful items in My Next Steps.'
-              : 'Haga una pregunta o elija una categoría. Visite el directorio para ver sitios de organizaciones. Guarde recursos en Mis Próximos Pasos.'}
-          </p>
-          <h2 className="qc-about-h2">{currentLanguage === 'en' ? 'What is real?' : '¿Qué es real?'}</h2>
-          <p className="qc-dsub">
-            {currentLanguage === 'en'
-              ? 'Organization listings link to real websites, but details can change. Chat answers and demonstrations are for class testing only. Check each organization website before making plans.'
-              : 'El directorio enlaza a sitios reales, pero los datos pueden cambiar. Las respuestas del chatbot y las demostraciones son solo para pruebas de clase. Revise el sitio oficial antes de hacer planes.'}
-          </p>
+          {aboutSections.map(section => (
+            <React.Fragment key={section.id}>
+              <h2 className="qc-about-h2">{section.title[currentLanguage]}</h2>
+              <p className="qc-dsub">{section.text[currentLanguage]}</p>
+              <ReadAloudButton menuOnly id={section.id} language={currentLanguage}
+                label={section.title[currentLanguage]} text={section.text[currentLanguage]} />
+            </React.Fragment>
+          ))}
           <button type="button" className="qc-btn-sm mt-8" onClick={() => setIsDisclaimerOpen(true)}>
             {currentLanguage === 'en' ? 'Read the safety notice' : 'Leer el aviso de seguridad'}
           </button>

@@ -15,6 +15,7 @@ interface ReadAloudButtonProps {
   language?: Language;
   tone?: 'light' | 'dark';
   className?: string;
+  menuOnly?: boolean;
 }
 
 /**
@@ -28,6 +29,7 @@ export const ReadAloudButton: React.FC<ReadAloudButtonProps> = ({
   kind = 'instructions',
   language = 'en',
   tone = 'light',
+  menuOnly = false,
   className = ''
 }) => {
   const { supported, status, current, registerItem, unregisterItem, toggleItem } = useSpeech();
@@ -37,6 +39,8 @@ export const ReadAloudButton: React.FC<ReadAloudButtonProps> = ({
     registerItem(item);
     return () => unregisterItem(item.id);
   }, [item, registerItem, unregisterItem]);
+
+  if (menuOnly) return null;
 
   const isCurrent = current?.id === id;
   const isPlaying = isCurrent && status === 'playing';

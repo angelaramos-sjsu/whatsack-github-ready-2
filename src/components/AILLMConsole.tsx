@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect, useLayoutEffect } from 'react';
 import { Language, DemonstrationResource } from '../types';
 import { translations } from '../data/translations';
 import { demonstrationResources } from '../data/resources';
+import { AnswerSpeaker } from '../speech/AnswerSpeaker';
 import { ScriptedAnswerExtras } from './ScriptedAnswerExtras';
 import { PathwayChoiceList } from './PathwayChoiceList';
 import { ExploreOtherSupport } from './ExploreOtherSupport';
@@ -493,6 +494,9 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
       <div ref={messagesContainerRef} className="flex-1 min-h-0 max-w-5xl w-full mx-auto p-4 sm:p-6 overflow-y-auto space-y-5">
         {messages.map((msg, messageIndex) => {
           const isLlm = msg.sender === 'llm';
+          const replyLanguage = msg.language ?? currentLanguage;
+          const messageText = msg.scriptedAnswer?.answer[replyLanguage]
+            ?? (msg.id === 'msg-init-1' ? greetingMessage.text : msg.text);
           const recommendedFollowUpIds = isLlm && msg.scriptedAnswer
             ? getRelevantFollowUpIds(msg.scriptedAnswer)
             : [];
@@ -527,6 +531,7 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
                       <>
                         <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
                         <span>{currentLanguage === 'en' ? 'Sackie guide' : 'Guía de Sackie'}</span>
+                        {isLlm && <AnswerSpeaker id={msg.id} language={replyLanguage} text={messageText} />}
                       </>
                     )}
                   </span>
@@ -535,13 +540,7 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
 
                 {/* Message Text Content */}
                 <div className="text-base leading-7 whitespace-pre-wrap font-sans space-y-2 break-words">
-                  {msg.sender === 'llm'
-                    ? renderScriptedAnswer(
-                        msg.scriptedAnswer
-                          ? msg.scriptedAnswer.answer[msg.language ?? currentLanguage]
-                          : msg.id === 'msg-init-1' ? greetingMessage.text : msg.text
-                      )
-                    : msg.text}
+                  {isLlm ? renderScriptedAnswer(messageText) : messageText}
                 </div>
 
                 {isLlm && msg.scriptedAnswer?.topic === 'fallback' && onOpenIntroductionForm && (
