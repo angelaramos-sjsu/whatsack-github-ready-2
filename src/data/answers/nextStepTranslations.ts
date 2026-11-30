@@ -113,9 +113,9 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Sofia, node h.
     h: {
       keepInMind: [
-        'Entre el 10 y el 40 por ciento de quienes planean ir al colegio no se inscribe en otoño; la cifra es alrededor del 40 por ciento para quienes planean ir a un community college.',
-        'Los recordatorios para tareas concretas redujeron la pérdida de inscripción en 21 por ciento en Georgia State. Una lista con fechas ayuda.',
-        "Consulte qué solicitudes y requisitos de inscripción corresponden a las exenciones de cuotas y becas de su colegio."
+        "Use las fechas límite de su portal estudiantil. Programe un recordatorio para cada trámite y confirme que el colegio recibió lo que envió.",
+        "Si le preocupa la cuota de inscripción de un colegio comunitario de California, pregunte por la California College Promise Grant. Hay una solicitud específica para pedir la exención de cuotas.",
+        "Cada beca Promise local tiene sus propias reglas. Pregunte si su programa exige una solicitud de ayuda financiera o un número mínimo de unidades."
       ],
       options: [
         { label: "Revise si hay mensajes de ayuda financiera", why: "Revise el portal estudiantil para saber qué documentos faltan, cómo entregarlos de forma segura y cuál es su plazo." },

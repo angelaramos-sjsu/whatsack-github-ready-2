@@ -157,7 +157,8 @@
               "cost": "Free",
               "language": "unknown",
               "source": "https://www.calstate.edu/apply/transfer/pages/ccc-associate-degree-for-transfer.aspx",
-              "source2": "https://www2.sjsu.edu/admissions/impaction/supplemental-application-transfers/supplemental-app-help-guide.php"
+              "source2": "https://www2.sjsu.edu/admissions/impaction/supplemental-application-transfers/supplemental-app-help-guide.php",
+              "source2Label": {"en": "SJSU transfer application guide", "es": "Guía de la solicitud de transferencia a SJSU"}
             },
             {
               "label": "Sign a CSU Transfer Success Pathway agreement for a guaranteed campus and major",
@@ -226,7 +227,8 @@
               "language": "English, Spanish, Mandarin, and other languages by session",
               "prepare": "Choose the school year you plan to attend. Check which tax year and documents your application requires.",
               "source": "https://cash4college.csac.ca.gov/",
-              "source2": "https://www.csac.ca.gov/cash-college"
+              "source2": "https://www.csac.ca.gov/cash-college",
+              "source2Label": {"en": "About Cash for College", "es": "Información sobre Cash for College"}
             },
             {
               "label": "Confirm your Cal Grant GPA was submitted",
@@ -238,7 +240,8 @@
               "cost": "Free",
               "language": "English, Spanish",
               "source": "https://www.csac.ca.gov/post/cal-grant-community-college-entitlement-award",
-              "source2": "https://www.csac.ca.gov/sites/main/files/file-attachments/cal_grant_one_pager.pdf"
+              "source2": "https://www.csac.ca.gov/sites/main/files/file-attachments/cal_grant_one_pager.pdf",
+              "source2Label": {"en": "Cal Grant overview", "es": "Información sobre Cal Grant"}
             },
             {
               "label": "Ask whether EOPS is available at your college",
@@ -272,7 +275,8 @@
               "language": "unknown",
               "prepare": "Layoff notice or EDD award letter, recent pay stubs, a short written explanation",
               "source": "https://studentaid.gov/help/reporting-special-financial-circumstances",
-              "source2": "https://studentaid.gov/help-center/answers/article/what-is-professional-judgment"
+              "source2": "https://studentaid.gov/help-center/answers/article/what-is-professional-judgment",
+              "source2Label": {"en": "Request a financial aid adjustment", "es": "Solicitar una revisión de la ayuda financiera"}
             },
             {
               "label": "Get application help from GetCalFresh",
@@ -355,9 +359,9 @@
           "id": "h",
           "stage": "After graduation (new)",
           "keep_in_mind": [
-            "10 to 40 percent of college-intending graduates never enroll in the fall; about 40 percent for community-college-bound students.",
-            "Task-specific reminders cut melt 21 percent at Georgia State; a dated checklist is the right format.",
-            "Check which applications your college requires for fee waivers and scholarships, including enrollment requirements."
+            "Use the deadlines in your college portal. Add a reminder for each item and check that the college received what you sent.",
+            "If a California community college enrollment fee is a concern, ask financial aid about the California College Promise Grant. A separate fee-waiver application is available.",
+            "Local Promise scholarships have their own rules. Ask whether your program requires a financial aid application or a minimum number of units."
           ],
           "options": [
             {
@@ -395,12 +399,11 @@
               "why": "Book and supply costs vary by course. Check the materials list for each class and look for sections marked Zero Textbook Cost.",
               "who": "College bookstore / class schedule ZTC filter",
               "area": "Your college",
-              "contact": "Class schedule (ZTC icon required by AB 607 cost display)",
+              "contact": "Your college’s class schedule",
               "deadline": "Before the first day of class",
               "cost": "Varies",
               "language": "unknown",
-              "source": "https://www.cccco.edu/about-us/chancellors-office/divisions/educational-services-and-support/burden-free-instructional-materials/understanding-instructional-materials/",
-              "source2": "https://www.cccco.edu/about-us/news-and-media/press-releases/2026-ztc-program-recognized-for-saving-ca-community-college-students-33-million/"
+              "source": "https://www.cccco.edu/about-us/chancellors-office/divisions/educational-services-and-support/burden-free-instructional-materials/understanding-instructional-materials/"
             }
           ]
         },
@@ -462,7 +465,8 @@
               "language": "unknown",
               "prepare": "Layoff letter or EDD documents, ID, work authorization, résumé",
               "source": "https://www.work2future.org/jobseekers/",
-              "source2": "https://www.work2future.org/skills/"
+              "source2": "https://www.work2future.org/skills/",
+              "source2Label": {"en": "Explore work2future skills training", "es": "Explorar la capacitación de work2future"}
             },
             {
               "label": "Register with NOVAworks (Sunnyvale) if you live in north county",
@@ -474,7 +478,8 @@
               "cost": "Free",
               "language": "unknown",
               "source": "https://novaworks.org/career-seekers/training/",
-              "source2": "https://edd.ca.gov/en/newsroom/benefitting-californians/benefiting-californians-2026/from-layoff-to-moving-forward/"
+              "source2": "https://edd.ca.gov/en/newsroom/benefitting-californians/benefiting-californians-2026/from-layoff-to-moving-forward/",
+              "source2Label": {"en": "EDD resources after a layoff", "es": "Recursos del EDD después de un despido"}
             }
           ]
         },
@@ -498,7 +503,8 @@
               "language": "English, Spanish (phone)",
               "prepare": "Training occupation or career goal; expected provider and dates",
               "source": "https://edd.ca.gov/en/unemployment/California_Training_Benefits/",
-              "source2": "https://edd.ca.gov/en/unemployment/qualifying_for_a_training_extension/"
+              "source2": "https://edd.ca.gov/en/unemployment/qualifying_for_a_training_extension/",
+              "source2Label": {"en": "Check eligibility for a training extension", "es": "Consultar los requisitos para una extensión por capacitación"}
             },
             {
               "label": "Report your training start date the week you begin",
@@ -511,7 +517,8 @@
               "language": "English, Spanish",
               "prepare": "Dates and schedule of attendance, breaks, training occupation, school information",
               "source": "https://edd.ca.gov/en/unemployment/FAQ_-_California_Training_Benefits/",
-              "source2": "https://edd.ca.gov/en/unemployment/how_to_report_school_or_training/"
+              "source2": "https://edd.ca.gov/en/unemployment/how_to_report_school_or_training/",
+              "source2Label": {"en": "Report school or training to EDD", "es": "Informar al EDD sobre estudios o capacitación"}
             },
             {
               "label": "Read the CTB tips sheet (DE 2332) before choosing a program",
@@ -545,7 +552,8 @@
               "cost": "Free to applicant if awarded",
               "language": "unknown",
               "source": "https://www.work2future.org/skills/",
-              "source2": "https://novaworks.org/career-seekers/training/"
+              "source2": "https://novaworks.org/career-seekers/training/",
+              "source2Label": {"en": "Explore NOVAworks training resources", "es": "Explorar los recursos de capacitación de NOVAworks"}
             },
             {
               "label": "Use free online certificate tracks offered through NOVAworks",
@@ -623,7 +631,8 @@
               "language": "unknown",
               "prepare": "Résumé, layoff letter, list of target occupations from O*NET Interest Profiler",
               "source": "https://www.work2future.org/jobseekers/",
-              "source2": "https://edd.ca.gov/en/newsroom/benefitting-californians/benefiting-californians-2026/from-layoff-to-moving-forward/"
+              "source2": "https://edd.ca.gov/en/newsroom/benefitting-californians/benefiting-californians-2026/from-layoff-to-moving-forward/",
+              "source2Label": {"en": "EDD resources after a layoff", "es": "Recursos del EDD después de un despido"}
             },
             {
               "label": "Take the O*NET Interest Profiler before the meeting",

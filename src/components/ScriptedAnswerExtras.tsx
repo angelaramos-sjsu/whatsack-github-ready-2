@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Language } from '../types';
-import { ScriptedAnswer, ScriptedNextStep, SavedScriptedStep } from '../data/answers';
+import { OfficialResourceLink, ScriptedAnswer, ScriptedNextStep, SavedScriptedStep } from '../data/answers';
 import { BookmarkPlus, Check, ExternalLink, Sparkles } from 'lucide-react';
 
 interface ScriptedAnswerExtrasProps {
@@ -74,16 +74,6 @@ const NextStepCard: React.FC<NextStepCardProps> = ({
       )}
       {meta && (
         <p className="mt-2 text-sm text-[#1A1A24]">
-          {isEn ? 'Source' : 'Fuente'} ·{' '}
-          <a
-            href={meta.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold underline underline-offset-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#047857]"
-          >
-            {isEn ? 'Open official source' : 'Abrir fuente oficial'}
-          </a>
-          {' · '}
           {isEn ? 'last reviewed' : 'última revisión'} {meta.lastReviewed}
         </p>
       )}
@@ -100,22 +90,7 @@ const NextStepCard: React.FC<NextStepCardProps> = ({
       </button>
 
       <div className="mt-2.5 flex flex-wrap gap-2">
-        {step.actions.map((action) => {
-          if (action.kind === 'open-link') {
-            return (
-              <a
-                key={action.id}
-                href={action.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-1.5 rounded-lg border border-[#047857] bg-white text-[#1A1A24] hover:bg-[#e3f3ea] text-sm font-bold transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-[#047857]"
-              >
-                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>{action.label[lang]}</span>
-              </a>
-            );
-          }
-
+        {step.actions.filter(action => action.kind === 'save-plan').map((action) => {
           const isSaved = savedResourceIds.includes(action.resourceId);
           return (
             <button
@@ -161,9 +136,31 @@ export const ScriptedAnswerExtras: React.FC<ScriptedAnswerExtrasProps> = ({
 }) => {
   const lang = currentLanguage;
   const isEn = currentLanguage === 'en';
-  const links = answer.links ?? [];
   const nextStep = answer.nextStep;
   const nextSteps = answer.nextSteps ?? [];
+  const seenUrls = new Set<string>();
+  const collectLinks = (resources: OfficialResourceLink[], steps: (ScriptedNextStep | undefined)[]) => {
+    const links = [...resources];
+    for (const step of steps) {
+      for (const action of step?.actions ?? []) {
+        if (action.kind === 'open-link') {
+          const host = new URL(action.url, 'https://localhost').hostname;
+          links.push({ label: action.label, source: { en: host, es: host }, url: action.url });
+        }
+      }
+    }
+    return links.filter(link => {
+      const key = link.url.trim().replace(/\/$/, '');
+      if (seenUrls.has(key)) return false;
+      seenUrls.add(key);
+      return true;
+    });
+  };
+  const needSuggestions = (answer.needSuggestions ?? []).map(suggestion => ({
+    ...suggestion,
+    links: collectLinks(suggestion.links, [suggestion.nextStep])
+  }));
+  const links = collectLinks(answer.links ?? [], [nextStep, ...nextSteps]);
   const [showAllNextSteps, setShowAllNextSteps] = useState(false);
   const visibleNextSteps = showAllNextSteps ? nextSteps : nextSteps.slice(0, 3);
 
@@ -171,7 +168,6 @@ export const ScriptedAnswerExtras: React.FC<ScriptedAnswerExtrasProps> = ({
 
   // Multiple requested areas must remain independent: own answer, own vetted
   // links, own saveable next step. Never show the combined links a second time.
-  const needSuggestions = answer.needSuggestions ?? [];
   if (needSuggestions.length > 0) {
     return (
       <section className="mt-4 space-y-3" aria-label={isEn ? 'Separate suggestions by area of help' : 'Sugerencias separadas por área de ayuda'}>

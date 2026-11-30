@@ -438,12 +438,24 @@ Puede empezar con una pregunta: «Nadie en mi familia ha solicitado ingreso a la
       es: '¿Qué debo hacer después de graduarme de la preparatoria?'
     },
     answer: {
-      en: `The summer after graduation can feel like a gap, but a few small steps can make starting college easier. Check your financial aid messages, finish orientation and placement, and send your final transcript before fall classes begin. You do not have to track every deadline alone: ask a college counselor or Cash for College advisor to review your list with you.`,
-      es: `El verano después de graduarse puede sentirse como una pausa, pero unos pasos pequeños pueden facilitar el comienzo del colegio. Revise sus mensajes de ayuda financiera, complete la orientación y ubicación, y envíe su expediente final antes de que empiecen las clases de otoño. No tiene que llevar todas las fechas por su cuenta: pida a un consejero del colegio o a un asesor de Cash for College que revise la lista con usted.`
+      en: `If you plan to start college after graduation, check your student portal for financial aid messages and your new-student checklist. Ask admissions whether you need a final high school transcript and when it is due. A college counselor can help you plan for orientation, placement, and registration. For help with the FAFSA or California Dream Act Application, look for a free Cash for College workshop.`,
+      es: `Si piensa empezar el colegio después de graduarse, revise los mensajes de ayuda financiera y la lista de pasos para estudiantes nuevos en su portal estudiantil. Pregunte en admisiones si debe enviar su expediente final de preparatoria y en qué fecha. En consejería pueden orientarle sobre la orientación inicial, la asignación de nivel y la inscripción. Si necesita ayuda con la FAFSA o la Solicitud del California Dream Act, busque un taller gratuito de Cash for College.`
     },
     context: [
       { en: 'Finishing high school', es: 'Terminando la preparatoria' },
       { en: 'Planning for the first college term', es: 'Preparándose para el primer semestre' }
+    ],
+    links: [
+      {
+        label: { en: 'Federal Student Aid — preparing for your first term', es: 'Ayuda Federal para Estudiantes — preparación para el primer semestre' },
+        source: { en: 'Federal Student Aid', es: 'Ayuda Federal para Estudiantes' },
+        url: 'https://studentaid.gov/articles/summer-melt-tips-incoming-freshmen/'
+      },
+      {
+        label: { en: 'Find a free Cash for College workshop', es: 'Buscar un taller gratuito de Cash for College' },
+        source: { en: 'California Student Aid Commission', es: 'Comisión de Ayuda Estudiantil de California' },
+        url: 'https://cash4college.csac.ca.gov/'
+      }
     ],
     followUpIds: []
   },
