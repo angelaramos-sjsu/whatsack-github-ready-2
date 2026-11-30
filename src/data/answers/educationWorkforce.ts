@@ -13,6 +13,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "en": "I'm the first person in my family going to college. Is there extra support for students like me?",
       "es": "Soy la primera persona de mi familia que va a la universidad. ¿Hay apoyo para mí?"
     },
+    "suggestedQuestion": {"en": "What support is available to first-generation college students?", "es": "¿Qué apoyo hay para estudiantes universitarios de primera generación?"},
     "answer": {
       "en": "Yes! Colleges offer counseling, financial-aid help and academic planning. At **California community colleges**, eligible students can explore **EOPS (Extended Opportunity Programs and Services)**. **CSU and UC campuses** offer **EOP (Educational Opportunity Program)** or comparable services. Eligibility and applications vary; being first-generation does not automatically qualify you. You can also ask any college counselor about general support.",
       "es": "¡Sí! Los colegios ofrecen orientación académica, ayuda financiera y asesoría. En los colegios comunitarios de California, estudiantes elegibles pueden explorar **EOPS**. Los campus de **CSU y UC** ofrecen **EOP** o servicios similares. Ser la primera persona de la familia en estudiar no garantiza la elegibilidad; consulte los requisitos de cada institución."
@@ -87,6 +88,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "en": "My family doesn't have a lot of money. How can I afford college?",
       "es": "Mi familia tiene poco dinero. ¿Cómo puedo pagar los estudios?"
     },
+    "suggestedQuestion": {"en": "How can I compare ways to pay for college?", "es": "¿Cómo puedo comparar las opciones para pagar mis estudios?"},
     "answer": {
       "en": "You have several options. Complete the **FAFSA or California Dream Act Application**, whichever applies to you, to learn about grants and other aid. Eligible community college students may receive an enrollment-fee waiver through the **California College Promise Grant**; universities have separate aid packages. You can also search actual scholarship opportunities through **Silicon Valley Community Foundation** and **Scholarship America**, or browse **BigFuture's scholarship directory**. The Gates Scholarship is an option only if you meet its selective four-year-college criteria. Compare housing, books, transportation and supplies—not just tuition.",
       "es": "Puede solicitar ayuda mediante **FAFSA o CADAA**, según corresponda. Algunos estudiantes de community college califican para la exención de cuotas **California College Promise Grant**. También puede buscar becas en **Silicon Valley Community Foundation**, **Scholarship America** y el directorio **BigFuture**. The Gates Scholarship tiene requisitos específicos para estudios de cuatro años. Compare también vivienda, libros, transporte y materiales."
@@ -523,9 +525,10 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "en": "I recently lost my manufacturing job. Are there training programs that could help me get hired again?",
       "es": "Perdí mi empleo en manufactura. ¿Hay capacitación que me ayude a encontrar trabajo?"
     },
+    "suggestedQuestion": {"en": "What retraining options are available after a manufacturing layoff?", "es": "¿Qué capacitación existe tras un despido en manufactura?"},
     "answer": {
-      "en": "Yes. Your experience may translate to advanced manufacturing, semiconductor production, equipment maintenance and other technical roles. **California community colleges** and workforce centers offer career certificates and training. **Tesla's Manufacturing Development Program (MDP)** is one employer-college example, but it is designed for graduating high school seniors and early-career professionals; at 45, **confirm eligibility rather than assuming you qualify**. Compare other manufacturing and semiconductor programs, including regional college academies such as Ohlone's SSBA, and talk to a workforce adviser about programs suited to experienced workers.",
-      "es": "Sí. Su experiencia puede servir para manufactura avanzada, semiconductores y mantenimiento técnico. Los colegios comunitarios y centros laborales ofrecen capacitación. **Tesla MDP** es un ejemplo de alianza con instituciones educativas, pero se dirige principalmente a recién graduados y profesionales al comienzo de su carrera; **confirme si cumple sus requisitos**. Compare otras academias, certificados y servicios laborales para adultos con experiencia."
+      "en": "Yes. Manufacturing skills may translate to advanced manufacturing, semiconductor production, equipment maintenance and other technical roles. **California community colleges** and workforce centers offer career certificates and training. **Tesla's Manufacturing Development Program (MDP)** is one employer-college example, but it is designed for graduating high school seniors and early-career professionals. Check the program’s eligibility requirements. Compare other manufacturing and semiconductor programs, including regional college academies such as Ohlone's SSBA, and talk to a workforce adviser about programs suited to experienced workers.",
+      "es": "Sí. La experiencia en manufactura puede servir para manufactura avanzada, semiconductores y mantenimiento técnico. Los colegios comunitarios y centros laborales ofrecen capacitación. **Tesla MDP** es un ejemplo de alianza con instituciones educativas, pero se dirige principalmente a recién graduados y profesionales al comienzo de su carrera; **confirme si cumple sus requisitos**. Compare otras academias, certificados y servicios laborales para adultos con experiencia."
     },
     "context": [],
     "links": [
@@ -693,6 +696,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "en": "I'm 45 and haven't attended school in years. Can I still go back?",
       "es": "Tengo 45 años y hace mucho que no estudio. ¿Puedo regresar?"
     },
+    "suggestedQuestion": {"en": "Can adults go back to college after time away?", "es": "¿Pueden las personas adultas retomar sus estudios?"},
     "answer": {
       "en": "Yes! California community colleges do not have a general upper age limit. You can explore certificates, associate degrees, noncredit classes and other career training without committing to a full degree. Ask whether previous coursework can transfer and whether relevant professional experience might qualify for **Credit for Prior Learning (CPL)**. A counselor can help compare schedules and enrollment requirements.",
       "es": "¡Sí! Los colegios comunitarios de California no tienen un límite general de edad máxima. Puede estudiar certificados, títulos, cursos sin crédito y capacitación. Pregunte si cuentan sus cursos anteriores o si su experiencia califica para **Crédito por Aprendizaje Previo (CPL)**. Un consejero puede ayudarle con horarios y requisitos."
@@ -1808,6 +1812,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "en": "Can I receive a Pell Grant at 45?",
       "es": "¿Puedo recibir Pell Grant a los 45 años?"
     },
+    "suggestedQuestion": {"en": "Is there an age limit for a Pell Grant?", "es": "¿Hay un límite de edad para la beca Pell?"},
     "answer": {
       "en": "Age alone does not disqualify you from a Federal Pell Grant. Eligibility depends on factors such as financial need, prior degrees, enrollment and the specific program's federal-aid eligibility. Ask the school's financial-aid office to review your circumstances.",
       "es": "La edad por sí sola no impide recibir Pell Grant. Depende de necesidad económica, títulos previos, matrícula y elegibilidad del programa. Consulte ayuda financiera."

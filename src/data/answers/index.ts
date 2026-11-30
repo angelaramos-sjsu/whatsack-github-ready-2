@@ -48,17 +48,21 @@ export const findScriptedAnswerByQuestion = (question: string): ScriptedAnswer |
   const normalizedQuestion = normalizeScriptedQuestion(question);
   return scriptedAnswers.find((answer) =>
     normalizeScriptedQuestion(answer.question.en) === normalizedQuestion ||
-    normalizeScriptedQuestion(answer.question.es) === normalizedQuestion
+    normalizeScriptedQuestion(answer.question.es) === normalizedQuestion ||
+    (answer.suggestedQuestion && (
+      normalizeScriptedQuestion(answer.suggestedQuestion.en) === normalizedQuestion ||
+      normalizeScriptedQuestion(answer.suggestedQuestion.es) === normalizedQuestion
+    ))
   );
 };
 
 /** The approved entry answer for each topic. */
 export const topicEntryAnswerIds: Record<AnswerTopic, string> = {
-  food: 'ans-food-east-sj-groceries',
-  work: 'ans-work-tech-certificates',
-  college: 'ans-college-tuition-free',
-  mental: 'ans-mental-confidential-teens',
-  senior: 'ans-senior-cultural-circles',
+  food: 'ans-discovery-food',
+  work: 'ans-discovery-education-workforce',
+  college: 'ans-college-options-start',
+  mental: 'ans-discovery-mental',
+  senior: 'ans-discovery-community',
   community: 'ans-community-connections',
   roleplay: 'ans-roleplay-intake-open'
 };

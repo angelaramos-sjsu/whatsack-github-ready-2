@@ -367,5 +367,9 @@ export const getRelevantFollowUpIds = (answer: ScriptedAnswer): string[] => {
   const explicit = educationWorkforceFollowUps[answer.id];
   const candidates = explicit ?? answer.followUpIds ?? [];
   const maxItems = answer.needSuggestions?.length ? Math.min(6, answer.needSuggestions.length * 2) : 3;
-  return [...new Set(candidates)].filter((id) => id !== answer.id).slice(0, maxItems);
+  // Only a biology/healthcare question should offer another specialized question in that field.
+  const healthMajorAnswers = ['ans-sara-majors', 'ans-pathway-sofia-s4'];
+  return [...new Set(candidates)].filter((id) =>
+    id !== answer.id && (!healthMajorAnswers.includes(id) || healthMajorAnswers.includes(answer.id))
+  ).slice(0, maxItems);
 };

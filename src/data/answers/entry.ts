@@ -243,6 +243,7 @@ Empieza con las páginas oficiales de ayuda y pregunta en la oficina de ayuda fi
       en: 'I feel lonely. Where can I meet people or join community activities?',
       es: 'Me siento sola. ¿Dónde puedo conocer gente o participar en actividades de mi comunidad?'
     },
+    suggestedQuestion: {"en": "Where can I meet people or join community activities?", "es": "¿Dónde puedo conocer gente o participar en actividades comunitarias?"},
     answer: {
       en: `**Looking for company or activities in your community?**
 

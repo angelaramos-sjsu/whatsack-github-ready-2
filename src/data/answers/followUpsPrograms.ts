@@ -14,7 +14,6 @@ export const programFollowUpAnswers: ScriptedAnswer[] = [
       es: `Los requisitos varían según el lugar de distribución, así que no puedo decir que nunca se necesite comprobante de domicilio. Usa el Localizador de Alimentos de Second Harvest para encontrar un lugar y revisa su información o comunícate directamente con la organización para preguntar qué debes llevar, si acaso, antes de ir.`
     },
     context: [
-      { en: 'East San Jose', es: 'Este de San José' },
       { en: 'Food access', es: 'Acceso a alimentos' },
       { en: 'Confirm site requirements', es: 'Confirma los requisitos del lugar' }
     ],
@@ -61,8 +60,6 @@ export const programFollowUpAnswers: ScriptedAnswer[] = [
       es: `No puedo confirmar si una despensa específica tiene pañales o fórmula infantil, y la disponibilidad puede variar. **WIC ofrece asistencia de nutrición a familias elegibles con bebés y niños pequeños.** Comunícate con WIC del Condado de Santa Clara para preguntar sobre los requisitos y servicios actuales; no cuentes con que una despensa tenga fórmula disponible.`
     },
     context: [
-      { en: 'East San Jose', es: 'Este de San José' },
-      { en: 'Children under 5', es: 'Niños menores de 5 años' },
       { en: 'Food access', es: 'Acceso a alimentos' }
     ],
     links: [
@@ -115,7 +112,6 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
-      { en: 'East San Jose', es: 'Este de San José' },
       { en: 'Confirm site requirements', es: 'Confirma los requisitos del lugar' }
     ],
     links: [
@@ -161,9 +157,7 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       es: `**Depende de la decisión del EDD sobre California Training Benefits (CTB).** Si te aprueban, debes seguir certificando tus beneficios; el EDD indica que quizá no tengas que estar disponible para trabajar ni buscar trabajo mientras participas en capacitación aprobada. Comunícate con el EDD lo antes posible si te interesa; informa cuándo comienza la capacitación durante la semana de inicio y responde a cualquier solicitud del EDD. La extensión de capacitación tiene un plazo adicional; consulta las reglas actuales. No des por sentada la aprobación ni la continuidad de pagos.`
     },
     context: [
-      { en: 'Recent layoff', es: 'Despido reciente' },
       { en: 'EDD weekly benefits', es: 'Beneficios semanales del EDD' },
-      { en: 'Free retraining', es: 'Capacitación gratuita' }
     ],
     links: [
       {
@@ -213,9 +207,6 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       es: `No puedo confirmar que NOVAworks o un proveedor específico ofrezca clases nocturnas actualmente. Los horarios dependen del programa y la cohorte. Revisa la información vigente de capacitación de NOVAworks y pregunta directamente al proveedor si hay opciones nocturnas o de fin de semana antes de inscribirte.`
     },
     context: [
-      { en: 'Milpitas', es: 'Milpitas' },
-      { en: 'Working adults', es: 'Adultos que trabajan' },
-      { en: 'Free retraining', es: 'Capacitación gratuita' }
     ],
     links: [
       {
@@ -274,7 +265,6 @@ Keep each answer concise and finish with what you want next. Contact NOVAworks d
 Mantén cada respuesta breve y cierra con lo que quieres como siguiente paso. Comunícate directamente con NOVAworks para preguntar si ofrecen práctica de entrevistas con un asesor.`
     },
     context: [
-      { en: 'Recent layoff', es: 'Despido reciente' },
       { en: 'Interview practice', es: 'Práctica de entrevista' },
       { en: 'Career navigator', es: 'Asesor laboral' }
     ],

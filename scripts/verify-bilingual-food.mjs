@@ -94,6 +94,6 @@ assert.match(byId.get('ans-food-es-no-id').answer.en, /some locations may not re
 assert.match(byId.get('ans-food-es-no-id').answer.es, /algunos sitios pueden no pedir identificación/i);
 assert.match(byId.get('ans-food-es-infant-formula').answer.en, /eligible families with infants and young children/i);
 assert.match(byId.get('ans-food-es-infant-formula').answer.es, /familias elegibles con bebés y niños pequeños/i);
-assert.match(byId.get('ans-food-es-home-delivery').answer.es, /¿En qué condado vive tu papá: Santa Clara o San Mateo\?/);
+assert.match(byId.get('ans-food-es-home-delivery').answer.es, /¿En qué condado vive la persona que necesita las comidas\?/);
 assert.equal(routeBilingualFoodQuestion('How do I transfer to a UC?'), undefined);
 console.log('Passed: 7 exact Spanish + 7 exact English prompts, wording variations, answer content, official URLs, and NextStep/follow-up references.');

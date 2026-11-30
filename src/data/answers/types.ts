@@ -70,6 +70,8 @@ export interface ScriptedAnswer {
   topic: AnswerTopic | 'fallback';
   /** The question this answer replies to; also the label of its follow-up button. */
   question: BilingualText;
+  /** Optional neutral wording when offering this topic as a next question. */
+  suggestedQuestion?: BilingualText;
   answer: BilingualText;
   /** Context this answer keeps in view (place, interests, goals, money concerns). */
   context: BilingualText[];

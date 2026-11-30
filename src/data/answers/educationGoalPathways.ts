@@ -79,6 +79,7 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "en": "I recently lost my job. What options do I have for my next career move?",
       "es": "Perdí mi empleo recientemente. ¿Qué opciones tengo para mi próximo paso profesional?"
     },
+    "suggestedQuestion": {"en": "What career options can I explore?", "es": "¿Qué opciones profesionales puedo explorar?"},
     "answer": {
       "en": "You can explore jobs using your existing experience, university, registered apprenticeships, shorter certificates, self-employment, or compare these options. You do not need to commit to training first. **What would you like help exploring?**",
       "es": "Puedes explorar empleos aprovechando tu experiencia, universidad, programas de aprendizaje remunerados, certificados cortos, trabajo independiente o comparar estas opciones. No tienes que elegir capacitación primero. **¿Qué te gustaría explorar?**"
@@ -292,6 +293,7 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "en": "My family doesn't have much money. Could I still afford a four-year university?",
       "es": "Mi familia tiene pocos recursos. ¿Podría pagar una universidad de cuatro años?"
     },
+    "suggestedQuestion": {"en": "What financial aid is available at four-year universities?", "es": "¿Qué ayuda financiera ofrecen las universidades de cuatro años?"},
     "answer": {
       "en": "Possibly. Four-year universities may offer grants, scholarships and other assistance. Your actual cost depends on the school, your situation and living expenses such as food and housing. Use each university's net-price calculator and review the appropriate financial-aid application. Do not assume you cannot afford university based only on its published tuition; aid is not guaranteed.",
       "es": "Es posible. Las universidades de cuatro años pueden ofrecer becas, subvenciones y otras ayudas. El costo real depende de la institución, tu situación y gastos de vida como comida y vivienda. Usa la calculadora de costo neto de cada universidad y revisa la solicitud de ayuda financiera correspondiente. La ayuda no está garantizada."
@@ -736,6 +738,7 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "en": "I lost my job. Do I have to return to school to change careers?",
       "es": "Perdí mi trabajo. ¿Tengo que volver a estudiar para cambiar de profesión?"
     },
+    "suggestedQuestion": {"en": "Does changing careers require more schooling?", "es": "¿Es necesario volver a estudiar para cambiar de carrera?"},
     "answer": {
       "en": "Not necessarily. Many jobs value transferable skills, while others require particular licenses or credentials. You can investigate direct employment, employer-sponsored training, paid apprenticeships or more education. Start by identifying your current skills and comparing real job requirements. A job center can help you plan without enrolling in training first; no opening or eligibility is guaranteed.",
       "es": "No necesariamente. Muchos empleos valoran habilidades transferibles, mientras que otros exigen licencias o credenciales. Puedes explorar empleo directo, capacitación del empleador, aprendizaje remunerado o más estudios. Identifica tus habilidades y compara requisitos reales. Un centro de empleo puede orientarte sin que te matricules primero; no hay vacantes ni elegibilidad garantizadas."
@@ -873,9 +876,10 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "en": "I've worked in manufacturing for 20 years. Could I qualify for a higher-level position without earning another degree?",
       "es": "Llevo 20 años en manufactura. ¿Puedo optar a un puesto superior sin obtener otro título?"
     },
+    "suggestedQuestion": {"en": "Can manufacturing experience help someone advance without another degree?", "es": "¿Puede la experiencia en manufactura ayudar a ascender sin otro título?"},
     "answer": {
       "en": "Possibly. Manufacturing experience may be relevant to supervision, quality, operations and technical coordination. Some employers require degrees or certifications, while others consider demonstrated experience. Review actual job descriptions and show relevant leadership, safety, equipment and problem-solving work on your résumé. Experience does not override a legal licensing requirement or guarantee hiring.",
-      "es": "Es posible. Tu experiencia en manufactura puede servir en supervisión, calidad, operaciones o coordinación técnica. Algunos empleadores piden títulos o certificaciones; otros valoran la experiencia. Compara ofertas reales y muestra liderazgo, seguridad, equipos y resolución de problemas en tu currículo. La experiencia no sustituye licencias obligatorias ni garantiza empleo."
+      "es": "Es posible. La experiencia en manufactura puede servir en supervisión, calidad, operaciones o coordinación técnica. Algunos empleadores piden títulos o certificaciones; otros valoran la experiencia. Compara ofertas reales y muestra liderazgo, seguridad, equipos y resolución de problemas en tu currículo. La experiencia no sustituye licencias obligatorias ni garantiza empleo."
     },
     "context": [],
     "links": [
@@ -1517,6 +1521,7 @@ export const educationGoalPathwayAnswers: ScriptedAnswer[] = [
       "en": "I'm considering my career options after a layoff. How can I compare them?",
       "es": "Estoy considerando opciones profesionales después de perder mi empleo. ¿Cómo puedo compararlas?"
     },
+    "suggestedQuestion": {"en": "How can I compare career options?", "es": "¿Cómo puedo comparar opciones profesionales?"},
     "answer": {
       "en": "You can compare direct employment using your existing experience, employer training, registered paid apprenticeships, short certificates, a university degree or self-employment. Start with your time and income needs, then check each route's cost, training duration, employer requirements, schedule, accessibility and possible outcomes. A job center can help without requiring enrollment.",
       "es": "Puedes comparar empleo directo con tu experiencia, formación del empleador, aprendizaje remunerado, certificados cortos, universidad o trabajo independiente. Empieza por el tiempo y los ingresos que necesitas; luego revisa costo, duración, requisitos, horarios, accesibilidad y posibles resultados. Un centro de empleo puede orientar sin exigir matrícula."

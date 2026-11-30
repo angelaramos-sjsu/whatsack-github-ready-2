@@ -50,7 +50,7 @@ Vale la pena responder tres preguntas primero: qué hay cerca de usted, cómo lo
     },
     context: [
       { en: 'Cost is the main concern', es: 'El costo es la principal preocupación' },
-      { en: 'First time planning for college', es: 'Primera vez planeando la universidad' }
+      { en: 'College planning', es: 'Planificación de estudios' }
     ],
     resourceIds: ['res-work-3'],
     followUpIds: [
@@ -68,29 +68,15 @@ Vale la pena responder tres preguntas primero: qué hay cerca de usted, cómo lo
       es: '¿Qué universidades hay cerca que no sean muy caras?'
     },
     answer: {
-      en: `**Nearby, lower-cost places to start:**
+      en: `**Start with your city or ZIP code.** Use California Colleges to find campuses you could commute to. Bay Area examples include Ohlone in Fremont, Chabot in Hayward, De Anza in Cupertino and Mission in Santa Clara.
 
-- **Ohlone College** is in Fremont, so it is the closest community college if you live in the Tri-City area.
-- **Chabot College** in Hayward is another community college option a little farther north.
-- **De Anza College** in Cupertino and **Mission College** in Santa Clara are farther away, but worth comparing if a specific program matters to you.
+Compare travel time, books and supplies alongside tuition. If you have a program in mind, check which campuses offer it.`,
+      es: `**Empiece por su ciudad o código postal.** Use California Colleges para buscar campus a los que pueda desplazarse. Algunos ejemplos del Área de la Bahía son Ohlone en Fremont, Chabot en Hayward, De Anza en Cupertino y Mission en Santa Clara.
 
-Because cost matters to you, compare more than tuition: transportation, books, supplies, and what financial aid each college can offer. Community college fees are usually the smallest part of the bill.
-
-Do you have a career or major in mind? That makes the comparison much easier.`,
-      es: `**Opciones cercanas y de menor costo para empezar:**
-
-- **Ohlone College** está en Fremont, así que es el community college más cercano si vive en la zona de Tri-City.
-- **Chabot College** en Hayward es otra opción de community college un poco más al norte.
-- **De Anza College** en Cupertino y **Mission College** en Santa Clara están más lejos, pero vale compararlas si algún programa específico le importa.
-
-Como el costo le importa, compare más que la matrícula: transporte, libros, útiles y la ayuda financiera que cada colegio puede ofrecer. Las cuotas del community college suelen ser la parte más pequeña de la cuenta.
-
-¿Tiene en mente alguna carrera o especialidad? Eso hace la comparación mucho más fácil.`
+Compare el tiempo de traslado, los libros y los materiales además de la matrícula. Si le interesa un programa, consulte qué campus lo ofrecen.`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
-      { en: 'Cost is the main concern', es: 'El costo es la principal preocupación' },
-      { en: 'Comparing local colleges', es: 'Comparando colegios cercanos' }
+      { en: 'Comparing local colleges', es: 'Comparación de colegios cercanos' }
     ],
     links: [
       {
@@ -142,7 +128,6 @@ Lo práctico es elegir las primeras dos o tres clases que sirvan para cualquiera
 ¿Le gustaría ver cómo se transfieren esas clases?`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
       { en: 'Biology and healthcare interest', es: 'Interés en biología y salud' },
       { en: 'Major still undecided', es: 'Especialidad aún sin definir' }
     ],
@@ -191,9 +176,7 @@ Empezar cerca y transferirse después es normal, y suele ser la ruta más econó
 ¿Quiere ver cómo se ve el lado del dinero en cada paso?`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
-      { en: 'Biology and healthcare interest', es: 'Interés en biología y salud' },
-      { en: 'Transfer to SJSU or a UC', es: 'Transferencia a SJSU o una UC' }
+      { en: 'University transfer planning', es: 'Planificación de transferencia universitaria' }
     ],
     links: [
       {
@@ -205,8 +188,8 @@ Empezar cerca y transferirse después es normal, y suele ser la ruta más econó
     nextStep: {
       title: { en: 'Check one major agreement on ASSIST', es: 'Revise un acuerdo de especialidad en ASSIST' },
       detail: {
-        en: 'Pick biology or a healthcare major, choose Ohlone as your community college, then SJSU or a UC campus. Save the course list it generates — a counselor can confirm it with you.',
-        es: 'Elija biología o una carrera de salud, seleccione Ohlone como community college y luego SJSU o un campus de UC. Guarde la lista de cursos que genera — un consejero puede confirmarla con usted.'
+        en: 'Choose your community college, the university you want to transfer to, and a major you are considering. Save the course agreement and review it with a transfer counselor.',
+        es: 'Seleccione su colegio comunitario, la universidad a la que desea transferirse y una especialidad que le interese. Guarde el acuerdo de cursos y revíselo con un consejero de transferencia.'
       },
       actions: [
         {
@@ -249,7 +232,6 @@ Así que "gratis" es correcto para las cuotas de inscripción si cumple los requ
 El siguiente paso es ver qué solicitud de ayuda corresponde a su situación.`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
       { en: 'Cost is the main concern', es: 'El costo es la principal preocupación' },
       { en: 'Tuition vs. books and living costs', es: 'Matrícula frente a libros y gastos' }
     ],
@@ -301,7 +283,6 @@ If your family's income changed recently, that matters here too.`,
 Si el ingreso de su familia cambió hace poco, eso también importa aquí.`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
       { en: 'Never applied for aid before', es: 'Nunca ha solicitado ayuda' },
       { en: 'FAFSA vs. CADAA', es: 'FAFSA frente a CADAA' }
     ],
@@ -341,6 +322,7 @@ Si el ingreso de su familia cambió hace poco, eso también importa aquí.`
       en: 'My dad lost his job recently. Does that change anything?',
       es: 'Mi papá perdió su trabajo hace poco. ¿Eso cambia algo?'
     },
+    suggestedQuestion: {"en": "How can a change in household income affect financial aid?", "es": "¿Cómo puede afectar un cambio en los ingresos del hogar a la ayuda financiera?"},
     answer: {
       en: `**It might, and there is an official process for it.**
 
@@ -362,8 +344,7 @@ Hágalo en cada colegio que esté considerando, porque cada oficina decide para 
 No tiene que hacerlo sola — existe ayuda gratuita para estos formularios.`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
-      { en: "Father's recent job loss", es: 'Despido reciente del papá' },
+      { en: "Change in household income", es: 'Cambio en los ingresos del hogar' },
       { en: 'Income-change review', es: 'Revisión por cambio de ingreso' }
     ],
     links: [
@@ -402,6 +383,7 @@ No tiene que hacerlo sola — existe ayuda gratuita para estos formularios.`
       en: "My parents never went to college, so I feel like I'm figuring this out by myself. Is there someone who can actually help me?",
       es: 'Mis papás nunca fueron a la universidad, así que siento que estoy averiguándolo todo sola. ¿Hay alguien que de verdad me ayude?'
     },
+    suggestedQuestion: {"en": "Who helps first-generation students plan for college?", "es": "¿Quién ayuda a los estudiantes de primera generación a planear sus estudios?"},
     answer: {
       en: `**Yes — first-generation students are expected on every campus, and the help is free.**
 
@@ -427,7 +409,6 @@ No necesita saber el vocabulario para preguntar. "Soy la primera en mi familia e
 ¿Lista para convertirlo en un plan?`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
       { en: 'First-generation student', es: 'Estudiante de primera generación' },
       { en: 'Wants a person to ask', es: 'Quiere alguien a quién preguntar' }
     ],
@@ -487,32 +468,25 @@ No necesita saber el vocabulario para preguntar. "Soy la primera en mi familia e
       es: '¿Cuáles son las primeras tres cosas que debo hacer?'
     },
     answer: {
-      en: `**Based on what you've shared — Fremont, biology or healthcare, cost as the main worry, a recent income drop, and being first in your family — here are your three NextStep actions.**
+      en: `**Three steps to start planning for college**
 
-1. **Compare two nearby colleges for a biology or healthcare pathway.** Ohlone in Fremont plus one alternative is enough to start.
-2. **Settle the aid application, then flag the income change.** Confirm whether FAFSA or CADAA applies to you, file it, and ask the aid office about a special-circumstances review.
-3. **Book one conversation with a counselor.** Bring the transfer question and the first-generation support question to the same appointment.
+1. Compare two colleges that offer a program you want to explore. If you are undecided, compare their course options, costs and travel times.
+2. Check the financial aid page at each college for application requirements and deadlines.
+3. Ask a counselor which classes to take first and which choices you can make later.`,
+      es: `**Tres pasos para planear sus estudios**
 
-You do not need to solve everything in one day. Do these three in order, and each one makes the next easier.`,
-      es: `**Con base en lo que me compartió — Fremont, biología o salud, el costo como principal preocupación, una caída reciente de ingreso y ser la primera en su familia — estos son sus tres pasos a seguir.**
-
-1. **Comparar dos colegios cercanos para una ruta de biología o salud.** Ohlone en Fremont más una alternativa es suficiente para empezar.
-2. **Resolver la solicitud de ayuda y luego señalar el cambio de ingreso.** Confirme si le corresponde FAFSA o CADAA, preséntela y pregunte a la oficina de ayuda por una revisión de circunstancias especiales.
-3. **Agendar una conversación con un consejero.** Lleve la pregunta de transferencia y la de apoyo para primera generación a la misma cita.
-
-No necesita resolverlo todo en un día. Haga estos tres pasos en orden, y cada uno facilita el siguiente.`
+1. Compare dos colegios que ofrezcan un programa que le interese. Si todavía no sabe qué estudiar, compare los cursos, los costos y el tiempo de traslado.
+2. Consulte los requisitos y plazos de ayuda financiera de cada colegio.
+3. Pregunte en consejería qué clases conviene tomar primero y qué decisiones puede tomar más adelante.`
     },
     context: [
-      { en: 'Fremont', es: 'Fremont' },
-      { en: 'Biology and healthcare interest', es: 'Interés en biología y salud' },
-      { en: 'Cost and income change', es: 'Costo y cambio de ingreso' },
-      { en: 'First-generation student', es: 'Estudiante de primera generación' }
+      { en: 'Planning for college', es: 'Planificación de estudios' }
     ],
     links: [
       {
-        label: { en: 'Ohlone College — programs, admissions, financial aid', es: 'Ohlone College — programas, admisiones y ayuda financiera' },
-        source: { en: 'Ohlone College', es: 'Ohlone College' },
-        url: 'https://www.ohlone.edu/'
+        label: { en: 'California Colleges — compare programs', es: 'California Colleges — comparar programas' },
+        source: { en: 'California Colleges', es: 'California Colleges' },
+        url: 'https://www.californiacolleges.edu/'
       },
       {
         label: { en: 'ASSIST — transfer course agreements', es: 'ASSIST — acuerdos de transferencia de cursos' },
@@ -530,15 +504,15 @@ No necesita resolverlo todo en un día. Haga estos tres pasos en orden, y cada u
       {
         title: { en: 'Compare two nearby colleges', es: 'Comparar dos colegios cercanos' },
         detail: {
-          en: 'Look at Ohlone in Fremont and one alternative for a biology or healthcare pathway. Check program requirements and the transit cost to each campus, not just tuition.',
-          es: 'Revise Ohlone en Fremont y una alternativa para una ruta de biología o salud. Comparta requisitos del programa y el costo de transporte a cada campus, no solo la matrícula.'
+          en: 'Compare programs, admission requirements and the cost of getting to each campus.',
+          es: 'Compare los programas, los requisitos de admisión y el costo del transporte a cada campus.'
         },
         actions: [
           {
             id: 'sara-plan-compare',
             kind: 'open-link',
-            label: { en: 'Open Ohlone programs', es: 'Abrir programas de Ohlone' },
-            url: 'https://www.ohlone.edu/'
+            label: { en: 'Compare college programs', es: 'Comparar programas de estudio' },
+            url: 'https://www.californiacolleges.edu/'
           },
           {
             id: 'sara-plan-save-promise',
@@ -551,8 +525,8 @@ No necesita resolverlo todo en un día. Haga estos tres pasos en orden, y cada u
       {
         title: { en: 'File the right aid application', es: 'Presentar la solicitud de ayuda correcta' },
         detail: {
-          en: 'Confirm whether FAFSA or CADAA applies, submit it, then tell the financial aid office your family income dropped and ask what they need for a review.',
-          es: 'Confirme si le corresponde FAFSA o CADAA, preséntela y luego avise a la oficina de ayuda financiera que el ingreso familiar bajó y pregunte qué necesitan para una revisión.'
+          en: 'Check which aid application fits your circumstances and ask the financial aid office what documents you need.',
+          es: 'Confirme qué solicitud de ayuda corresponde a su situación y qué documentos necesita.'
         },
         actions: [
           {
@@ -566,8 +540,8 @@ No necesita resolverlo todo en un día. Haga estos tres pasos en orden, y cada u
       {
         title: { en: 'Book one counselor conversation', es: 'Agendar una cita con un consejero' },
         detail: {
-          en: 'Bring both questions to one appointment: which classes keep SJSU or a UC open, and what first-generation support the campus offers.',
-          es: 'Lleve ambas preguntas a una sola cita: qué clases mantienen abierta la opción de SJSU o una UC, y qué apoyo de primera generación ofrece el campus.'
+          en: 'Bring a list of programs you are considering and any questions about courses, costs or transfer.',
+          es: 'Lleve una lista de programas que le interesen y sus preguntas sobre cursos, costos o transferencia.'
         },
         actions: [
           {
@@ -615,9 +589,10 @@ export const routeSaraCollegeQuestion = (lower: string): string | undefined => {
   if (has('college near', 'colleges near', 'nearby college', 'community college near', 'ohlone', 'chabot', 'mission college', 'fremont')) {
     return saraCollegeStageIds.nearby;
   }
-  if (has('major', 'majors', 'biolog', 'nursing', 'healthcare', 'enfermer', 'especialidad', 'carrera')) {
+  if (has('biolog', 'nursing', 'healthcare', 'enfermer', 'ciencias de la salud')) {
     return saraCollegeStageIds.majors;
   }
+  if (has('major', 'especialidad', 'carrera')) return 'ans-ew-support-classes';
   if (has('afford', 'tuition', 'pay for college', 'cost of college', 'expensive', 'free', 'money', 'matrícula', 'colegiatura', 'pagar', 'gratis', 'dinero')) {
     return saraCollegeStageIds.affordability;
   }

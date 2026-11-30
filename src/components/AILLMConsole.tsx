@@ -391,7 +391,7 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
     const questionMessage: ChatMessage = {
       id: `usr-${Date.now()}`,
       sender: 'user',
-      text: answer.question[language],
+      text: (answer.suggestedQuestion ?? answer.question)[language],
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     };
 
@@ -624,7 +624,7 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
                           onClick={() => handleFollowUpClick(followUp.id, msg.language ?? currentLanguage)}
                           className="min-h-[44px] text-sm px-3 py-2.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white border border-slate-600 hover:border-emerald-400 text-left leading-snug transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
                         >
-                          💬 {followUp.question[msg.language ?? currentLanguage]}
+                          💬 {(followUp.suggestedQuestion ?? followUp.question)[msg.language ?? currentLanguage]}
                         </button>
                       ))}
                       {isLatestReply && !msg.scriptedAnswer?.pathwayChoices?.length && recommendedFollowUpIds.length === 0 && shouldOfferQuickQuestions(messages.filter((message) => message.sender === 'user').slice(-1)[0]?.text) && (

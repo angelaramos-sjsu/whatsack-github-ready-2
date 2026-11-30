@@ -18,12 +18,12 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'La solicitud de ayuda financiera va primero: los programas estatales, incluida la exención de cuotas, dependen de la FAFSA o CADAA. Los community colleges recomiendan solicitar ayuda antes de inscribirse.',
         'California ahora espera que cada estudiante de último año de preparatoria complete la FAFSA o CADAA, a menos que la familia opte por no hacerlo. Pregunte en la oficina de consejería de su escuela cómo completar este paso.',
-        'La lista de Ohlone: la FAFSA abre el 1 de octubre, la fecha prioritaria de Cal Grant es el 2 de marzo, el código escolar es 004481 y hay que volver a solicitar cada año.'
+        'Consulte la lista de ayuda financiera de cada colegio para confirmar el código y las fechas límite del año en que piensa inscribirse.'
       ],
       options: [
         { label: 'Presentar la FAFSA o la Solicitud del California Dream Act', why: 'Es el primer paso para Pell Grant, Cal Grant, la exención de cuotas y la mayoría de la ayuda del campus. Podría calificar aunque su familia nunca haya solicitado ayuda.', prepare: 'FSA ID del estudiante y de uno de sus padres (FAFSA) o cuenta de CSAC (CADAA); información de impuestos de 2024 o datos de ingresos' },
         { label: 'Preguntar en su preparatoria sobre el requisito de completar la FAFSA/CADAA', why: 'Con el requisito All In, las preparatorias deben confirmar que cada estudiante de último año completó una solicitud de ayuda o decidió no presentarla. Su consejero o centro de carreras puede ayudarle.' },
-        { label: 'Solicitar ingreso a Ohlone College (el community college más cercano a Fremont)', why: 'Cualquier graduado de preparatoria de California puede solicitar ingreso. Ohlone tiene un proceso de ayuda de siete pasos y otorga automáticamente la exención de cuotas según la FAFSA/CADAA.' }
+        { label: 'Si le interesa Ohlone College, revisar sus pasos de admisión', why: 'Cualquier graduado de preparatoria de California puede solicitar ingreso. Ohlone tiene un proceso de ayuda de siete pasos y otorga automáticamente la exención de cuotas según la FAFSA/CADAA.' }
       ]
     },
     // TODO: Spanish review — Sofia, node b.
@@ -58,7 +58,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     f: {
       keepInMind: [
         'Un Associate Degree for Transfer puede dar prioridad de admisión al sistema CSU, no específicamente a SJSU. SJSU tiene admisión competitiva en todas las especialidades y clasifica a quienes se transfieren por promedio.',
-        'SJSU suma 0.25 al promedio de transferencias “locales” que completan la mayoría de sus unidades en un colegio del condado de Santa Clara o Santa Cruz. Ohlone está en Alameda County, así que no cuenta como local para SJSU.',
+        'SJSU suma 0.25 al promedio de transferencias “locales” que completan la mayoría de sus unidades en un colegio del condado de Santa Clara o Santa Cruz. Consulte qué colegios se consideran locales al planear dónde completar sus unidades transferibles.',
         'UC TAG incluye seis campus, pero no Berkeley, UCLA ni San Diego. Presente la solicitud del 1 al 30 de septiembre del año anterior a la transferencia.',
         'Cal Grant Transfer Entitlement requiere un promedio de 2.4 en el community college y tener menos de 28 años.'
       ],

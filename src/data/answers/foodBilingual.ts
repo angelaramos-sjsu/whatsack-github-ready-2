@@ -13,6 +13,7 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "I live in San Jose and need food for my family. Where can I get help?",
       "es": "Vivo en San José y necesito comida para mi familia. ¿Dónde puedo conseguir ayuda?"
     },
+    "suggestedQuestion": {"en": "How can I find groceries nearby?", "es": "¿Cómo puedo encontrar alimentos cerca?"},
     "answer": {
       "en": "**Start with Second Harvest of Silicon Valley's Food Locator.** Enter your ZIP code or city to find nearby free groceries or meal programs. Look at each location's posted schedule and contact details before visiting. The WhatSack prototype does not check live pantry inventory or opening hours.",
       "es": "**Empieza con el Localizador de Alimentos de Second Harvest of Silicon Valley.** Ingresa tu código postal o ciudad para buscar despensas gratuitas o programas de comidas cercanos. Revisa los horarios y datos de contacto de cada lugar antes de ir. El prototipo WhatSack no consulta inventarios ni horarios en tiempo real."
@@ -65,6 +66,7 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "I've never applied for CalFresh. Can someone help me?",
       "es": "Nunca he solicitado CalFresh. ¿Alguien puede ayudarme?"
     },
+    "suggestedQuestion": {"en": "Where can I get help applying for CalFresh?", "es": "¿Dónde puedo obtener ayuda para solicitar CalFresh?"},
     "answer": {
       "en": "**Yes—Second Harvest offers CalFresh application assistance.** Its team can help you understand and complete an application. You can also apply independently through BenefitsCal, California's benefits portal. CalFresh eligibility and verification requirements are determined by the county; WhatSack cannot decide eligibility.",
       "es": "**Sí. Second Harvest ofrece ayuda con la solicitud de CalFresh.** Su equipo puede ayudarte a entender y completar una solicitud. También puedes solicitarlo por tu cuenta en BenefitsCal, el portal de beneficios de California. El condado determina la elegibilidad y los documentos necesarios; WhatSack no puede decidir si calificas."
@@ -189,6 +191,7 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "I don't have identification. Can I receive food?",
       "es": "No tengo identificación. ¿Puedo recibir comida?"
     },
+    "suggestedQuestion": {"en": "Is ID required for food assistance?", "es": "¿Se necesita identificación para recibir ayuda alimentaria?"},
     "answer": {
       "en": "**You can still look for food assistance without a photo ID.** Identification requirements vary by distribution site; some locations may not require ID. Use Second Harvest's Food Locator to find a nearby site, review its requirements, and contact it to confirm before visiting. **Do not assume every pantry has the same rules.** CalFresh has a separate verification process.",
       "es": "**Puedes buscar ayuda alimentaria aunque no tengas identificación con foto.** Los requisitos varían según el lugar; algunos sitios pueden no pedir identificación. Usa el Localizador de Alimentos de Second Harvest para encontrar un lugar cercano, revisar sus requisitos y confirmar directamente antes de ir. **No todas las despensas tienen las mismas reglas.** CalFresh tiene un proceso de verificación diferente."
@@ -240,9 +243,10 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "My dad is 74 and has trouble leaving home. Are home-delivered meals available?",
       "es": "Mi papá tiene 74 años y le cuesta salir de casa. ¿Hay opciones de comida a domicilio?"
     },
+    "suggestedQuestion": {"en": "Are there meal delivery programs for older adults?", "es": "¿Hay programas de comidas a domicilio para personas mayores?"},
     "answer": {
-      "en": "**Home-delivered meal programs may help older adults who have difficulty leaving home.** Which county does your dad live in—Santa Clara or San Mateo? Use that county's official page below to find its meal-delivery program and enrollment details. Ask the provider about eligibility, assessments, service area, availability, and any contributions. We cannot guarantee an opening or delivery time.",
-      "es": "**Los programas de comidas a domicilio pueden ayudar a las personas mayores que tienen dificultad para salir de casa.** ¿En qué condado vive tu papá: Santa Clara o San Mateo? Usa la página oficial de su condado a continuación para conocer el programa de entrega y cómo inscribirse. Pregunta al proveedor por la elegibilidad, evaluaciones, zona de servicio, disponibilidad y posibles contribuciones. No podemos garantizar cupos ni horarios de entrega."
+      "en": "**Home-delivered meal programs may help older adults who have difficulty leaving home.** Which county does the person who needs meals live in? Use that county's official page below to find its meal-delivery program and enrollment details. Ask the provider about eligibility, assessments, service area, availability, and any contributions. We cannot guarantee an opening or delivery time.",
+      "es": "**Los programas de comidas a domicilio pueden ayudar a las personas mayores que tienen dificultad para salir de casa.** ¿En qué condado vive la persona que necesita las comidas? Usa la página oficial de su condado a continuación para conocer el programa de entrega y cómo inscribirse. Pregunta al proveedor por la elegibilidad, evaluaciones, zona de servicio, disponibilidad y posibles contribuciones. No podemos garantizar cupos ni horarios de entrega."
     },
     "context": [],
     "links": [
@@ -301,6 +305,7 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "I need formula for my baby. Where can I ask for help?",
       "es": "Necesito fórmula para mi bebé. ¿Dónde puedo pedir ayuda?"
     },
+    "suggestedQuestion": {"en": "Where can families ask about infant formula?", "es": "¿Dónde pueden las familias preguntar por fórmula infantil?"},
     "answer": {
       "en": "**WIC provides nutrition assistance, including help with infant formula, to eligible families with infants and young children.** Contact your county WIC program to ask about its eligibility and enrollment process. If you live in Santa Clara County, start with the county WIC page linked below. If you live elsewhere, tell me your county so you can find the right local WIC office. A food pantry may sometimes have formula, but stock is not guaranteed.",
       "es": "**WIC ofrece asistencia de nutrición, incluida ayuda con fórmula infantil, a familias elegibles con bebés y niños pequeños.** Comunícate con el programa WIC de tu condado para preguntar sobre los requisitos y la inscripción. Si vives en el Condado de Santa Clara, comienza con la página de WIC que aparece abajo. Si vives en otro lugar, dime tu condado para buscar la oficina de WIC correspondiente. Algunas despensas pueden tener fórmula, pero no se garantiza su disponibilidad."
@@ -352,6 +357,7 @@ export const bilingualFoodAnswers: ScriptedAnswer[] = [
       "en": "I work weekdays. How can I find food on Saturdays?",
       "es": "Trabajo entre semana. ¿Cómo encuentro comida los sábados?"
     },
+    "suggestedQuestion": {"en": "How can I find food on Saturdays?", "es": "¿Cómo puedo encontrar alimentos los sábados?"},
     "answer": {
       "en": "**Use Second Harvest's Food Locator to look for food distribution near you.** Search by ZIP code and check the posted days and hours of each site. Choose a location with Saturday hours and confirm directly before traveling. WhatSack does **not** guarantee that a particular pantry is open every Saturday.",
       "es": "**Usa el Localizador de Alimentos de Second Harvest para buscar sitios cercanos.** Busca por código postal y revisa los días y horarios publicados de cada lugar. Elige uno que tenga atención los sábados y confirma directamente antes de ir. WhatSack **no garantiza** que alguna despensa específica abra todos los sábados."

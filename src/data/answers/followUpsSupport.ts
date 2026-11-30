@@ -256,7 +256,6 @@ export const supportFollowUpAnswers: ScriptedAnswer[] = [
       es: "No puedo prometer que la escuela, tu familia u otras personas nunca se enteren de un servicio que uses. La privacidad depende de si contactas a un consejero escolar, un proveedor médico o una línea de crisis, y de las normas y obligaciones legales del servicio. El Código de Familia de California § 6924 trata del consentimiento para ciertos servicios ambulatorios de salud mental a partir de los 12 años, pero no significa que los mensajes escolares o este sitio sean confidenciales. Antes de compartir datos, pregunta qué registros se guardan, a quién podrían contactar y si usas un dispositivo administrado por la escuela. WhatSack es una demostración académica ficticia."
     },
     context: [
-      { en: 'Sunnyvale', es: 'Sunnyvale' },
       { en: 'Confidential care', es: 'Atención confidencial' },
       { en: 'Youth & teen support', es: 'Apoyo para jóvenes' }
     ],
@@ -308,8 +307,6 @@ export const supportFollowUpAnswers: ScriptedAnswer[] = [
       es: `No puedo confirmar los horarios, el proceso de registro, los servicios ni las prácticas de confidencialidad de un centro específico con esta información. Estos detalles varían según el proveedor. Comunícate con el centro o con los Servicios de Salud Conductual del Condado de Santa Clara mediante el recurso oficial de abajo y pregunta sobre edades, citas, costos y privacidad antes de ir.`
     },
     context: [
-      { en: 'Sunnyvale', es: 'Sunnyvale' },
-      { en: 'After school hours', es: 'Después de clases' },
       { en: 'Confidential care', es: 'Atención confidencial' }
     ],
     links: [
@@ -425,7 +422,6 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
       es: `SamTrans ofrece transporte adaptado Redi-Wheels en la zona de la bahía y RediCoast en la zona costera para personas que no pueden usar parte o todo el transporte de rutas fijas debido a una discapacidad. Aplican requisitos de elegibilidad y zonas de servicio, y por lo general los viajes deben programarse con al menos un día de anticipación. No puedo garantizar recogida en la puerta ni aprobación; consulta la información oficial actual de SamTrans en el enlace de abajo.`
     },
     context: [
-      { en: 'Redwood City & North Fair Oaks', es: 'Redwood City y North Fair Oaks' },
       { en: 'Older adults', es: 'Adultos mayores' },
       { en: 'Transportation', es: 'Transporte' }
     ],
@@ -467,6 +463,7 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
       en: 'Can a daughter or caregiver accompany my mother?',
       es: '¿Puede acompañarme mi hija o cuidador?'
     },
+    suggestedQuestion: {"en": "Can a caregiver ride along?", "es": "¿Puede viajar también una persona cuidadora?"},
     answer: {
       en: `Whether a family member can accompany an older adult depends on the specific program, transportation provider, and visit arrangements. Contact the organization before going to ask about guests, accessibility, transportation, and privacy; I can't confirm the policies of an unverified senior circle.`,
       es: `Que un familiar pueda acompañar a una persona mayor depende del programa, el proveedor de transporte y los arreglos de la visita. Comunícate con la organización antes de ir para preguntar sobre acompañantes, accesibilidad, transporte y privacidad; no puedo confirmar las políticas de un círculo para adultos mayores no verificado.`
@@ -474,7 +471,6 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
     context: [
       { en: 'Older adults', es: 'Adultos mayores' },
       { en: 'Caregiver support', es: 'Apoyo al cuidador' },
-      { en: 'Redwood City & North Fair Oaks', es: 'Redwood City y North Fair Oaks' }
     ],
     links: [
       {
@@ -526,7 +522,6 @@ Tú controlas la conversación: puedes parar, cambiar de tema o pedir otro tipo 
     context: [
       { en: 'Older adults', es: 'Adultos mayores' },
       { en: 'Hot meals', es: 'Almuerzos calientes' },
-      { en: 'Spanish-speaking', es: 'En español' }
     ],
     links: [
       {
@@ -589,7 +584,6 @@ Intenta responder con tus propias palabras o pregúntame qué hacer si el sábad
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
-      { en: 'East San Jose', es: 'Este de San José' },
       { en: 'Food access', es: 'Acceso a alimentos' }
     ],
     links: [
@@ -648,8 +642,6 @@ Responde como te salga natural: no hay forma incorrecta de practicar.`
     },
     context: [
       { en: 'Practice call', es: 'Llamada de práctica' },
-      { en: 'Milpitas', es: 'Milpitas' },
-      { en: 'Recent layoff', es: 'Despido reciente' }
     ],
     links: [
       {
