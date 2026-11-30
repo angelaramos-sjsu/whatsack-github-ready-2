@@ -2231,8 +2231,8 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
       "es": "¿Debo seguir buscando trabajo mientras estudio?"
     },
     "answer": {
-      "en": "If EDD approves you for California Training Benefits, work-search and availability requirements may be waived during approved training. If not approved, you generally must meet the usual unemployment conditions. EDD decides for your claim.",
-      "es": "Si EDD aprueba CTB, podrían eximirse ciertos requisitos de búsqueda y disponibilidad durante capacitación aprobada. Sin aprobación, siguen los requisitos habituales. EDD decide en su caso."
+      "en": "If EDD approves you for California Training Benefits (CTB), you do not have to look for work, be available for work, or accept a job during the approved training period. You still need to certify for unemployment benefits. Without CTB approval, follow the usual work-search and availability requirements for your claim.",
+      "es": "Si el EDD aprueba su participación en los Beneficios de Capacitación de California (CTB), no tiene que buscar trabajo, estar disponible para trabajar ni aceptar un empleo durante el período de capacitación aprobado. Debe seguir certificando su elegibilidad para recibir beneficios de desempleo. Sin la aprobación del EDD para CTB, siga los requisitos habituales de búsqueda de empleo y disponibilidad que correspondan a su caso."
     },
     "context": [],
     "links": [
