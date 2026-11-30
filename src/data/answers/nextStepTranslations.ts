@@ -29,7 +29,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Sofia, node b.
     b: {
       keepInMind: [
-        'Es común no tener una decisión todavía: el 36 por ciento de las personas adultas que fueron a la universidad elegiría otro campo si pudiera empezar de nuevo.',
+        "En una encuesta de EE. UU. a personas adultas que habían estudiado después de la preparatoria, el 36% dijo que elegiría otro campo de estudio si pudiera empezar de nuevo (Gallup y Strada Education Network, 2017).",
         'Sus resultados de O*NET son un punto de partida. Puede explorar varias ocupaciones antes de elegir qué estudiar.',
         'Los programas de salud suelen tener costos extra, como uniformes, exámenes y materiales. Pregunte por clases con materiales de costo cero.'
       ],
@@ -43,8 +43,8 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         '“Gratis” significa que se exime la cuota de inscripción de $46 por unidad si califica. Los libros, la comida, la renta y el transporte son gastos aparte y requieren una solicitud FAFSA/CADAA.',
         'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).',
-        'Cada community college de California tiene un Centro de Necesidades Básicas; 136,868 estudiantes lo usaron en otoño de 2024.',
-        'Al preguntarles por qué eligieron su institución, el 46% de los estudiantes inscritos mencionó la cercanía a casa y el 39% mencionó el costo. Podían elegir hasta tres motivos. (Gallup y Lumina Foundation, 2026, gráfico 8.)'
+        "En otoño de 2024, 136,868 estudiantes de colegios comunitarios de California utilizaron los servicios de un centro de necesidades básicas (California Community Colleges Chancellor’s Office, 2024–25 Basic Needs Centers Report).",
+        "Entre los estudiantes inscritos que respondieron a la encuesta, el 46% mencionó la cercanía a casa y el 39% mencionó el costo al elegir dónde estudiar. Podían seleccionar hasta tres motivos (Gallup y Lumina Foundation, 2026, gráfico 8)."
       ],
       options: [
         { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'La California College Promise Grant puede eximir las cuotas de inscripción a estudiantes que cumplan los requisitos. Consulte en su colegio cómo solicitarla para el año en que piensa estudiar.' },
@@ -167,7 +167,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Si asiste a capacitación WIOA por medio de un centro de empleo, el centro informa su asistencia a EDD y el programa suele estar aprobado de antemano para CTB.',
         "Pregunte en la oficina de ayuda financiera qué opciones corresponden al certificado y los cursos que piensa tomar.",
-        'Las personas adultas que dejaron sus estudios suelen dar prioridad a horarios flexibles y a terminar rápido (47 por ciento para cada opción).'
+        "Entre quienes habían interrumpido sus estudios, el 47% consideró que la flexibilidad de los cursos era muy importante para volver a estudiar. Otro factor igual de importante para el 47% fue poder terminar pronto (Gallup y Lumina Foundation, 2026, gráfico 7)."
       ],
       options: [
         { label: 'Preguntar en el centro de empleo por una beca WIOA para capacitación', why: 'Cubre la matrícula de programas en la lista estatal de proveedores aprobados. Después de la orientación, puede comprobar su situación con una carta de despido o documentos de desempleo.' },
@@ -180,7 +180,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Hay clases nocturnas y en línea, pero estudiar medio tiempo por cuenta propia quizá no califique para CTB, que requiere unas 20 horas semanales o 12 unidades. Los programas aprobados por centros de empleo tienen sus propias reglas de horario.',
         'La capacitación en línea puede aprobarse para CTB si cumple los requisitos de su tipo de programa.',
-        'En una encuesta de California de 2026, el 53 por ciento de las personas interesadas dijo que los horarios de clase eran una barrera muy importante y el 43 por ciento mencionó sus responsabilidades laborales.'
+        "Entre las personas encuestadas en California interesadas en estudiar, el 51% señaló los horarios de clase y el 43% señaló las responsabilidades laborales como obstáculos muy importantes para iniciar o continuar sus estudios (Gallup y College Futures Foundation, 2026, pp. 11–12)."
       ],
       options: [
         { label: 'Preguntar al asesor de AJCC qué programas nocturnos o en línea están aprobados para CTB', why: 'Los asesores saben qué proveedores de ETPL tienen clases nocturnas y cumplen la definición de tiempo completo de EDD.' },
@@ -191,7 +191,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     e: {
       keepInMind: [
         'Si necesita ayuda para preparar una entrevista, pregunte en su America’s Job Center local si puede practicar con un asesor laboral.',
-        'El caso de EDD de 2026 muestra el orden: evaluación, orientación laboral, plan de capacitación y luego solicitud de CTB.'
+        "Pregunte en el centro de empleo cómo planificar la capacitación y cuándo contactar al EDD sobre los Beneficios de Capacitación de California."
       ],
       options: [
         { label: 'Reservar una cita con un asesor laboral después de la orientación', why: 'Los asesores revisan si puede calificar, buscan programas financiados y coordinan CTB con EDD. Lleve preguntas sobre duración, horario, costo y empleo.', prepare: 'Currículum, carta de despido y lista de ocupaciones meta del Perfil de Intereses O*NET' },

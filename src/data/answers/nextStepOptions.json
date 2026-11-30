@@ -55,7 +55,7 @@
           "id": "b",
           "stage": "Explore careers (Q3 + new)",
           "keep_in_mind": [
-            "Being undecided is common: 36 percent of adults who went to college would pick a different field if they could redo it.",
+            "In a U.S. survey of adults who had pursued education after high school, 36% said they would choose a different field of study if they could start again (Gallup & Strada Education Network, 2017).",
             "Your O*NET results are a starting point. You can explore several careers before choosing a major.",
             "Healthcare programs often carry extra costs (uniforms, exams, supplies); ask about Zero Textbook Cost sections."
           ],
@@ -89,8 +89,8 @@
           "keep_in_mind": [
             "'Free' means the $46-per-unit enrollment fee is waived if you qualify; books, food, rent, and transportation are separate and need a FAFSA/CADAA.",
             "Book and supply costs vary by course. Check the materials list for each class and look for sections marked Zero Textbook Cost.",
-            "Every California community college has a Basic Needs Center; 136,868 students used one in fall 2024.",
-            "When asked why they chose their school, 46% of enrolled students cited being close to home and 39% cited cost. Students could choose up to three reasons. (Gallup and Lumina Foundation, 2026, Chart 8.)"
+            "In fall 2024, 136,868 California community college students used services through a Basic Needs Center (California Community Colleges Chancellor’s Office, 2024–25 Basic Needs Centers Report).",
+            "Among enrolled students surveyed, 46% cited proximity to home and 39% cited cost when choosing their school. Students could select up to three reasons (Gallup & Lumina Foundation, 2026, Chart 8)."
           ],
           "options": [
             {
@@ -539,7 +539,7 @@
           "keep_in_mind": [
             "If you attend WIOA-funded training through a job center, the job center representative reports your attendance to EDD and the program is usually pre-approved for CTB.",
             "Ask the financial aid office which aid options apply to the certificate and courses you plan to take.",
-            "Adults who stopped out rank flexible delivery and short time-to-finish first (47 percent each)."
+            "Among adults who paused their studies, 47% rated flexible course options as very important to returning, and 47% said the same about finishing quickly (Gallup & Lumina Foundation, 2026, Chart 7)."
           ],
           "options": [
             {
@@ -585,7 +585,7 @@
           "keep_in_mind": [
             "Evening and online classes exist, but self-arranged part-time study may not qualify for CTB, which requires about 20 hours a week or 12 units. Job-center-approved programs follow their own schedule rules.",
             "Online training can be approved for CTB if it meets the criteria for its training type.",
-            "In the 2026 California survey, 53 percent of interested adults called class times a very significant barrier and 43 percent cited work responsibilities."
+            "Among California respondents interested in college, 51% rated class times and 43% rated work responsibilities as very significant barriers to enrolling or staying enrolled (Gallup & College Futures Foundation, 2026, pp. 11–12)."
           ],
           "options": [
             {
@@ -617,7 +617,7 @@
           "stage": "Career navigator",
           "keep_in_mind": [
             "For help preparing for an interview, ask a career advisor at your local America's Job Center about interview practice.",
-            "EDD's own 2026 case story shows the sequence: assessment, career coaching, training plan, then CTB request."
+            "Ask a career adviser how to plan training and when to contact EDD about California Training Benefits."
           ],
           "options": [
             {

@@ -208,7 +208,7 @@ Empezar cerca y transferirse después es normal, y suele ser la ruta más econó
       en: `**Tuition can be waived. The rest is a real budget, so plan for it.**
 
 - **California College Promise Grant** waives community college enrollment fees for eligible California residents. It does not automatically cover books, supplies, or transportation.
-- **College Promise programs** at individual colleges can add more — for example, the Foothill & De Anza College Promise covers tuition and mandatory fees for eligible students and adds book support.
+- **College Promise programs** vary by campus and entry term. Ask which fees your program covers and whether it offers help with books.
 - **Books, food, transit, and supplies** are usually paid for through financial aid, campus programs, and Promise benefits rather than tuition waivers.
 - **Scholarships** from college foundations, Silicon Valley Community Foundation and Scholarship America may help eligible students with approved educational expenses; check each application.
 
@@ -218,7 +218,7 @@ The next step is figuring out which aid application fits your situation.`,
       es: `**La matrícula puede eximirse. El resto es un presupuesto real, conviene planearlo.**
 
 - **El California College Promise Grant** exime las cuotas de inscripción del community college a residentes de California elegibles. No cubre automáticamente libros, útiles ni transporte.
-- **Los programas College Promise** de cada colegio pueden sumar más — por ejemplo, el Foothill & De Anza College Promise cubre la matrícula y las cuotas obligatorias a estudiantes elegibles y agrega apoyo para libros.
+- **Los programas College Promise** varían según el campus y el período de ingreso. Pregunte qué cuotas cubre su programa y si ofrece ayuda para libros.
 - **Libros, comida, transporte y útiles** suelen pagarse con ayuda financiera, programas del campus y beneficios Promise, no con la exención de matrícula.
 - **Las becas** de fundaciones universitarias, Silicon Valley Community Foundation y Scholarship America pueden ayudar con gastos autorizados. Revise cada solicitud.
 
