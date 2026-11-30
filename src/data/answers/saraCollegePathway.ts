@@ -380,28 +380,20 @@ No tiene que hacerlo sola — existe ayuda gratuita para estos formularios.`
     },
     suggestedQuestion: {"en": "Who helps first-generation students plan for college?", "es": "¿Quién ayuda a los estudiantes de primera generación a planear sus estudios?"},
     answer: {
-      en: `**Yes — first-generation students are expected on every campus, and the help is free.**
+      en: `**Yes. You can get free help, even if no one in your family has applied to college before.**
 
-- **Your high school counselor** can help with applications, deadlines, and fee waivers. You are not bothering them; this is their job.
-- **The college's admissions and financial aid offices** will walk you through forms and can tell you which documents they need.
-- **First-generation and transfer centers** on community college campuses offer advising, study space, and peer mentors.
-- **EOPS** may offer additional counseling and student support at California community colleges; **CSU and UC EOP** have separate application rules. First-generation status alone does not guarantee eligibility.
-- **10,000 Degrees** provides free college-access advising in participating communities.
+- **For college applications**, start with your high school counselor or the college admissions office. Ask about your next step, upcoming deadlines, or whether you qualify for an application fee waiver.
+- **For financial aid**, ask the college’s financial aid office which form to complete and which documents you need. Free Cash for College workshops can also help with the FAFSA or California Dream Act Application. Check the workshop listing for its date, format, and language.
+- **For ongoing support**, ask student services whether your campus offers a first-generation program, peer mentoring, or transfer advising. At a California community college, you can also ask whether you qualify for counseling and other support through Extended Opportunity Programs and Services (EOPS).
 
-You do not need to know the vocabulary to ask. "I'm the first in my family to do this — what do I do next?" is a complete question.
+You can start with one sentence: “I’m the first in my family to apply to college. Could you help me figure out what to do first?”`,
+      es: `**Sí. Puede recibir ayuda gratuita aunque nadie en su familia haya solicitado ingreso a la universidad.**
 
-Ready to turn this into a plan?`,
-      es: `**Sí — los estudiantes de primera generación son esperados en cada campus, y la ayuda es gratuita.**
+- **Para solicitar admisión**, hable con su consejero de preparatoria o con la oficina de admisiones del colegio. Pregunte cuál es el siguiente paso, qué plazos se acercan o si puede solicitar una exención de la cuota de solicitud.
+- **Para solicitar ayuda financiera**, pregunte en la oficina de ayuda financiera del colegio qué formulario debe completar y qué documentos necesita. Los talleres gratuitos de Cash for College también ofrecen ayuda con la FAFSA o la Solicitud del California Dream Act. Consulte la fecha, la modalidad y el idioma de cada taller.
+- **Para recibir apoyo durante sus estudios**, pregunte en servicios estudiantiles si el campus ofrece un programa para estudiantes de primera generación, mentoría entre estudiantes u orientación para transferirse. En un colegio comunitario de California, también puede preguntar si reúne los requisitos para recibir orientación y otros apoyos a través de EOPS.
 
-- **Su consejero de la preparatoria** puede ayudar con solicitudes, fechas límite y exenciones de cuotas. No está molestando; es parte de su trabajo.
-- **Las oficinas de admisiones y ayuda financiera del colegio** le explican los formularios y le dicen qué documentos piden.
-- **Los centros de primera generación y de transferencia** en los campus ofrecen asesoría, espacio de estudio y mentores.
-- **EOPS** puede ofrecer apoyo adicional en community colleges; **EOP** en CSU y UC tiene sus propios requisitos. Ser primera generación no garantiza elegibilidad.
-- **10,000 Degrees** ofrece asesoría gratuita para entrar a la universidad en comunidades participantes.
-
-No necesita saber el vocabulario para preguntar. "Soy la primera en mi familia en hacer esto, ¿qué sigue?" es una pregunta completa.
-
-¿Lista para convertirlo en un plan?`
+Puede empezar con una pregunta: «Nadie en mi familia ha solicitado ingreso a la universidad antes. ¿Me puede ayudar a decidir por dónde empezar?»`
     },
     context: [
       { en: 'First-generation student', es: 'Estudiante de primera generación' },

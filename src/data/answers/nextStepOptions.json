@@ -302,14 +302,14 @@
           "id": "g",
           "stage": "Human help (Q8 + programmed + new)",
           "keep_in_mind": [
-            "California's school counselor ratio is 464:1, so 'ask your counselor' is not enough; name people whose job is this.",
-            "EOPS students earn associate degrees at a 31 percent rate and reach degree-plus-transfer at 22 percent versus 12 percent for comparable peers.",
-            "If you need help with a college application step, ask your school counselor or the college admissions office."
+            "For an application question, contact admissions. For help with aid forms or required documents, contact financial aid.",
+            "Community college EOPS and university EOP programs have their own eligibility rules. Ask the campus how to apply.",
+            "10,000 Degrees offers free college advising in participating communities. Ask whether it serves your school."
           ],
           "options": [
             {
-              "label": "Book a Cash for College workshop (free, bilingual)",
-              "why": "Check the workshop calendar for individual FAFSA or CADAA assistance.",
+              "label": "Find a free Cash for College workshop",
+              "why": "Find a session for help with the FAFSA or California Dream Act Application. Check the listing for its date, format, and available languages.",
               "who": "CSAC Cash for College",
               "area": "California",
               "contact": "cash4college.csac.ca.gov",
@@ -337,7 +337,7 @@
               "deadline": "None",
               "cost": "Free",
               "language": "English, Spanish",
-              "source": "https://cash4college.csac.ca.gov/"
+              "source": "https://www.csac.ca.gov/students"
             },
             {
               "label": "Ask about support for undocumented students",

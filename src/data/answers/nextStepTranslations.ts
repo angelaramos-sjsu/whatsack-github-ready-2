@@ -99,12 +99,12 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Sofia, node g.
     g: {
       keepInMind: [
-        'En California hay 464 estudiantes por cada consejero escolar. No basta con decir “pregunte a su consejero”; mencione a las personas cuyo trabajo es ayudar con esto.',
-        'El 31 por ciento de estudiantes de EOPS obtiene un título de asociado y el 22 por ciento obtiene un título y se transfiere, frente al 12 por ciento de estudiantes comparables.',
-        'Si necesita ayuda con algún paso de su solicitud de admisión, pregunte en la oficina de consejería de su escuela o en la oficina de admisiones de la universidad.'
+        "Si tiene preguntas sobre la solicitud de ingreso, consulte a admisiones. Si necesita ayuda con formularios o documentos de ayuda financiera, consulte a la oficina de ayuda financiera.",
+        "EOPS en los colegios comunitarios y EOP en las universidades tienen sus propios requisitos. Pregunte en el campus cómo solicitar ingreso al programa.",
+        "10,000 Degrees ofrece orientación universitaria gratuita en las comunidades participantes. Pregunte si presta servicios en su escuela."
       ],
       options: [
-        { label: 'Reservar un taller gratuito y bilingüe de Cash for College', why: 'Consulte el calendario de talleres para recibir ayuda individual con la FAFSA o la CADAA.' },
+        { label: 'Buscar un taller gratuito de Cash for College', why: 'Busque un taller de ayuda con la FAFSA o la Solicitud del California Dream Act. Consulte la fecha, la modalidad y los idiomas disponibles.' },
         { label: "Explore los apoyos para estudiantes de primer año", why: "Pregunte en servicios estudiantiles qué programas de primer año ofrecen orientación, ayuda con libros u otros apoyos y si requieren otra solicitud." },
         { label: 'Llamar a la línea de ayuda de CSAC para preguntas sobre ayuda financiera', why: 'El personal estatal responde preguntas directamente sobre FAFSA, CADAA y Cal Grant.' },
         { label: "Pregunte por los apoyos para estudiantes indocumentados", why: "Pregunte en servicios estudiantiles cómo contactar a un centro Dreamer o a un asesor que conozca las opciones de ayuda en California." }
