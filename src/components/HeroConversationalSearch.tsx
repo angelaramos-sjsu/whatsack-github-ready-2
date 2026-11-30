@@ -1,8 +1,10 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Language, IntakeProfile, CategoryId } from '../types';
 import { translations } from '../data/translations';
 import { X } from 'lucide-react';
 import { ReadAloudButton } from '../speech/ReadAloudButton';
+
+import { useSpeech } from '../speech/SpeechProvider';
 
 interface HeroConversationalSearchProps {
   currentLanguage: Language;
@@ -61,6 +63,29 @@ export const HeroConversationalSearch: React.FC<HeroConversationalSearchProps> =
 }) => {
   const t = translations[currentLanguage];
 
+  const heroRef = useRef<HTMLElement>(null);
+  const [homepageText, setHomepageText] = useState('');
+  const { registerItem, unregisterItem } = useSpeech();
+
+  useEffect(() => {
+    const main = heroRef.current?.closest('main');
+    if (!main) return;
+    const passages = Array.from(main.querySelectorAll<HTMLElement>('section[aria-labelledby]')).map(section => {
+      const headingId = section.getAttribute('aria-labelledby')!;
+      const label = document.getElementById(headingId)?.textContent?.trim() ?? '';
+      // Read displayed copy in page order, leaving typed searches and playback controls private.
+      const nodes = section.querySelectorAll<HTMLElement>(
+        'h1, h2, h3, p, .qc-catcard__title, .qc-catcard__desc, .qc-home-start-button'
+      );
+      const text = Array.from(nodes, node => node.innerText.trim().replace(/→/g, '').trim())
+        .filter(Boolean).join('\n');
+      return { id: 'read-' + headingId, label, text, kind: 'instructions' as const };
+    }).filter(item => item.text);
+    setHomepageText(passages.map(item => item.text).join('\n\n'));
+    passages.forEach(registerItem);
+    return () => passages.forEach(item => unregisterItem(item.id));
+  }, [currentLanguage, registerItem, unregisterItem]);
+
   const categories: { id: CategoryId; label: string }[] = [
     { id: 'workforce', label: t.categories.workforce },
     { id: 'food', label: t.categories.food },
@@ -78,7 +103,7 @@ export const HeroConversationalSearch: React.FC<HeroConversationalSearchProps> =
   const handleCategory = (id: CategoryId) => onSelectCategory(id);
 
   return (
-    <section aria-labelledby="hero-title" className="qc-hero overflow-hidden">
+    <section ref={heroRef} aria-labelledby="hero-title" className="qc-hero overflow-hidden">
       <div className="qc-pool" aria-hidden="true" />
 
       <div className="qc-shell">
@@ -92,11 +117,11 @@ export const HeroConversationalSearch: React.FC<HeroConversationalSearchProps> =
 
         <div className="mb-4">
           <ReadAloudButton
-            id="home-intro"
+            id="home-page"
             language={currentLanguage}
             kind="instructions"
-            label={currentLanguage === 'en' ? 'Homepage introduction' : 'Introducción de la página principal'}
-            text={`${t.hero.title}. ${t.hero.subtitle}`}
+            label={currentLanguage === 'en' ? 'Whole homepage' : 'Toda la página principal'}
+            text={homepageText}
           />
         </div>
 
