@@ -153,24 +153,8 @@ Confirme el semestre, el programa y el plazo con la oficina de admisiones del co
       es: '¿Dónde encuentro las fechas y plazos de solicitud de la CSU?'
     },
     answer: {
-      en: `**California State University (CSU).** All 22 campuses share one **Cal State Apply** application. The CSU publishes priority filing periods, and an individual campus or major can close earlier.
-
-Priority periods the CSU lists as of November 2026:
-
-- **Fall 2027:** August 1 – November 30, 2026
-- **Spring 2027:** July 1 – August 31, 2026
-- **Summer 2027:** February 1 – February 28, 2027
-
-Many campuses accept applications after the priority period, but impacted campuses and majors may not. Check the campus page for your major before counting on a later date.`,
-      es: `**California State University (CSU).** Los 22 campus comparten una sola solicitud de **Cal State Apply**. La CSU publica los periodos prioritarios, y un campus o una carrera en particular puede cerrar antes.
-
-Periodos prioritarios que la CSU indica a noviembre de 2026:
-
-- **Otoño 2027:** 1 de agosto – 30 de noviembre de 2026
-- **Primavera 2027:** 1 de julio – 31 de agosto de 2026
-- **Verano 2027:** 1 – 28 de febrero de 2027
-
-Muchos campus aceptan solicitudes después del periodo prioritario, pero los campus y las carreras con alta demanda pueden no hacerlo. Revise la página de su campus y su carrera antes de contar con una fecha posterior.`
+      en: `Choose your entry term on the CSU application dates page. Check when you can start Cal State Apply, when you can submit, and whether your campus and major are accepting applications. Transfer applicants should also check their campus portal for supplemental requirements.`,
+      es: `Elija su período de ingreso en la página de fechas de la CSU. Compruebe cuándo puede iniciar y enviar Cal State Apply y si su campus y especialidad aceptan solicitudes. Si solicita transferencia, revise también los requisitos adicionales en el portal del campus.`
     },
     context: [],
     links: [
@@ -213,24 +197,8 @@ Muchos campus aceptan solicitudes después del periodo prioritario, pero los cam
       es: '¿Dónde encuentro las fechas y plazos de solicitud de la UC?'
     },
     answer: {
-      en: `**University of California (UC).** One **UC application** covers all nine undergraduate campuses.
-
-Dates UC lists for the 2026–27 cycle:
-
-- **Fall 2027:** the application opens August 1, 2026, and the filing period is **October 1 – November 30, 2026**.
-- **Winter/spring 2027:** July 1 – 31, 2026, select campuses only.
-- **Financial aid:** the FAFSA or California Dream Act application and the Cal Grant GPA verification form are due **March 2, 2027**.
-
-The fall filing period closes November 30, so submit before then. Transfer applicants use a separate UC transfer deadline page.`,
-      es: `**University of California (UC).** Una sola **solicitud de UC** cubre los nueve campus de licenciatura.
-
-Fechas que la UC indica para el ciclo 2026–27:
-
-- **Otoño 2027:** la solicitud abre el 1 de agosto de 2026 y el periodo de envío es del **1 de octubre al 30 de noviembre de 2026**.
-- **Invierno/primavera 2027:** 1 – 31 de julio de 2026, solo campus seleccionados.
-- **Ayuda financiera:** la FAFSA o la solicitud del California Dream Act y el formulario de verificación de GPA para Cal Grant vencen el **2 de marzo de 2027**.
-
-El periodo de otoño cierra el 30 de noviembre, así que envíe la solicitud antes de esa fecha. Quienes se transfieren usan una página aparte con los plazos de transferencia de la UC.`
+      en: `Use the UC admissions calendar for your entry term and applicant type (first-year or transfer). Check the filing window for the regular application. If you are pursuing a Transfer Admission Guarantee (TAG), check its separate filing window too. Financial aid has its own deadlines.`,
+      es: `Consulte el calendario de admisiones de la UC para su período de ingreso y tipo de solicitud (primer año o transferencia). Revise el plazo de la solicitud regular. Si le interesa la Garantía de Admisión por Transferencia (TAG), consulte también su plazo por separado. La ayuda financiera tiene sus propias fechas límite.`
     },
     context: [],
     links: [
@@ -254,8 +222,8 @@ El periodo de otoño cierra el 30 de noviembre, así que envíe la solicitud ant
     nextStep: {
       title: { en: 'Your NextStep Insight', es: 'Tu siguiente paso' },
       detail: {
-        en: 'Start the UC application before November 30 and note the March 2 financial aid deadline.',
-        es: 'Empiece la solicitud de UC antes del 30 de noviembre y anote el plazo de ayuda financiera del 2 de marzo.'
+        en: 'Save the admission and financial aid deadlines for your intended term.',
+        es: 'Anote las fechas límite de admisión y ayuda financiera para su período de ingreso.'
       },
       actions: [
         {

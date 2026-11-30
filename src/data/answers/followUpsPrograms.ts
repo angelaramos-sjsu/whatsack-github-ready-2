@@ -421,8 +421,8 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
       es: '¿Qué promedio de calificaciones se requiere?'
     },
     answer: {
-      en: `There is no single GPA rule for every program called “Promise.” For the **De Anza College Promise beginning Fall 2026**, De Anza says students must maintain at least a **2.0 GPA** and remain enrolled in at least 12 units per quarter (with a stated disability accommodation). Foothill has its own cohort requirements, which can differ. These campus Promise programs are also distinct from the California College Promise Grant fee waiver. Check the official page for your college and entry year before relying on a GPA or eligibility rule.`,
-      es: `No existe una sola regla de promedio para todos los programas llamados “Promise”. Para **De Anza College Promise desde otoño de 2026**, De Anza indica que los estudiantes deben mantener un promedio mínimo de **2.0** y seguir inscritos en al menos 12 unidades por trimestre (con una excepción indicada para adaptaciones por discapacidad). Foothill tiene requisitos propios que pueden ser distintos. Estos programas Promise del campus también son diferentes de la exención California College Promise Grant. Revisa la página oficial de tu colegio y año de ingreso antes de confiar en un requisito de promedio o elegibilidad.`
+      en: `The state California College Promise Grant waives enrollment fees for eligible students. Campus Promise programs can have separate rules. Ask your college which GPA, course completion and enrollment requirements apply to your program and entry year.`,
+      es: `La California College Promise Grant estatal puede eximir las cuotas de inscripción. Los programas Promise de cada campus pueden tener reglas distintas. Consulte qué requisitos de promedio, cursos completados e inscripción corresponden a su programa y año de ingreso.`
     },
     context: [
       { en: 'College goal', es: 'Meta universitaria' },
@@ -444,8 +444,8 @@ Las reglas pueden depender de inmigración, residencia y otros factores. No pued
     nextStep: {
       title: { en: 'Check your Promise cohort eligibility before registering', es: 'Revisa tu elegibilidad antes de inscribirte' },
       detail: {
-        en: 'For De Anza’s Fall 2026 cohort, the posted minimum is 2.0 to maintain eligibility. Confirm the rule for your own campus and cohort.',
-        es: 'Para la cohorte de otoño de 2026 de De Anza, el mínimo publicado para mantener la elegibilidad es 2.0. Confirma la regla de tu campus y cohorte.'
+        en: 'Check the requirements for your campus program and entry year before choosing your course load.',
+        es: 'Antes de elegir cuántos cursos tomar, consulta los requisitos para tu campus y año de ingreso.'
       },
       actions: [
         {

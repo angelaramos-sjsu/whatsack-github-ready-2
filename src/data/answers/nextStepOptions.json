@@ -21,10 +21,10 @@
               "who": "Federal Student Aid (FAFSA) or California Student Aid Commission (CADAA)",
               "area": "National / California",
               "contact": "studentaid.gov or dream.csac.ca.gov; CSAC 888-224-7268",
-              "deadline": "Opens Oct 1; March 2 state priority deadline; Sept 2 for community college Cal Grant entitlement",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free",
               "language": "FAFSA in English and Spanish; CSAC hotline supports Spanish",
-              "prepare": "Student and parent FSA ID (FAFSA) or CSAC account (CADAA); 2024 tax info or income records",
+              "prepare": "Choose the school year you plan to attend. Check which tax year and documents your application requires.",
               "source": "https://www.csac.ca.gov/apply",
               "source2": "https://www.ohlone.edu/admissions/newstudents"
             },
@@ -74,26 +74,14 @@
               "source": "https://onetinterestprofiler.org/"
             },
             {
-              "label": "Watch for the California Career Studio launch",
-              "why": "State replacement for CareerZone; will be the official California career-exploration tool once live.",
-              "who": "California Career Resource Network (CalCRN)",
-              "area": "California",
-              "contact": "californiacareers.info",
-              "deadline": "Launching Fall 2026 (verify before linking)",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.californiacareers.info/news-and-event/California%20CareerZone%20FAQ"
-            },
-            {
-              "label": "Ask a counselor about a healthcare or STEM pathway at the college",
-              "why": "Community colleges group majors into pathways so you can start general science courses that count toward several healthcare majors while you decide.",
+              "label": "Ask a counselor which courses keep your options open",
+              "why": "Bring two careers you are considering to a college counselor. Ask which introductory courses they share and where their prerequisites differ.",
               "who": "College counseling office (e.g., Ohlone Counseling)",
               "area": "Local college",
               "contact": "unknown (college-specific)",
               "deadline": "Before first registration",
               "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.cccco.edu/about-us/chancellors-office/divisions/educational-services-and-support/burden-free-instructional-materials/understanding-instructional-materials/"
+              "language": "unknown"
             }
           ]
         },
@@ -102,22 +90,21 @@
           "stage": "Colleges & true cost (Q2, Q5 + new)",
           "keep_in_mind": [
             "'Free' means the $46-per-unit enrollment fee is waived if you qualify; books, food, rent, and transportation are separate and need a FAFSA/CADAA.",
-            "California public college students spend about $938 a year on course materials; Zero Textbook Cost pathways saved community college students $32.9M in 2024-25.",
+            "Book and supply costs vary by course. Check the materials list for each class and look for sections marked Zero Textbook Cost.",
             "Every California community college has a Basic Needs Center; 136,868 students used one in fall 2024.",
             "Proximity (46%) and cost (39%) are the top two reasons adults pick where to enroll, so 'near me and not expensive' is the right first filter."
           ],
           "options": [
             {
               "label": "Check whether you qualify for the California College Promise Grant (fee waiver)",
-              "why": "Waives the $46/unit enrollment fee for eligible California residents and AB 540 students; completing FAFSA/CADAA is enough to be considered. Keep a 2.0 GPA and complete more than half your units to stay eligible.",
+              "why": "The California College Promise Grant can waive enrollment fees for eligible students. Ask your college about application options for the school year you plan to attend.",
               "who": "Your college financial aid office (state program)",
               "area": "All California community colleges",
               "contact": "Ohlone Financial Aid, Fremont campus",
               "deadline": "Apply before registering so fees are waived at sign-up",
               "cost": "Free",
               "language": "Application available in English and other languages",
-              "source": "https://icangotocollege.com/financial-aid/california-college-promise-grant",
-              "source2": "https://www.cccco.edu/wp-content/uploads/2025/09/2026-27-english-ccpg-application-a11y.pdf"
+              "source": "https://icangotocollege.com/financial-aid/california-college-promise-grant"
             },
             {
               "label": "Apply for the Ohlone Promise Scholarship (Tri-City public high school seniors)",
@@ -125,7 +112,7 @@
               "who": "Ohlone College Foundation",
               "area": "Fremont, Newark, New Haven Unified public high schools",
               "contact": "Ohlone Foundation office; ohlone.edu/foundation/ohlonepromisescholarship",
-              "deadline": "unknown for 2027 (prior cycles opened in spring); FAFSA/CADAA by March 2 each year to keep it",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free to apply",
               "language": "unknown",
               "prepare": "Recommendation letter from a principal, teacher, or counselor; two essays; FAFSA/CADAA confirmation",
@@ -162,7 +149,7 @@
           "keep_in_mind": [
             "An Associate Degree for Transfer guarantees priority admission to the CSU system, not to SJSU specifically; SJSU is impacted in every major and ranks transfers by GPA.",
             "SJSU gives a 0.25 GPA boost to 'local' transfers who earn most units at a Santa Clara or Santa Cruz County college. Check which colleges count as local when planning where to earn your transferable units.",
-            "UC TAG covers six campuses (not Berkeley, UCLA, San Diego); apply Sept 1 to 30 the year before transfer.",
+            "If you are considering a UC Transfer Admission Guarantee (TAG), check which campuses and majors participate. TAG and the regular UC application have separate filing windows.",
             "The Cal Grant Transfer Entitlement needs a 2.4 community college GPA and age under 28."
           ],
           "options": [
@@ -184,7 +171,7 @@
               "who": "California State University",
               "area": "CSU system",
               "contact": "calstate.edu TSP FAQ",
-              "deadline": "Agreement window set annually (verify)",
+              "deadline": "Check the agreement window for your entry term / Consulte el plazo del acuerdo para su período de ingreso",
               "cost": "Free",
               "language": "unknown",
               "source": "https://www.calstate.edu/apply/transfer/Pages/tsp-faq.aspx"
@@ -195,7 +182,7 @@
               "who": "San José State University Admissions",
               "area": "Santa Clara & Santa Cruz counties",
               "contact": "sjsu.edu/admissions/impaction",
-              "deadline": "Cal State Apply Oct 1 to Nov 30 for fall (verify); SJSU supplemental app posted late December",
+              "deadline": "Check Cal State Apply and your MySJSU To Do List / Consulte Cal State Apply y su lista de tareas en MySJSU",
               "cost": "Free",
               "language": "unknown",
               "source": "https://www.sjsu.edu/admissions/impaction/"
@@ -206,7 +193,7 @@
               "who": "University of California (UC TAP)",
               "area": "Davis, Irvine, Merced, Riverside, Santa Barbara, Santa Cruz",
               "contact": "UC Transfer Admission Planner",
-              "deadline": "Sept 1 to 30, the year before transfer",
+              "deadline": "Check the UC transfer calendar for your entry term / Consulte el calendario de transferencias de la UC para su período de ingreso",
               "cost": "Free",
               "language": "unknown",
               "source": "https://admission.universityofcalifornia.edu/admission-requirements/transfer-requirements/uc-transfer-programs/transfer-admission-guarantee-tag.html"
@@ -219,7 +206,7 @@
           "keep_in_mind": [
             "File one application, not both. FAFSA: citizens, permanent residents, T-visa, eligible non-citizens. CADAA: undocumented, DACA (valid or expired), U visa, TPS, AB 540, and mixed-status families who prefer not to file a FAFSA.",
             "Review the eligibility criteria for each application. If you are unsure which one to complete, ask a financial aid counselor.",
-            "Cal Grant A needs a 3.0 high school GPA, Cal Grant B 2.0; the community college entitlement deadline is Sept 2 and schools usually submit GPAs electronically.",
+            "Check the Cal Grant requirements and priority deadlines for your award year. Ask your school how it submits your GPA.",
             "'Promise grant' means two different things: the state fee waiver (2.0 to keep) and local Promise programs (first-time, full-time)."
           ],
           "options": [
@@ -229,7 +216,7 @@
               "who": "California Student Aid Commission",
               "area": "California",
               "contact": "csac.ca.gov/cadaa-and-eligibility; 888-224-7268",
-              "deadline": "March 2 priority",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free",
               "language": "English, Spanish",
               "source": "https://csac.ca.gov/cadaa-and-eligibility"
@@ -240,10 +227,10 @@
               "who": "CSAC Cash for College (in person and webinars)",
               "area": "California; local sites in Alameda and Santa Clara counties",
               "contact": "cash4college.csac.ca.gov; webinars at csac.ca.gov/c4c",
-              "deadline": "Workshops run Oct 1 to June 30",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free",
               "language": "English, Spanish, Mandarin, and other languages by session",
-              "prepare": "Student and parent IDs/FSA IDs, Social Security or CSAC account info, 2024 tax returns or income records",
+              "prepare": "Choose the school year you plan to attend. Check which tax year and documents your application requires.",
               "source": "https://cash4college.csac.ca.gov/",
               "source2": "https://www.csac.ca.gov/cash-college"
             },
@@ -253,7 +240,7 @@
               "who": "CSAC / your high school registrar",
               "area": "California",
               "contact": "mygrantinfo.csac.ca.gov",
-              "deadline": "March 2 (Sept 2 for community college entitlement)",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free",
               "language": "English, Spanish",
               "source": "https://www.csac.ca.gov/post/cal-grant-community-college-entitlement-award",
@@ -284,7 +271,7 @@
           "options": [
             {
               "label": "Submit the FAFSA/CADAA as-is, then request a special circumstances review",
-              "why": "The form asks for prior-year income; a 2026 layoff will not show. The financial aid office can recalculate your aid using current income with documentation.",
+              "why": "Report the tax information requested on the application. If it no longer reflects your household income, ask the college financial aid office how to request a review.",
               "who": "College financial aid office (professional judgment)",
               "area": "Any college you apply to",
               "contact": "Financial aid office at each college (e.g., Ohlone Financial Aid)",
@@ -296,27 +283,26 @@
               "source2": "https://studentaid.gov/help-center/answers/article/what-is-professional-judgment"
             },
             {
-              "label": "Check whether the household now qualifies for CalFresh",
-              "why": "Lower household income may qualify your family for monthly food benefits; college students have their own eligibility rules and campus Basic Needs Centers help with the application.",
-              "who": "Alameda County Social Services via GetCalFresh / Ohlone Basic Needs",
-              "area": "Alameda County (Fremont)",
-              "contact": "getcalfresh.org/s/ohlone-ccd; basicneeds@ohlone.edu",
+              "label": "Get application help from GetCalFresh",
+              "why": "If your household income has changed, you can apply for CalFresh. The county reviews your household information to determine eligibility and the benefit amount.",
+              "who": "GetCalFresh",
+              "area": "California",
+              "contact": "getcalfresh.org",
               "deadline": "None",
               "cost": "Free",
               "language": "GetCalFresh in English, Spanish, Chinese, and others",
-              "source": "https://www.ohlone.edu/basicneeds/food-security",
-              "source2": "https://www.cccco.edu/wp-content/uploads/2026/06/2024-25-basic-needs-centers-report-a11y.pdf"
+              "source": "https://www.getcalfresh.org/en/updates/"
             },
             {
               "label": "Re-check fee waiver eligibility under Method A",
-              "why": "If the family receives CalWORKs, SSI/SSP, or General Assistance after the layoff, the student qualifies for the California College Promise Grant without an income test.",
+              "why": "If your household receives public assistance, ask the college financial aid office which documents it accepts for the state fee waiver.",
               "who": "College financial aid office",
               "area": "All California community colleges",
               "contact": "Financial aid office",
               "deadline": "Any time during the year",
               "cost": "Free",
               "language": "unknown",
-              "source": "https://www.cccco.edu/wp-content/uploads/2025/09/2026-27-english-ccpg-application-a11y.pdf"
+              "source": "https://icangotocollege.com/financial-aid/california-college-promise-grant"
             }
           ]
         },
@@ -331,11 +317,11 @@
           "options": [
             {
               "label": "Book a Cash for College workshop (free, bilingual)",
-              "why": "One-on-one FAFSA/CADAA help from trained volunteers, Oct through June, in person and online.",
+              "why": "Check the workshop calendar for individual FAFSA or CADAA assistance.",
               "who": "CSAC Cash for College",
               "area": "California",
               "contact": "cash4college.csac.ca.gov",
-              "deadline": "Oct 1 to June 30",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free",
               "language": "English, Spanish, other languages by session",
               "source": "https://cash4college.csac.ca.gov/"
@@ -423,7 +409,7 @@
             },
             {
               "label": "Budget for books and check for Zero Textbook Cost sections",
-              "why": "Course materials average about $938 a year; ZTC sections and the EOPS book voucher can remove most of it.",
+              "why": "Book and supply costs vary by course. Check the materials list for each class and look for sections marked Zero Textbook Cost.",
               "who": "College bookstore / class schedule ZTC filter",
               "area": "Your college",
               "contact": "Class schedule (ZTC icon required by AB 607 cost display)",
@@ -455,15 +441,15 @@
               "source": "https://www.ohlone.edu/basicneeds/case-management"
             },
             {
-              "label": "Apply for CalFresh in about 10 minutes",
-              "why": "Single-person student households may receive up to $281 a month for groceries if income is under 200 percent of poverty and a student exemption applies.",
-              "who": "GetCalFresh (Ohlone partner link) / Alameda County Community Food Bank",
-              "area": "Alameda County",
-              "contact": "getcalfresh.org/s/ohlone-ccd; ACCFB helpline 510-635-3663",
+              "label": "Apply for CalFresh through BenefitsCal",
+              "why": "If your household income has changed, you can apply for CalFresh. The county reviews your household information to determine eligibility and the benefit amount.",
+              "who": "BenefitsCal",
+              "area": "California",
+              "contact": "benefitscal.com",
               "deadline": "None",
               "cost": "Free",
               "language": "English, Spanish, Chinese, others",
-              "source": "https://www.ohlone.edu/basicneeds/food-security"
+              "source": "https://benefitscal.com/"
             }
           ]
         }
@@ -596,7 +582,7 @@
               "who": "Local community college financial aid office",
               "area": "Local college",
               "contact": "Financial aid office",
-              "deadline": "Sept 2 for community college Cal Grant entitlement",
+              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
               "cost": "Free to apply; $46/unit unless waived",
               "language": "English, Spanish (FAFSA)",
               "source": "https://www.csac.ca.gov/cal-grants",
@@ -680,16 +666,20 @@
           ],
           "options": [
             {
-              "label": "Apply for CalFresh for the household",
-              "why": "Monthly food benefits for low-income households; applying takes about 10 minutes online and campus centers help students meet the student exemption rules.",
-              "who": "County social services via GetCalFresh / campus Basic Needs Center",
-              "area": "Alameda or Santa Clara County",
-              "contact": "getcalfresh.org; campus basic needs office",
+              "label": "Apply for CalFresh through BenefitsCal",
+              "why": "If your household income has changed, you can apply for CalFresh. The county reviews your household information to determine eligibility and the benefit amount.",
+              "who": "BenefitsCal",
+              "area": "California",
+              "contact": "benefitscal.com",
               "deadline": "None",
               "cost": "Free",
               "language": "English, Spanish, Chinese, others",
-              "source": "https://www.ohlone.edu/basicneeds/food-security",
-              "source2": "https://www.cccco.edu/wp-content/uploads/2026/06/2024-25-basic-needs-centers-report-a11y.pdf"
+              "source": "https://benefitscal.com/",
+              "source2": "https://www.getcalfresh.org/en/updates/",
+              "source2Label": {
+                "en": "Get application help from GetCalFresh",
+                "es": "Obtenga ayuda con la solicitud en GetCalFresh"
+              }
             },
             {
               "label": "Ask about EOPS/CARE/CalWORKs programs at the college",

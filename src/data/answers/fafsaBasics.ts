@@ -295,8 +295,8 @@ export const fafsaBasicsAnswers: ScriptedAnswer[] = [
       "es": "¿Cuándo debo presentar la FAFSA y debo hacerlo cada año?"
     },
     "answer": {
-      "en": "Complete a **new FAFSA for each academic year** you want federal aid. Select the year covering when you will attend school: for example, **2027–28** covers July 1, 2027, through June 30, 2028. **Federal, state, and individual school deadlines can differ.** Check the official deadline pages for your year and apply as early as practical; some aid programs have limited funding. If you are attending summer classes, ask the school's aid office which year to file.",
-      "es": "Debes completar una **FAFSA nueva por cada año académico** en que quieras ayuda federal. Elige el año correspondiente: por ejemplo, **2027–28** cubre del 1 de julio de 2027 al 30 de junio de 2028. **Las fechas límite federales, estatales y de cada institución pueden ser distintas.** Verifica los plazos oficiales y solicita con anticipación; algunos fondos son limitados. Para cursos de verano, pregunta a la institución cuál año corresponde."
+      "en": "Complete a **new FAFSA for each academic year** you want federal aid. Select the year covering when you will attend school. **Federal, state, and individual school deadlines can differ.** Check the official deadline pages for your year and apply as early as practical; some aid programs have limited funding. If you are attending summer classes, ask the school's aid office which year to file.",
+      "es": "Debes completar una **FAFSA nueva por cada año académico** en que quieras ayuda federal. Elige el año correspondiente. **Las fechas límite federales, estatales y de cada institución pueden ser distintas.** Verifica los plazos oficiales y solicita con anticipación; algunos fondos son limitados. Para cursos de verano, pregunta a la institución cuál año corresponde."
     },
     "context": [
       {

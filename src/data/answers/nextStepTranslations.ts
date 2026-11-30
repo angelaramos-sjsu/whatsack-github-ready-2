@@ -21,7 +21,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'Consulte la lista de ayuda financiera de cada colegio para confirmar el código y las fechas límite del año en que piensa inscribirse.'
       ],
       options: [
-        { label: 'Presentar la FAFSA o la Solicitud del California Dream Act', why: 'Es el primer paso para Pell Grant, Cal Grant, la exención de cuotas y la mayoría de la ayuda del campus. Podría calificar aunque su familia nunca haya solicitado ayuda.', prepare: 'FSA ID del estudiante y de uno de sus padres (FAFSA) o cuenta de CSAC (CADAA); información de impuestos de 2024 o datos de ingresos' },
+        { label: 'Presentar la FAFSA o la Solicitud del California Dream Act', why: 'Es el primer paso para Pell Grant, Cal Grant, la exención de cuotas y la mayoría de la ayuda del campus. Podría calificar aunque su familia nunca haya solicitado ayuda.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
         { label: 'Preguntar en su preparatoria sobre el requisito de completar la FAFSA/CADAA', why: 'Con el requisito All In, las preparatorias deben confirmar que cada estudiante de último año completó una solicitud de ayuda o decidió no presentarla. Su consejero o centro de carreras puede ayudarle.' },
         { label: 'Si le interesa Ohlone College, revisar sus pasos de admisión', why: 'Cualquier graduado de preparatoria de California puede solicitar ingreso. Ohlone tiene un proceso de ayuda de siete pasos y otorga automáticamente la exención de cuotas según la FAFSA/CADAA.' }
       ]
@@ -35,20 +35,19 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Hacer gratis el Perfil de Intereses O*NET', why: 'Indique cuánto le gustaría realizar cada actividad. En sus resultados, abra dos ocupaciones y compare las tareas cotidianas y la preparación que requiere cada una.' },
-        { label: 'Estar pendiente del lanzamiento de California Career Studio', why: 'Será la herramienta oficial de California para explorar carreras cuando reemplace a CareerZone.' },
-        { label: 'Preguntar a un consejero sobre una ruta de salud o STEM en el colegio', why: 'Los community colleges agrupan las especialidades en rutas. Puede empezar con cursos generales de ciencias que cuentan para varias carreras de salud mientras decide.' }
+        { label: 'Pregunte en consejería qué cursos le permiten explorar ambas opciones', why: 'Lleve a consejería dos carreras que le interesen. Pregunte qué cursos introductorios tienen en común y en qué se diferencian sus requisitos previos.' }
       ]
     },
     // TODO: Spanish review — Sofia, node c.
     c: {
       keepInMind: [
         '“Gratis” significa que se exime la cuota de inscripción de $46 por unidad si califica. Los libros, la comida, la renta y el transporte son gastos aparte y requieren una solicitud FAFSA/CADAA.',
-        'Los estudiantes de colegios públicos de California gastan unos $938 al año en materiales. Las rutas de materiales de costo cero ahorraron $32.9 millones a estudiantes de community colleges en 2024-25.',
+        'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).',
         'Cada community college de California tiene un Centro de Necesidades Básicas; 136,868 estudiantes lo usaron en otoño de 2024.',
         'La cercanía (46%) y el costo (39%) son las dos razones principales por las que las personas adultas eligen dónde estudiar. “Cerca y no muy caro” es un buen primer filtro.'
       ],
       options: [
-        { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'Exime la cuota de inscripción de $46 por unidad a residentes elegibles de California y estudiantes AB 540. Completar la FAFSA/CADAA permite que lo consideren. Mantenga un promedio de 2.0 y complete más de la mitad de sus unidades para conservarla.' },
+        { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'La California College Promise Grant puede eximir las cuotas de inscripción a estudiantes que cumplan los requisitos. Consulte en su colegio cómo solicitarla para el año en que piensa estudiar.' },
         { label: 'Solicitar Ohlone Promise Scholarship (estudiantes de último año de preparatorias públicas de Tri-City)', why: 'La financia una donación y puede cubrir matrícula, libros y cuotas de hasta 60 unidades durante dos años. Podría calificar con promedio de 2.0, FAFSA o CADAA presentada, una carta de recomendación y dos ensayos breves. Para conservarla, debe tomar 15 unidades por semestre y reunirse con un consejero.', prepare: 'Carta de recomendación de un director, maestro o consejero; dos ensayos; confirmación de FAFSA/CADAA' },
         { label: 'Comparar los programas Promise del condado de Santa Clara si prefiere estudiar en San José', why: 'San José Promise 60 (SJCC) cubre matrícula, cuotas, libros y un pase VTA. First 2 Free (EVC) cubre solo la matrícula. Ambos requieren que sea estudiante nuevo de tiempo completo y mantenga un promedio de 2.0.' },
         { label: 'Preguntar al Centro de Necesidades Básicas por comida, transporte y ayuda de emergencia', why: 'El centro de Ohlone ayuda con CalFresh, distribuye alimentos, ofrece orientación individual y acepta solicitudes de ayuda de emergencia de hasta $500. Ha ayudado a casi 4,000 hogares.' }
@@ -59,7 +58,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Un Associate Degree for Transfer puede dar prioridad de admisión al sistema CSU, no específicamente a SJSU. SJSU tiene admisión competitiva en todas las especialidades y clasifica a quienes se transfieren por promedio.',
         'SJSU suma 0.25 al promedio de transferencias “locales” que completan la mayoría de sus unidades en un colegio del condado de Santa Clara o Santa Cruz. Consulte qué colegios se consideran locales al planear dónde completar sus unidades transferibles.',
-        'UC TAG incluye seis campus, pero no Berkeley, UCLA ni San Diego. Presente la solicitud del 1 al 30 de septiembre del año anterior a la transferencia.',
+        'Si le interesa la Garantía de Admisión por Transferencia de la UC (TAG), consulte qué campus y especialidades participan. El TAG y la solicitud regular de la UC tienen plazos distintos.',
         'Cal Grant Transfer Entitlement requiere un promedio de 2.4 en el community college y tener menos de 28 años.'
       ],
       options: [
@@ -74,12 +73,12 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Presente una solicitud, no las dos. FAFSA: ciudadanos, residentes permanentes, personas con visa T y otros no ciudadanos elegibles. CADAA: personas indocumentadas, DACA vigente o vencido, visa U, TPS, AB 540 y familias de estatus mixto que prefieren no presentar FAFSA.',
         'Revise los requisitos de cada solicitud. Si tiene dudas sobre cuál completar, consulte con el personal de ayuda financiera.',
-        'Cal Grant A requiere promedio de preparatoria de 3.0; Cal Grant B requiere 2.0. La fecha límite de community college es el 2 de septiembre y las escuelas suelen enviar el promedio electrónicamente.',
+        'Consulte los requisitos y las fechas prioritarias de Cal Grant para el año de ayuda. Pregunte en su escuela cómo envía su promedio.',
         '“Promise Grant” puede referirse a dos cosas: la exención estatal de cuotas (mantenga promedio de 2.0) y los programas Promise locales (estudiante nuevo de tiempo completo).'
       ],
       options: [
         { label: 'Decidir entre FAFSA y CADAA con la lista de elegibilidad de CSAC', why: 'Los dos formularios permiten solicitar la misma ayuda estatal. Elegir el correcto ayuda a evitar que rechacen la solicitud y protege la información familiar.' },
-        { label: 'Asistir a un taller gratis de Cash for College para recibir ayuda en persona', why: 'El personal capacitado ayuda a las familias a completar la FAFSA o CADAA paso a paso. Esta ayuda práctica puede aumentar la cantidad de solicitudes completadas y las inscripciones.', prepare: 'Identificaciones/FSA ID del estudiante y de sus padres, número de Seguro Social o información de cuenta CSAC, declaraciones de impuestos de 2024 o datos de ingresos' },
+        { label: 'Asistir a un taller gratis de Cash for College para recibir ayuda en persona', why: 'El personal capacitado ayuda a las familias a completar la FAFSA o CADAA paso a paso. Esta ayuda práctica puede aumentar la cantidad de solicitudes completadas y las inscripciones.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
         { label: 'Confirmar que enviaron su promedio para Cal Grant', why: 'Las preparatorias y colegios suelen enviar los promedios electrónicamente, pero si falta puede perder Cal Grant. Verifique su cuenta WebGrants 4 Students.' },
         { label: 'Solicitar EOPS después de inscribirse', why: 'EOPS ofrece consejería, vales para libros, subvenciones e inscripción prioritaria a estudiantes de bajos ingresos, de primera generación o con barreras educativas. Ohlone acepta a estudiantes indocumentados.' }
       ]
@@ -92,9 +91,9 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'La pérdida de empleo también puede hacer que el hogar califique para CalFresh o CalWORKs. CalWORKs, SSI/SSP o General Assistance pueden dar acceso automático a la exención de cuotas por el Método A.'
       ],
       options: [
-        { label: 'Presentar la FAFSA/CADAA con la información disponible y luego pedir una revisión por circunstancias especiales', why: 'El formulario pide ingresos del año anterior, así que un despido en 2026 no aparecerá. Con documentación, la oficina de ayuda financiera puede volver a calcular la ayuda usando los ingresos actuales.', prepare: 'Aviso de despido o carta de beneficios de EDD, talones de pago recientes y una explicación breve por escrito' },
-        { label: 'Revisar si el hogar ahora califica para CalFresh', why: 'Un ingreso familiar menor podría permitir recibir beneficios mensuales para alimentos. Los estudiantes tienen reglas propias y los Centros de Necesidades Básicas del campus ayudan con la solicitud.' },
-        { label: 'Volver a revisar si califica para la exención de cuotas por el Método A', why: 'Si después del despido su familia recibe CalWORKs, SSI/SSP o General Assistance, podría recibir California College Promise Grant sin una prueba de ingresos.' }
+        { label: 'Presentar la FAFSA/CADAA con la información disponible y luego pedir una revisión por circunstancias especiales', why: 'Declare los datos fiscales que pide la solicitud. Si ya no reflejan los ingresos de su hogar, pregunte en la oficina de ayuda financiera cómo solicitar una revisión.', prepare: 'Aviso de despido o carta de beneficios de EDD, talones de pago recientes y una explicación breve por escrito' },
+        { label: 'Obtenga ayuda con la solicitud en GetCalFresh', why: 'Si los ingresos de su hogar han cambiado, puede solicitar CalFresh. El condado revisa la información de su hogar para determinar si cumple los requisitos y qué cantidad podría recibir.' },
+        { label: 'Volver a revisar si califica para la exención de cuotas por el Método A', why: 'Si su hogar recibe asistencia pública, pregunte en la oficina de ayuda financiera qué documentos acepta para la exención estatal de cuotas.' }
       ]
     },
     // TODO: Spanish review — Sofia, node g.
@@ -105,7 +104,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'Si necesita ayuda con algún paso de su solicitud de admisión, pregunte en la oficina de consejería de su escuela o en la oficina de admisiones de la universidad.'
       ],
       options: [
-        { label: 'Reservar un taller gratuito y bilingüe de Cash for College', why: 'Voluntarios capacitados ayudan individualmente con FAFSA/CADAA, de octubre a junio, en persona y en línea.' },
+        { label: 'Reservar un taller gratuito y bilingüe de Cash for College', why: 'Consulte el calendario de talleres para recibir ayuda individual con la FAFSA o la CADAA.' },
         { label: 'Unirse a un programa de primer año que reúne varios apoyos', why: 'First Year Experience de Evergreen Valley ofrece la exención de cuotas, una subvención de $500, inscripción prioritaria y préstamo de libros si presenta FAFSA/CADAA. EOPS de Ohlone ofrece consejería, vales para libros y ayuda con la transferencia.' },
         { label: 'Llamar a la línea de ayuda de CSAC para preguntas sobre ayuda financiera', why: 'El personal estatal responde preguntas directamente sobre FAFSA, CADAA y Cal Grant.' },
         { label: 'Preguntar en Dreamer o EOPS del campus si le preocupa la situación migratoria', why: 'San José City College publica un contacto de EOPS/Dreamer. Ohlone tiene Servicios de Apoyo Dreamers y una guía de solicitud AB 540.' }
@@ -122,7 +121,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         { label: 'Confirmar la oferta de ayuda financiera y resolver cualquier retención de verificación', why: 'Los colegios suelen pedir documentos adicionales por correo electrónico, como declaraciones de impuestos, certificados de agencias o expedientes. Si no responde, la ayuda se demora y podrían cancelar su inscripción por falta de pago.', prepare: 'Transcripción de impuestos del IRS o declaración firmada, certificado de la agencia si recibe beneficios públicos y expedientes académicos anteriores' },
         { label: 'Completar la orientación, ubicación y su primer plan educativo', why: 'La mayoría de los colegios lo requiere antes de dar inscripción prioritaria. La reunión con el consejero también cumple las reglas de la beca Promise.' },
         { label: 'Enviar su expediente final de preparatoria', why: 'Se necesita para verificar el promedio de Cal Grant, la elegibilidad de Promise y la ubicación en cursos.' },
-        { label: 'Planear el costo de libros y buscar cursos de materiales de costo cero', why: 'Los materiales cuestan alrededor de $938 al año. Los cursos ZTC y el vale para libros de EOPS pueden cubrir gran parte del costo.' }
+        { label: 'Planear el costo de libros y buscar cursos de materiales de costo cero', why: 'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).' }
       ]
     },
     // TODO: Spanish review — Sofia, node x.
@@ -133,7 +132,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Reservar una cita para orientación sobre necesidades básicas', why: 'El equipo ofrece ayuda individual no clínica para encontrar comida, vivienda, transporte, higiene, salud y fondos de emergencia. En Ohlone hay una persona coordinadora y un pasante con maestría en trabajo social.' },
-        { label: 'Solicitar CalFresh en unos 10 minutos', why: 'Un hogar estudiantil de una persona podría recibir hasta $281 al mes para alimentos si sus ingresos son menores al 200 por ciento del nivel de pobreza y cumple una exención para estudiantes.' }
+        { label: 'Solicite CalFresh en BenefitsCal', why: 'Si los ingresos de su hogar han cambiado, puede solicitar CalFresh. El condado revisa la información de su hogar para determinar si cumple los requisitos y qué cantidad podría recibir.' }
       ]
     }
   },
@@ -206,7 +205,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'Recibir CalWORKs o General Assistance puede dar acceso automático a la exención de cuotas por el Método A.'
       ],
       options: [
-        { label: 'Solicitar CalFresh para el hogar', why: 'Los hogares de bajos ingresos pueden recibir beneficios mensuales para alimentos. La solicitud en línea toma unos 10 minutos y los centros del campus ayudan a estudiantes con las reglas de exención.' },
+        { label: 'Solicite CalFresh en BenefitsCal', why: 'Si los ingresos de su hogar han cambiado, puede solicitar CalFresh. El condado revisa la información de su hogar para determinar si cumple los requisitos y qué cantidad podría recibir.' },
         { label: 'Preguntar en el colegio por EOPS/CARE/CalWORKs', why: 'Si la familia recibe CalWORKs, los programas CalWORKs del campus pueden ofrecer subvenciones, ayuda para cuidado infantil y consejería a estudiantes en capacitación laboral.' }
       ]
     }

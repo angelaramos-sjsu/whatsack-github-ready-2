@@ -13,8 +13,9 @@ interface SourceOption {
   cost: string;
   language: string;
   prepare?: string;
-  source: string;
+  source?: string;
   source2?: string;
+  source2Label?: BilingualText;
 }
 
 interface SourceNode {
@@ -127,6 +128,8 @@ const makeStep = (
     `${conditionalCopy(option.why)}${option.prepare ? `\n\nPrepare: ${option.prepare}` : ''}`,
     `${translation.why}${translation.prepare ? `\n\nPara prepararse: ${translation.prepare}` : ''}`
   );
+  if (!option.source) return { title, detail, actions: [] };
+
   const stage = answerId.replace(/^ans-(sara-|work-)/, '');
   const optionSlug = slugify(option.label);
   const actionBase = `${persona === 'sofia' ? 'sara' : 'daniel'}-${stage}-${optionSlug}`;
@@ -143,7 +146,7 @@ const makeStep = (
     actions.push({
       id: `${actionBase}-source-2`,
       kind: 'open-link',
-      label: bilingual(`Open ${option.who}`, `Abrir ${organizationNameEs(option.who)}`),
+      label: option.source2Label ?? bilingual(`Open ${option.who}`, `Abrir ${organizationNameEs(option.who)}`),
       url: option.source2
     });
   }
@@ -201,8 +204,10 @@ export const attachSourcedNextSteps = (answers: ScriptedAnswer[]): ScriptedAnswe
         const option = node.options[index];
         const translatedOption = translations.options[index];
         if (!option || !translatedOption) throw new Error(`Invalid option mapping for ${mapping.persona} node "${mapping.nodeId}".`);
-        addOfficialLink(links, option, translatedOption.label, option.source);
-        if (option.source2) addOfficialLink(links, option, translatedOption.label, option.source2);
+        if (option.source) addOfficialLink(links, option, translatedOption.label, option.source);
+        if (option.source2 && option.source2Label) {
+          if (!links.some((link) => link.url === option.source2)) links.push({ label: option.source2Label, source: option.source2Label, url: option.source2 });
+        } else if (option.source2) addOfficialLink(links, option, translatedOption.label, option.source2);
         return makeStep(mapping.persona, answer.id, option, translatedOption, sourceData.lastReviewed);
       });
 
