@@ -247,57 +247,34 @@ Puedes adaptar las palabras. Confirma la información con la organización; este
       es: 'Practicar entrevista con un asesor laboral'
     },
     answer: {
-      en: `This is a **practice exercise**, not a confirmed NOVAworks appointment or official interview format. You can rehearse a brief introduction, one example of a problem you solved, and how you handle a busy or stressful situation:
+      en: `Try these questions aloud. Choose examples from work, school, volunteering, caregiving, or a project you know well.
 
-**Navigator:** “Tell me about yourself.”
-**You:** “I worked six years in warehouse operations and was recently laid off. I’m training in IT support, and I’m reliable with schedules and inventory accuracy.”
-**Navigator:** “Tell me about a time you fixed a problem.”
-**You:** “Our scanner system went down before a shipment. I switched the team to paper counts and reconciled everything before the truck left.”
+**“Tell me about yourself.”** Name one skill the role calls for, give a brief example of when you used it, and explain why you want to use it in this job.
 
-Keep each answer concise and finish with what you want next. Contact NOVAworks directly to ask whether a career navigator offers interview practice.`,
-      es: `Este es un **ejercicio de práctica**, no una cita confirmada con NOVAworks ni un formato oficial de entrevista. Puedes ensayar una breve presentación, un ejemplo de un problema que resolviste y cómo manejas una situación ocupada o estresante:
+**“Tell me about a problem you solved.”** Pick one real situation. What went wrong? What did you personally do? Finish with what changed or what you learned.
 
-**Asesor:** “Cuéntame sobre ti.”
-**Tú:** “Trabajé seis años en operaciones de almacén y hace poco me despidieron. Estoy capacitándome en soporte técnico y soy confiable con los horarios y la exactitud del inventario.”
-**Asesor:** “Cuéntame de una vez que resolviste un problema.”
-**Tú:** “El sistema de escaneo falló antes de un envío. Pasé al equipo a conteos en papel y cuadré todo antes de que saliera el camión.”
+**“How do you handle competing priorities?”** Describe a time two things needed your attention. Explain how you decided what came first and how you let others know what to expect.`,
+      es: `Practica estas preguntas en voz alta. Puedes usar ejemplos del trabajo, los estudios, el voluntariado, el cuidado de otras personas o un proyecto que conozcas bien.
 
-Mantén cada respuesta breve y cierra con lo que quieres como siguiente paso. Comunícate directamente con NOVAworks para preguntar si ofrecen práctica de entrevistas con un asesor.`
+**«Cuéntame sobre ti».** Menciona una habilidad que requiera el puesto, da un ejemplo breve de cuándo la usaste y explica por qué te interesa aplicarla en este trabajo.
+
+**«Cuéntame de un problema que resolviste».** Elige una situación real. ¿Qué salió mal? ¿Qué hiciste tú? Termina contando qué cambió o qué aprendiste.
+
+**«¿Cómo decides qué hacer primero?»** Recuerda una ocasión en que dos tareas necesitaban tu atención. Explica cómo elegiste una y cómo comunicaste a otras personas cuándo podrías atender la otra.`
     },
     context: [
       { en: 'Interview practice', es: 'Práctica de entrevista' },
       { en: 'Career navigator', es: 'Asesor laboral' }
     ],
-    links: [
-      {
-        label: { en: 'NOVAworks career services', es: 'Servicios de carrera NOVAworks' },
-        source: { en: 'NOVAworks', es: 'NOVAworks' },
-        url: 'https://www.novaworks.org/'
-      }
-    ],
     nextStep: {
-      title: { en: 'Ask NOVAworks about interview practice', es: 'Pregunta a NOVAworks sobre práctica de entrevistas' },
+      title: { en: 'Practice one answer and ask for feedback', es: 'Practica una respuesta y pide comentarios' },
       detail: {
-        en: 'Ask whether this service is currently available and what to bring.',
-        es: 'Pregunta si este servicio está disponible actualmente y qué debes llevar.'
+        en: 'Ask a career navigator or someone you trust to listen. Then ask, “What did you hear me do, and was the result clear?” Use their answer to decide which detail to add or shorten.',
+        es: 'Pide a un asesor laboral o a alguien de confianza que te escuche. Luego pregunta: «¿Qué entendiste que hice yo? ¿Quedó claro el resultado?». Usa sus comentarios para decidir qué detalle añadir o resumir.'
       },
-      actions: [
-        {
-          id: 'work-interview-save',
-          kind: 'save-plan',
-          label: { en: 'Save career center to my plan', es: 'Guardar el centro de carrera en mi plan' },
-          resourceId: 'res-work-1'
-        },
-        {
-          id: 'work-interview-link',
-          kind: 'open-link',
-          label: { en: 'Open NOVAworks site', es: 'Abrir el sitio de NOVAworks' },
-          url: 'https://www.novaworks.org/'
-        }
-      ]
+      actions: []
     },
-    resourceIds: ['res-work-1'],
-    followUpIds: ['ans-work-edd-impact']
+    followUpIds: []
   },
   {
     id: 'ans-college-fafsa-vs-cadaa',
