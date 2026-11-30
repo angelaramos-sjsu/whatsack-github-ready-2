@@ -11,7 +11,7 @@
           "stage": "Where do I start? (Q1, Q9)",
           "keep_in_mind": [
             "The aid application comes first: every state program, including the fee waiver, flows from a FAFSA or CADAA, and community colleges tell students to apply for aid before applying to the college.",
-            "California now expects every high school senior to complete a FAFSA or CADAA unless the family opts out, so Sofia's school may already have a process.",
+            "California now expects every high school senior to complete a FAFSA or CADAA unless the family opts out, so ask your school counselor how to complete this step.",
             "Ohlone's own checklist: FAFSA opens October 1, priority Cal Grant date March 2, school code 004481, refile every year."
           ],
           "options": [
@@ -32,7 +32,7 @@
               "label": "Ask your high school about the FAFSA/CADAA completion requirement",
               "why": "Since the All In requirement, high schools must confirm each senior completed an aid application or opted out, so your counselor or college-and-career center is already set up to help.",
               "who": "Your high school counseling or college & career center",
-              "area": "Sofia's Fremont high school",
+              "area": "Your high school",
               "contact": "unknown (school-specific)",
               "deadline": "School-set; before graduation",
               "cost": "Free",
@@ -162,7 +162,7 @@
           "stage": "Transfer path (Q4)",
           "keep_in_mind": [
             "An Associate Degree for Transfer guarantees priority admission to the CSU system, not to SJSU specifically; SJSU is impacted in every major and ranks transfers by GPA.",
-            "SJSU gives a 0.25 GPA boost to 'local' transfers who earn most units at a Santa Clara or Santa Cruz County college. Ohlone (Alameda County) is not local for SJSU, so where Sofia takes her units matters.",
+            "SJSU gives a 0.25 GPA boost to 'local' transfers who earn most units at a Santa Clara or Santa Cruz County college. Ohlone (Alameda County) is not local for SJSU, so check which colleges SJSU considers local when planning where to earn your transfer units.",
             "UC TAG covers six campuses (not Berkeley, UCLA, San Diego); apply Sept 1 to 30 the year before transfer.",
             "The Cal Grant Transfer Entitlement needs a 2.4 community college GPA and age under 28."
           ],
@@ -219,7 +219,7 @@
           "stage": "Pay for it (Q6 + 3 programmed + new)",
           "keep_in_mind": [
             "File one application, not both. FAFSA: citizens, permanent residents, T-visa, eligible non-citizens. CADAA: undocumented, DACA (valid or expired), U visa, TPS, AB 540, and mixed-status families who prefer not to file a FAFSA.",
-            "WhatSack should show both lists and let the user choose; never infer immigration status.",
+            "Review the eligibility criteria for each application. If you are unsure which one to complete, ask a financial aid counselor.",
             "Cal Grant A needs a 3.0 high school GPA, Cal Grant B 2.0; the community college entitlement deadline is Sept 2 and schools usually submit GPAs electronically.",
             "'Promise grant' means two different things: the state fee waiver (2.0 to keep) and local Promise programs (first-time, full-time)."
           ],
@@ -327,7 +327,7 @@
           "keep_in_mind": [
             "California's school counselor ratio is 464:1, so 'ask your counselor' is not enough; name people whose job is this.",
             "EOPS students earn associate degrees at a 31 percent rate and reach degree-plus-transfer at 22 percent versus 12 percent for comparable peers.",
-            "Georgia State's text assistant still routed about 13.5 percent of messages to staff; WhatSack should always offer a human."
+            "If you need help with a college application step, ask your school counselor or the college admissions office."
           ],
           "options": [
             {
@@ -441,7 +441,7 @@
           "stage": "Basic needs (cross-category)",
           "keep_in_mind": [
             "Campus Basic Needs Centers can help students explore food assistance and other campus support. Available services vary by college.",
-            "This is the bridge from the education pathway to WhatSack's food category and to Maria's CalFresh scenario."
+            "Ask your campus Basic Needs Center about CalFresh and where to get groceries while you apply."
           ],
           "options": [
             {
@@ -642,7 +642,7 @@
           "id": "e",
           "stage": "Career navigator",
           "keep_in_mind": [
-            "Every Daniel answer should end with a named human: an America's Job Center career advisor.",
+            "For help preparing for an interview, ask a career advisor at your local America's Job Center about interview practice.",
             "EDD's own 2026 case story shows the sequence: assessment, career coaching, training plan, then CTB request."
           ],
           "options": [
@@ -676,7 +676,7 @@
           "id": "x",
           "stage": "Food & education (cross-category)",
           "keep_in_mind": [
-            "A household income drop may qualify the family for CalFresh; if Daniel enrolls at a community college, the campus Basic Needs Center can help with the application and emergency aid.",
+            "If your household income has dropped, you may qualify for CalFresh. If you attend a community college, ask the campus Basic Needs Center for help applying and finding emergency aid.",
             "Receiving CalWORKs or General Assistance qualifies a student for the fee waiver automatically (Method A)."
           ],
           "options": [

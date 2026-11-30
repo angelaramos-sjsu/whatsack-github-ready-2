@@ -17,7 +17,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     a: {
       keepInMind: [
         'La solicitud de ayuda financiera va primero: los programas estatales, incluida la exención de cuotas, dependen de la FAFSA o CADAA. Los community colleges recomiendan solicitar ayuda antes de inscribirse.',
-        'California ahora espera que cada estudiante de último año de preparatoria complete la FAFSA o CADAA, a menos que la familia opte por no hacerlo. Es posible que la escuela de Sofia ya tenga un proceso.',
+        'California ahora espera que cada estudiante de último año de preparatoria complete la FAFSA o CADAA, a menos que la familia opte por no hacerlo. Pregunte en la oficina de consejería de su escuela cómo completar este paso.',
         'La lista de Ohlone: la FAFSA abre el 1 de octubre, la fecha prioritaria de Cal Grant es el 2 de marzo, el código escolar es 004481 y hay que volver a solicitar cada año.'
       ],
       options: [
@@ -73,7 +73,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     d: {
       keepInMind: [
         'Presente una solicitud, no las dos. FAFSA: ciudadanos, residentes permanentes, personas con visa T y otros no ciudadanos elegibles. CADAA: personas indocumentadas, DACA vigente o vencido, visa U, TPS, AB 540 y familias de estatus mixto que prefieren no presentar FAFSA.',
-        'WhatSack debe mostrar ambas listas y dejar que usted elija; nunca debe deducir su situación migratoria.',
+        'Revise los requisitos de cada solicitud. Si tiene dudas sobre cuál completar, consulte con el personal de ayuda financiera.',
         'Cal Grant A requiere promedio de preparatoria de 3.0; Cal Grant B requiere 2.0. La fecha límite de community college es el 2 de septiembre y las escuelas suelen enviar el promedio electrónicamente.',
         '“Promise Grant” puede referirse a dos cosas: la exención estatal de cuotas (mantenga promedio de 2.0) y los programas Promise locales (estudiante nuevo de tiempo completo).'
       ],
@@ -102,7 +102,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'En California hay 464 estudiantes por cada consejero escolar. No basta con decir “pregunte a su consejero”; mencione a las personas cuyo trabajo es ayudar con esto.',
         'El 31 por ciento de estudiantes de EOPS obtiene un título de asociado y el 22 por ciento obtiene un título y se transfiere, frente al 12 por ciento de estudiantes comparables.',
-        'El asistente de mensajes de Georgia State todavía dirigió alrededor del 13.5 por ciento de los mensajes al personal. WhatSack siempre debe ofrecer ayuda de una persona.'
+        'Si necesita ayuda con algún paso de su solicitud de admisión, pregunte en la oficina de consejería de su escuela o en la oficina de admisiones de la universidad.'
       ],
       options: [
         { label: 'Reservar un taller gratuito y bilingüe de Cash for College', why: 'Voluntarios capacitados ayudan individualmente con FAFSA/CADAA, de octubre a junio, en persona y en línea.' },
@@ -129,7 +129,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     x: {
       keepInMind: [
         'Cada community college de California financia un Centro de Necesidades Básicas para ayudar con comida, vivienda, transporte, tecnología y cuidado infantil.',
-        'Este es un puente entre la ruta universitaria y la categoría de comida de WhatSack, incluida la situación de CalFresh de Maria.'
+        'Pregunte en el Centro de Necesidades Básicas de su campus sobre CalFresh y dónde conseguir alimentos mientras solicita los beneficios.'
       ],
       options: [
         { label: 'Reservar una cita para orientación sobre necesidades básicas', why: 'El equipo ofrece ayuda individual no clínica para encontrar comida, vivienda, transporte, higiene, salud y fondos de emergencia. En Ohlone hay una persona coordinadora y un pasante con maestría en trabajo social.' },
@@ -191,7 +191,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Daniel, node e.
     e: {
       keepInMind: [
-        'Cada respuesta para Daniel debe terminar con una persona identificada: un asesor laboral de un America’s Job Center.',
+        'Si necesita ayuda para preparar una entrevista, pregunte en su America’s Job Center local si puede practicar con un asesor laboral.',
         'El caso de EDD de 2026 muestra el orden: evaluación, orientación laboral, plan de capacitación y luego solicitud de CTB.'
       ],
       options: [
@@ -202,7 +202,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     // TODO: Spanish review — Daniel, node x.
     x: {
       keepInMind: [
-        'Una reducción del ingreso familiar podría permitir que la familia califique para CalFresh. Si Daniel se inscribe en un community college, el Centro de Necesidades Básicas puede ayudar con la solicitud y la ayuda de emergencia.',
+        'Si los ingresos de su hogar han disminuido, podría reunir los requisitos para CalFresh. Si estudia en un colegio comunitario, pida ayuda en el Centro de Necesidades Básicas de su campus para presentar la solicitud y encontrar ayuda de emergencia.',
         'Recibir CalWORKs o General Assistance puede dar acceso automático a la exención de cuotas por el Método A.'
       ],
       options: [
