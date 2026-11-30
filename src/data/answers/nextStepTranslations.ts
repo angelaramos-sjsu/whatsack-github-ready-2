@@ -44,7 +44,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         '“Gratis” significa que se exime la cuota de inscripción de $46 por unidad si califica. Los libros, la comida, la renta y el transporte son gastos aparte y requieren una solicitud FAFSA/CADAA.',
         'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).',
         'Cada community college de California tiene un Centro de Necesidades Básicas; 136,868 estudiantes lo usaron en otoño de 2024.',
-        'La cercanía (46%) y el costo (39%) son las dos razones principales por las que las personas adultas eligen dónde estudiar. “Cerca y no muy caro” es un buen primer filtro.'
+        'Al preguntarles por qué eligieron su institución, el 46% de los estudiantes inscritos mencionó la cercanía a casa y el 39% mencionó el costo. Podían elegir hasta tres motivos. (Gallup y Lumina Foundation, 2026, gráfico 8.)'
       ],
       options: [
         { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'La California College Promise Grant puede eximir las cuotas de inscripción a estudiantes que cumplan los requisitos. Consulte en su colegio cómo solicitarla para el año en que piensa estudiar.' },
