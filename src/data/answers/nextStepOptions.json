@@ -198,15 +198,15 @@
           "id": "d",
           "stage": "Pay for it (Q6 + 3 programmed + new)",
           "keep_in_mind": [
-            "File one application, not both. FAFSA: citizens, permanent residents, T-visa, eligible non-citizens. CADAA: undocumented, DACA (valid or expired), U visa, TPS, AB 540, and mixed-status families who prefer not to file a FAFSA.",
-            "Review the eligibility criteria for each application. If you are unsure which one to complete, ask a financial aid counselor.",
-            "Check the Cal Grant requirements and priority deadlines for your award year. Ask your school how it submits your GPA.",
-            "'Promise grant' means two different things: the state fee waiver (2.0 to keep) and local Promise programs (first-time, full-time)."
+            "Choose one financial aid application for the school year. U.S. citizens and eligible noncitizens, including permanent residents and T-visa holders, can use the FAFSA to apply for federal aid. The California Dream Act Application (CADAA) offers a way to apply for state and college aid for eligible undocumented students, including those with or without DACA, as well as eligible students with a U visa or Temporary Protected Status.",
+            "If you’re a U.S. citizen or permanent resident with an undocumented parent or spouse, you can still file the FAFSA. You can also choose the CADAA for California and college aid. To be considered for federal aid such as a Pell Grant, file the FAFSA. Your college’s financial aid office can help you choose.",
+            "If you apply with a high school GPA, the usual minimum is 3.0 for Cal Grant A and 2.0 for Cal Grant B. Transfer awards have different requirements. Check the California Student Aid Commission’s deadline for the year you plan to attend and confirm that your school submitted your GPA.",
+            "The California College Promise Grant waives enrollment fees for eligible community college students. To keep it, students generally need a cumulative GPA of at least 2.0 and must complete more than half the units they attempt. Your college may also offer a local Promise program. Some serve first-time, full-time students. Ask your college about its benefits and eligibility rules."
           ],
           "options": [
             {
               "label": "Decide FAFSA vs. CADAA using the CSAC eligibility list",
-              "why": "The two forms unlock the same state aid; picking the right one avoids a rejected application and protects family information.",
+              "why": "Review who can use each form and which types of aid it covers before you apply.",
               "who": "California Student Aid Commission",
               "area": "California",
               "contact": "csac.ca.gov/cadaa-and-eligibility; 888-224-7268",
