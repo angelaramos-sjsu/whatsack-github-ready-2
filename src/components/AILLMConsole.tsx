@@ -307,6 +307,16 @@ export const AILLMConsole: React.FC<AILLMConsoleProps> = ({
         ? getScriptedAnswer(topicEntryAnswerIds[topic])
         : undefined;
 
+    if (answer?.topic === 'college' && /\bohlone\b/i.test(text)) {
+      return {
+        ...answer,
+        links: [...(answer.links ?? []), {
+          label: { en: 'Ohlone College admissions and financial aid', es: 'Admisiones y ayuda financiera de Ohlone College' },
+          source: { en: 'Ohlone College', es: 'Ohlone College' },
+          url: 'https://www.ohlone.edu/'
+        }]
+      };
+    }
     // No approved answer exists for this question: say so instead of inventing one.
     return answer ?? buildUnscriptedFallback({ en: text, es: text });
   };

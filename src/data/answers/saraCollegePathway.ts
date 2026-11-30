@@ -68,10 +68,10 @@ Vale la pena responder tres preguntas primero: qué hay cerca de usted, cómo lo
       es: '¿Qué universidades hay cerca que no sean muy caras?'
     },
     answer: {
-      en: `**Start with your city or ZIP code.** Use California Colleges to find campuses you could commute to. Bay Area examples include Ohlone in Fremont, Chabot in Hayward, De Anza in Cupertino and Mission in Santa Clara.
+      en: `**Start with your city or ZIP code.** Use California Colleges to find campuses you could commute to.
 
 Compare travel time, books and supplies alongside tuition. If you have a program in mind, check which campuses offer it.`,
-      es: `**Empiece por su ciudad o código postal.** Use California Colleges para buscar campus a los que pueda desplazarse. Algunos ejemplos del Área de la Bahía son Ohlone en Fremont, Chabot en Hayward, De Anza en Cupertino y Mission en Santa Clara.
+      es: `**Empiece por su ciudad o código postal.** Use California Colleges para buscar campus a los que pueda desplazarse.
 
 Compare el tiempo de traslado, los libros y los materiales además de la matrícula. Si le interesa un programa, consulte qué campus lo ofrecen.`
     },
@@ -79,11 +79,6 @@ Compare el tiempo de traslado, los libros y los materiales además de la matríc
       { en: 'Comparing local colleges', es: 'Comparación de colegios cercanos' }
     ],
     links: [
-      {
-        label: { en: 'Ohlone College — programs and admissions', es: 'Ohlone College — programas y admisiones' },
-        source: { en: 'Ohlone College', es: 'Ohlone College' },
-        url: 'https://www.ohlone.edu/'
-      },
       {
         label: { en: 'California Colleges — compare campuses and programs', es: 'California Colleges — comparar campus y programas' },
         source: { en: 'CaliforniaColleges.edu', es: 'CaliforniaColleges.edu' },

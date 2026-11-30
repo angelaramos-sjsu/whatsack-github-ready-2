@@ -17,16 +17,15 @@
           "options": [
             {
               "label": "File the FAFSA or California Dream Act Application",
-              "why": "Starting point for Pell, Cal Grant, the fee waiver, and most campus aid; you may qualify even if your family has never applied.",
+              "why": "Choose the financial aid application that fits your circumstances. Federal, state and college deadlines can differ. Check the deadlines for the school year you plan to attend.",
               "who": "Federal Student Aid (FAFSA) or California Student Aid Commission (CADAA)",
               "area": "National / California",
               "contact": "studentaid.gov or dream.csac.ca.gov; CSAC 888-224-7268",
-              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
+              "deadline": "Check the official deadlines for your aid year",
               "cost": "Free",
               "language": "FAFSA in English and Spanish; CSAC hotline supports Spanish",
               "prepare": "Choose the school year you plan to attend. Check which tax year and documents your application requires.",
-              "source": "https://www.csac.ca.gov/apply",
-              "source2": "https://www.ohlone.edu/admissions/newstudents"
+              "source": "https://www.csac.ca.gov/apply"
             },
             {
               "label": "Ask your high school about the FAFSA/CADAA completion requirement",
@@ -40,16 +39,15 @@
               "source": "https://www.csac.ca.gov/all-in"
             },
             {
-              "label": "If you are considering Ohlone College, review its application steps",
-              "why": "Open admission for any California high school graduate; Ohlone lists a 7-step aid process and awards the fee waiver automatically from your FAFSA/CADAA.",
-              "who": "Ohlone College Admissions & Records",
-              "area": "Fremont / Newark / Union City",
-              "contact": "43600 Mission Blvd, Fremont; 510-659-6000",
-              "deadline": "Rolling; register before fees are due (fees due at registration, 5-day grace)",
-              "cost": "Application free; $46/unit enrollment fee unless waived",
+              "label": "Review the application steps for your college",
+              "why": "Choose a community college and check its admissions checklist for your intended term. Ask its financial aid office how to apply for aid and when enrollment fees are due.",
+              "who": "California Community Colleges",
+              "area": "California",
+              "contact": "California Community Colleges",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
               "language": "unknown",
-              "source": "https://www.ohlone.edu/admissions/newstudents",
-              "source2": "https://www.cccco.edu/wp-content/uploads/2026/09/2024-admissions-and-records-handbook-1.1-a11y.pdf"
+              "source": "https://www.cccco.edu/students/apply-for-college/"
             }
           ]
         },
@@ -76,7 +74,7 @@
             {
               "label": "Ask a counselor which courses keep your options open",
               "why": "Bring two careers you are considering to a college counselor. Ask which introductory courses they share and where their prerequisites differ.",
-              "who": "College counseling office (e.g., Ohlone Counseling)",
+              "who": "Your college counseling office",
               "area": "Local college",
               "contact": "unknown (college-specific)",
               "deadline": "Before first registration",
@@ -100,23 +98,21 @@
               "why": "The California College Promise Grant can waive enrollment fees for eligible students. Ask your college about application options for the school year you plan to attend.",
               "who": "Your college financial aid office (state program)",
               "area": "All California community colleges",
-              "contact": "Ohlone Financial Aid, Fremont campus",
+              "contact": "Your college financial aid office",
               "deadline": "Apply before registering so fees are waived at sign-up",
               "cost": "Free",
               "language": "Application available in English and other languages",
               "source": "https://icangotocollege.com/financial-aid/california-college-promise-grant"
             },
             {
-              "label": "Apply for the Ohlone Promise Scholarship (Tri-City public high school seniors)",
-              "why": "Donor-funded; pays tuition, books, and fees for up to 60 units over two years. You may qualify with a 2.0 high school GPA, a FAFSA or CADAA on file, one recommendation letter, and two short essays. Requires 15 units per semester and a counselor meeting each semester to keep it.",
-              "who": "Ohlone College Foundation",
-              "area": "Fremont, Newark, New Haven Unified public high schools",
-              "contact": "Ohlone Foundation office; ohlone.edu/foundation/ohlonepromisescholarship",
-              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
-              "cost": "Free to apply",
-              "language": "unknown",
-              "prepare": "Recommendation letter from a principal, teacher, or counselor; two essays; FAFSA/CADAA confirmation",
-              "source": "https://www.ohlone.edu/foundation/ohlonepromisescholarship"
+              "label": "Look for scholarships at the colleges you are considering",
+              "why": "Check each college’s scholarship page for eligibility, required documents and the application window for your entry year.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
               "label": "Compare Santa Clara County Promise programs if you'd rather study in San José",
@@ -130,16 +126,14 @@
               "source": "https://www.sjpl.org/college-promise-comparison/"
             },
             {
-              "label": "Ask the Basic Needs Resource Center about food, transit, and emergency help",
-              "why": "Ohlone's center offers CalFresh application help, free grocery distributions, one-on-one resource navigation, and emergency aid requests up to $500; helped nearly 4,000 households to date.",
-              "who": "Ohlone College Basic Needs Resource Center",
-              "area": "Ohlone students",
-              "contact": "basicneeds@ohlone.edu; Fremont campus Building 6",
-              "deadline": "None",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/basicneeds",
-              "source2": "https://www.ohlone.edu/basicneeds/food-security"
+              "label": "Ask about basic needs support",
+              "why": "Ask the campus Basic Needs Center about food, transportation and emergency assistance. Services and eligibility vary by college.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             }
           ]
         },
@@ -247,16 +241,14 @@
               "source2": "https://www.csac.ca.gov/sites/main/files/file-attachments/cal_grant_one_pager.pdf"
             },
             {
-              "label": "Apply to EOPS once enrolled",
-              "why": "EOPS provides counseling, book vouchers, grants, and priority registration for low-income, first-generation, and educationally disadvantaged students; undocumented students welcome at Ohlone.",
-              "who": "Ohlone College EOPS",
-              "area": "Ohlone students (full-time, CA resident/AB 540, aid recipients)",
-              "contact": "eops@ohlone.edu; 510-659-6152; Fremont Bldg 7, 2nd floor",
-              "deadline": "Apply after admission; before the semester starts",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/eops",
-              "source2": "https://www.cccco.edu/wp-content/uploads/2026/02/2025-eops-report-a11y.pdf"
+              "label": "Ask whether EOPS is available at your college",
+              "why": "Ask the campus EOPS office about eligibility, counseling, book assistance and how to apply for the term you plan to attend.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             }
           ]
         },
@@ -274,7 +266,7 @@
               "why": "Report the tax information requested on the application. If it no longer reflects your household income, ask the college financial aid office how to request a review.",
               "who": "College financial aid office (professional judgment)",
               "area": "Any college you apply to",
-              "contact": "Financial aid office at each college (e.g., Ohlone Financial Aid)",
+              "contact": "Your college financial aid office",
               "deadline": "As soon as you have an admission offer; before the term starts for first-term aid",
               "cost": "Free",
               "language": "unknown",
@@ -327,16 +319,14 @@
               "source": "https://cash4college.csac.ca.gov/"
             },
             {
-              "label": "Join a first-year program that bundles support",
-              "why": "Evergreen Valley's First Year Experience gives first-time students the fee waiver, a $500 grant, priority registration, and a textbook lending library if they file FAFSA/CADAA; Ohlone's EOPS offers counseling, book vouchers, and transfer help.",
-              "who": "EVC First Year Experience / Ohlone EOPS",
-              "area": "San José / Fremont",
-              "contact": "evc.edu/services/fye; eops@ohlone.edu 510-659-6152",
-              "deadline": "Apply before first semester",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.evc.edu/services/fye/index.html",
-              "source2": "https://www.ohlone.edu/eops"
+              "label": "Explore first-year student support",
+              "why": "Ask student services which first-year programs offer advising, help with books or other support, and whether a separate application is required.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
               "label": "Call the CSAC hotline for financial aid questions",
@@ -350,16 +340,14 @@
               "source": "https://cash4college.csac.ca.gov/"
             },
             {
-              "label": "Ask the campus Dreamer or EOPS office if immigration status is a concern",
-              "why": "San José City College lists a named EOPS/Dreamer contact; Ohlone has Dreamers Support Services and an AB 540 application guide.",
-              "who": "SJCC EOPS/Dreamer office; Ohlone Dreamers Support Services",
-              "area": "San José / Fremont",
-              "contact": "SJCC 408-288-3168; ohlone.edu/dreamers",
-              "deadline": "None",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://icangotocollege.com/colleges/san-jose-city",
-              "source2": "https://www.ohlone.edu/dreamers/apply"
+              "label": "Ask about support for undocumented students",
+              "why": "Ask the campus student services office how to reach a Dreamer resource center or an adviser familiar with California aid options.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             }
           ]
         },
@@ -369,43 +357,38 @@
           "keep_in_mind": [
             "10 to 40 percent of college-intending graduates never enroll in the fall; about 40 percent for community-college-bound students.",
             "Task-specific reminders cut melt 21 percent at Georgia State; a dated checklist is the right format.",
-            "Your fee waiver and Promise scholarship both depend on completing FAFSA/CADAA and, for Promise, enrolling full time."
+            "Check which applications your college requires for fee waivers and scholarships, including enrollment requirements."
           ],
           "options": [
             {
-              "label": "Confirm your financial aid award and clear any verification holds",
-              "why": "Schools often request extra documents (tax transcripts, agency certifications, transcripts) by email; an unanswered request delays aid and can trigger a drop for nonpayment.",
-              "who": "College financial aid office",
-              "area": "Your college",
-              "contact": "Ohlone sends requests to your student email; submit via Student Forms",
-              "deadline": "Before fees are due at registration",
-              "cost": "Free",
-              "language": "unknown",
-              "prepare": "IRS tax transcript or signed return, agency certification if receiving public benefits, prior transcripts",
-              "source": "https://www.ohlone.edu/finaid",
-              "source2": "https://www.ohlone.edu/admissions/newstudents"
+              "label": "Check for financial aid requests",
+              "why": "Check your student portal for outstanding documents, instructions for submitting them securely and your individual deadline.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
-              "label": "Complete orientation, placement, and your first education plan",
-              "why": "Required before priority registration at most colleges; the counselor meeting also satisfies Promise scholarship rules.",
-              "who": "College counseling / student success center",
-              "area": "Your college",
-              "contact": "unknown (college-specific)",
-              "deadline": "Before registration opens (summer)",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/foundation/ohlonepromisescholarship"
+              "label": "Check orientation and advising requirements",
+              "why": "Use your college’s new-student checklist to schedule orientation, advising or placement steps before registration.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
-              "label": "Send your final high school transcript",
-              "why": "Needed for Cal Grant GPA verification, Promise eligibility, and course placement.",
-              "who": "High school registrar → college Admissions & Records",
-              "area": "Your high school",
-              "contact": "unknown (school-specific)",
-              "deadline": "After graduation, before fall term",
-              "cost": "Usually free; unknown",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/dreamers/apply"
+              "label": "Check whether your college needs a final transcript",
+              "why": "Check your admissions portal for transcript requirements, accepted delivery methods and the deadline for your term.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
               "label": "Budget for books and check for Zero Textbook Cost sections",
@@ -430,15 +413,14 @@
           ],
           "options": [
             {
-              "label": "Schedule a basic needs resource-navigation appointment",
-              "why": "Non-clinical, one-on-one guidance on food support, transit options, hygiene, health and emergency funds; confirm current services with Ohlone's Basic Needs team.",
-              "who": "Ohlone Basic Needs Resource Center",
-              "area": "Ohlone students",
-              "contact": "basicneeds@ohlone.edu; Basic Needs Assistance form",
-              "deadline": "None (closed winter break)",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/basicneeds/case-management"
+              "label": "Contact a campus Basic Needs Center",
+              "why": "Ask which services are available, how to make an appointment and what to bring.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             },
             {
               "label": "Apply for CalFresh through BenefitsCal",
@@ -549,7 +531,7 @@
           "stage": "Funded training",
           "keep_in_mind": [
             "If you attend WIOA-funded training through a job center, the job center representative reports your attendance to EDD and the program is usually pre-approved for CTB.",
-            "Community college certificates still qualify for the fee waiver and Cal Grant C; Ohlone noncredit classes are free and do not use financial aid.",
+            "Ask the financial aid office which aid options apply to the certificate and courses you plan to take.",
             "Adults who stopped out rank flexible delivery and short time-to-finish first (47 percent each)."
           ],
           "options": [
@@ -577,16 +559,15 @@
               "source": "https://novaworks.org/career-seekers/training/"
             },
             {
-              "label": "File FAFSA/CADAA for a community college certificate",
-              "why": "Adults qualify for the fee waiver and Cal Grant C (career-technical) at community colleges; noncredit classes at Ohlone are tuition-free and repeatable.",
-              "who": "Local community college financial aid office",
-              "area": "Local college",
-              "contact": "Financial aid office",
-              "deadline": "Check the current dates with the program / Consulte las fechas actuales con el programa",
-              "cost": "Free to apply; $46/unit unless waived",
-              "language": "English, Spanish (FAFSA)",
-              "source": "https://www.csac.ca.gov/cal-grants",
-              "source2": "https://www.ohlone.edu/admissions/newstudents"
+              "label": "Check financial aid for a certificate program",
+              "why": "Ask the college whether the specific program qualifies for aid. Credit and noncredit programs can have different fees and funding options.",
+              "who": "California Student Aid Commission",
+              "area": "California",
+              "contact": "California Student Aid Commission",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown",
+              "source": "https://www.csac.ca.gov/"
             }
           ]
         },
@@ -682,15 +663,14 @@
               }
             },
             {
-              "label": "Ask about EOPS/CARE/CalWORKs programs at the college",
-              "why": "If the family receives CalWORKs, campus CalWORKs programs add grants, childcare help, and counseling for students in vocational training.",
-              "who": "College EOPS / CalWORKs office (e.g., Ohlone)",
-              "area": "Local college",
-              "contact": "eops@ohlone.edu; 510-659-6152",
-              "deadline": "After enrollment",
-              "cost": "Free",
-              "language": "unknown",
-              "source": "https://www.ohlone.edu/basicneeds/parent-resources"
+              "label": "Ask about EOPS, CARE and CalWORKs support",
+              "why": "Ask the college which programs are offered, who qualifies and how to apply.",
+              "who": "Your college",
+              "area": "California",
+              "contact": "Your college",
+              "deadline": "Check with your college",
+              "cost": "Check with the provider",
+              "language": "unknown"
             }
           ]
         }

@@ -81,7 +81,7 @@ export const OhloneFinancialAidDialog: React.FC<OhloneFinancialAidDialogProps> =
               <CalendarDays className="w-4 h-4" aria-hidden="true" />
               {en ? 'When to apply' : 'Cuándo solicitar'}
             </h3>
-            <p className="text-sm leading-relaxed">{ohloneAid.deadline}</p>
+            <p className="text-sm leading-relaxed">{ohloneAid.deadline[currentLanguage]}</p>
             <p className="text-sm font-extrabold mt-2">
               {en ? "Ohlone's Federal College Code:" : 'Código federal de Ohlone College:'} {ohloneAid.collegeCode}
             </p>

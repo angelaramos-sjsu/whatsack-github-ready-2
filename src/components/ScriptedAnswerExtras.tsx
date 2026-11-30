@@ -45,6 +45,7 @@ const NextStepCard: React.FC<NextStepCardProps> = ({
     { key: 'contact', label: isEn ? 'Contact' : 'Contacto', value: meta?.contact }
   ].filter((item): item is { key: string; label: string; value: string } => Boolean(item.value));
   const displayMetaValue = (value: string) => {
+    if (!isEn && value === 'Check the official deadlines for your aid year') return 'Consulte los plazos oficiales del año de ayuda que le corresponde';
     const localized = value.replace(/\bunknown\b/gi, isEn ? 'Not stated by source' : 'No indicado en la fuente');
     if (isEn) return localized;
     return localized

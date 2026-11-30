@@ -27,8 +27,10 @@ export const ohloneAid = {
   website: 'ohlone.edu/finaid',
   websiteUrl: 'https://www.ohlone.edu/finaid',
   collegeCode: '004481',
-  deadline:
-    'Priority deadline for Financial Aid is March 2nd. Financial aid is awarded on a first-come, first-served basis; therefore, it is important that you complete your FAFSA/CADAA by March 2nd for the award year. Students are required to apply to FAFSA/CADAA to be considered for any types of aid.',
+  deadline: {
+    en: "Select the school year you plan to attend. Check the current federal, state and college deadlines and use the tax year requested on your application.",
+    es: "Elija el año académico en que piensa estudiar. Consulte los plazos federales, estatales y del colegio y use el año fiscal que indique su solicitud."
+  },
   campuses: [
     {
       name: 'Fremont Campus',

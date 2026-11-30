@@ -21,9 +21,9 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'Consulte la lista de ayuda financiera de cada colegio para confirmar el código y las fechas límite del año en que piensa inscribirse.'
       ],
       options: [
-        { label: 'Presentar la FAFSA o la Solicitud del California Dream Act', why: 'Es el primer paso para Pell Grant, Cal Grant, la exención de cuotas y la mayoría de la ayuda del campus. Podría calificar aunque su familia nunca haya solicitado ayuda.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
+        { label: 'Presentar la FAFSA o la Solicitud del California Dream Act', why: 'Elija la solicitud de ayuda que corresponda a su situación. Los plazos federales, estatales y del colegio pueden ser distintos. Consulte las fechas del año académico en que piensa estudiar.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
         { label: 'Preguntar en su preparatoria sobre el requisito de completar la FAFSA/CADAA', why: 'Con el requisito All In, las preparatorias deben confirmar que cada estudiante de último año completó una solicitud de ayuda o decidió no presentarla. Su consejero o centro de carreras puede ayudarle.' },
-        { label: 'Si le interesa Ohlone College, revisar sus pasos de admisión', why: 'Cualquier graduado de preparatoria de California puede solicitar ingreso. Ohlone tiene un proceso de ayuda de siete pasos y otorga automáticamente la exención de cuotas según la FAFSA/CADAA.' }
+        { label: "Revise los pasos de admisión de su colegio", why: "Elija un colegio comunitario y consulte los pasos de admisión para el período en que quiere ingresar. Pregunte en la oficina de ayuda financiera cómo solicitar ayuda y cuándo vencen las cuotas." }
       ]
     },
     // TODO: Spanish review — Sofia, node b.
@@ -48,9 +48,9 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Revisar si califica para California College Promise Grant (exención de cuotas)', why: 'La California College Promise Grant puede eximir las cuotas de inscripción a estudiantes que cumplan los requisitos. Consulte en su colegio cómo solicitarla para el año en que piensa estudiar.' },
-        { label: 'Solicitar Ohlone Promise Scholarship (estudiantes de último año de preparatorias públicas de Tri-City)', why: 'La financia una donación y puede cubrir matrícula, libros y cuotas de hasta 60 unidades durante dos años. Podría calificar con promedio de 2.0, FAFSA o CADAA presentada, una carta de recomendación y dos ensayos breves. Para conservarla, debe tomar 15 unidades por semestre y reunirse con un consejero.', prepare: 'Carta de recomendación de un director, maestro o consejero; dos ensayos; confirmación de FAFSA/CADAA' },
+        { label: "Busque becas en los colegios que le interesan", why: "Consulte en cada colegio los requisitos, los documentos y el período de solicitud de becas para su año de ingreso." },
         { label: 'Comparar los programas Promise del condado de Santa Clara si prefiere estudiar en San José', why: 'San José Promise 60 (SJCC) cubre matrícula, cuotas, libros y un pase VTA. First 2 Free (EVC) cubre solo la matrícula. Ambos requieren que sea estudiante nuevo de tiempo completo y mantenga un promedio de 2.0.' },
-        { label: 'Preguntar al Centro de Necesidades Básicas por comida, transporte y ayuda de emergencia', why: 'El centro de Ohlone ayuda con CalFresh, distribuye alimentos, ofrece orientación individual y acepta solicitudes de ayuda de emergencia de hasta $500. Ha ayudado a casi 4,000 hogares.' }
+        { label: "Pregunte por el apoyo para necesidades básicas", why: "Pregunte en el centro de necesidades básicas del campus por alimentos, transporte y ayuda de emergencia. Los servicios y requisitos varían según el colegio." }
       ]
     },
     // TODO: Spanish review — Sofia, node f.
@@ -80,7 +80,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         { label: 'Decidir entre FAFSA y CADAA con la lista de elegibilidad de CSAC', why: 'Los dos formularios permiten solicitar la misma ayuda estatal. Elegir el correcto ayuda a evitar que rechacen la solicitud y protege la información familiar.' },
         { label: 'Asistir a un taller gratis de Cash for College para recibir ayuda en persona', why: 'El personal capacitado ayuda a las familias a completar la FAFSA o CADAA paso a paso. Esta ayuda práctica puede aumentar la cantidad de solicitudes completadas y las inscripciones.', prepare: 'Elija el año académico en que piensa estudiar. Consulte qué año fiscal y qué documentos pide su solicitud.' },
         { label: 'Confirmar que enviaron su promedio para Cal Grant', why: 'Las preparatorias y colegios suelen enviar los promedios electrónicamente, pero si falta puede perder Cal Grant. Verifique su cuenta WebGrants 4 Students.' },
-        { label: 'Solicitar EOPS después de inscribirse', why: 'EOPS ofrece consejería, vales para libros, subvenciones e inscripción prioritaria a estudiantes de bajos ingresos, de primera generación o con barreras educativas. Ohlone acepta a estudiantes indocumentados.' }
+        { label: "Pregunte si su colegio ofrece EOPS", why: "Consulte en la oficina de EOPS los requisitos, la consejería, el apoyo para libros y cómo solicitarlo para su período de ingreso." }
       ]
     },
     // TODO: Spanish review — Sofia, node e.
@@ -105,9 +105,9 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Reservar un taller gratuito y bilingüe de Cash for College', why: 'Consulte el calendario de talleres para recibir ayuda individual con la FAFSA o la CADAA.' },
-        { label: 'Unirse a un programa de primer año que reúne varios apoyos', why: 'First Year Experience de Evergreen Valley ofrece la exención de cuotas, una subvención de $500, inscripción prioritaria y préstamo de libros si presenta FAFSA/CADAA. EOPS de Ohlone ofrece consejería, vales para libros y ayuda con la transferencia.' },
+        { label: "Explore los apoyos para estudiantes de primer año", why: "Pregunte en servicios estudiantiles qué programas de primer año ofrecen orientación, ayuda con libros u otros apoyos y si requieren otra solicitud." },
         { label: 'Llamar a la línea de ayuda de CSAC para preguntas sobre ayuda financiera', why: 'El personal estatal responde preguntas directamente sobre FAFSA, CADAA y Cal Grant.' },
-        { label: 'Preguntar en Dreamer o EOPS del campus si le preocupa la situación migratoria', why: 'San José City College publica un contacto de EOPS/Dreamer. Ohlone tiene Servicios de Apoyo Dreamers y una guía de solicitud AB 540.' }
+        { label: "Pregunte por los apoyos para estudiantes indocumentados", why: "Pregunte en servicios estudiantiles cómo contactar a un centro Dreamer o a un asesor que conozca las opciones de ayuda en California." }
       ]
     },
     // TODO: Spanish review — Sofia, node h.
@@ -115,12 +115,12 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       keepInMind: [
         'Entre el 10 y el 40 por ciento de quienes planean ir al colegio no se inscribe en otoño; la cifra es alrededor del 40 por ciento para quienes planean ir a un community college.',
         'Los recordatorios para tareas concretas redujeron la pérdida de inscripción en 21 por ciento en Georgia State. Una lista con fechas ayuda.',
-        'La exención de cuotas y la beca Promise dependen de completar FAFSA/CADAA; Promise también requiere inscribirse de tiempo completo.'
+        "Consulte qué solicitudes y requisitos de inscripción corresponden a las exenciones de cuotas y becas de su colegio."
       ],
       options: [
-        { label: 'Confirmar la oferta de ayuda financiera y resolver cualquier retención de verificación', why: 'Los colegios suelen pedir documentos adicionales por correo electrónico, como declaraciones de impuestos, certificados de agencias o expedientes. Si no responde, la ayuda se demora y podrían cancelar su inscripción por falta de pago.', prepare: 'Transcripción de impuestos del IRS o declaración firmada, certificado de la agencia si recibe beneficios públicos y expedientes académicos anteriores' },
-        { label: 'Completar la orientación, ubicación y su primer plan educativo', why: 'La mayoría de los colegios lo requiere antes de dar inscripción prioritaria. La reunión con el consejero también cumple las reglas de la beca Promise.' },
-        { label: 'Enviar su expediente final de preparatoria', why: 'Se necesita para verificar el promedio de Cal Grant, la elegibilidad de Promise y la ubicación en cursos.' },
+        { label: "Revise si hay mensajes de ayuda financiera", why: "Revise el portal estudiantil para saber qué documentos faltan, cómo entregarlos de forma segura y cuál es su plazo." },
+        { label: "Revise los requisitos de orientación y consejería", why: "Consulte la lista de pasos para estudiantes nuevos y programe la orientación, la consejería o la evaluación que se le pida antes de inscribirse." },
+        { label: "Averigüe si su colegio pide un expediente final", why: "Consulte en su portal de admisiones qué expedientes se requieren, cómo enviarlos y el plazo de su período de ingreso." },
         { label: 'Planear el costo de libros y buscar cursos de materiales de costo cero', why: 'El costo de los libros y materiales varía según el curso. Revise la lista de cada clase y busque secciones marcadas Zero Textbook Cost (libros de texto sin costo).' }
       ]
     },
@@ -131,7 +131,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
         'Pregunte en el Centro de Necesidades Básicas de su campus sobre CalFresh y dónde conseguir alimentos mientras solicita los beneficios.'
       ],
       options: [
-        { label: 'Reservar una cita para orientación sobre necesidades básicas', why: 'El equipo ofrece ayuda individual no clínica para encontrar comida, vivienda, transporte, higiene, salud y fondos de emergencia. En Ohlone hay una persona coordinadora y un pasante con maestría en trabajo social.' },
+        { label: "Contacte a un centro de necesidades básicas", why: "Pregunte qué servicios están disponibles, cómo pedir una cita y qué debe llevar." },
         { label: 'Solicite CalFresh en BenefitsCal', why: 'Si los ingresos de su hogar han cambiado, puede solicitar CalFresh. El condado revisa la información de su hogar para determinar si cumple los requisitos y qué cantidad podría recibir.' }
       ]
     }
@@ -166,13 +166,13 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
     c: {
       keepInMind: [
         'Si asiste a capacitación WIOA por medio de un centro de empleo, el centro informa su asistencia a EDD y el programa suele estar aprobado de antemano para CTB.',
-        'Los certificados de community college todavía pueden calificar para la exención de cuotas y Cal Grant C. Las clases sin crédito de Ohlone no cuestan matrícula y se pueden repetir.',
+        "Pregunte en la oficina de ayuda financiera qué opciones corresponden al certificado y los cursos que piensa tomar.",
         'Las personas adultas que dejaron sus estudios suelen dar prioridad a horarios flexibles y a terminar rápido (47 por ciento para cada opción).'
       ],
       options: [
         { label: 'Preguntar en el centro de empleo por una beca WIOA para capacitación', why: 'Cubre la matrícula de programas en la lista estatal de proveedores aprobados. Después de la orientación, puede comprobar su situación con una carta de despido o documentos de desempleo.' },
         { label: 'Usar cursos gratuitos de certificados en línea de NOVAworks', why: 'NOVAworks ofrece acceso a IBM SkillsBuild y LinkedIn Learning para personas que buscan empleo. Puede estudiar tecnología mientras organiza un programa financiado.' },
-        { label: 'Presentar FAFSA/CADAA para un certificado de community college', why: 'Las personas adultas pueden calificar para la exención de cuotas y Cal Grant C (capacitación técnica). Las clases sin crédito de Ohlone no cuestan matrícula y se pueden repetir.' }
+        { label: "Consulte las opciones de ayuda para un certificado", why: "Pregunte al colegio si el programa específico permite recibir ayuda. Las cuotas y las opciones de financiamiento pueden variar entre programas con y sin créditos." }
       ]
     },
     // TODO: Spanish review — Daniel, node d.
@@ -206,7 +206,7 @@ export const nextStepTranslations: Record<'sofia' | 'daniel', PersonaTranslation
       ],
       options: [
         { label: 'Solicite CalFresh en BenefitsCal', why: 'Si los ingresos de su hogar han cambiado, puede solicitar CalFresh. El condado revisa la información de su hogar para determinar si cumple los requisitos y qué cantidad podría recibir.' },
-        { label: 'Preguntar en el colegio por EOPS/CARE/CalWORKs', why: 'Si la familia recibe CalWORKs, los programas CalWORKs del campus pueden ofrecer subvenciones, ayuda para cuidado infantil y consejería a estudiantes en capacitación laboral.' }
+        { label: "Pregunte por los apoyos de EOPS, CARE y CalWORKs", why: "Pregunte en el colegio qué programas ofrece, quién puede recibir apoyo y cómo solicitarlo." }
       ]
     }
   }

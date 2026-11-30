@@ -527,7 +527,7 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
     },
     "suggestedQuestion": {"en": "What retraining options are available after a manufacturing layoff?", "es": "¿Qué capacitación existe tras un despido en manufactura?"},
     "answer": {
-      "en": "Yes. Manufacturing skills may translate to advanced manufacturing, semiconductor production, equipment maintenance and other technical roles. **California community colleges** and workforce centers offer career certificates and training. **Tesla's Manufacturing Development Program (MDP)** is one employer-college example, but it is designed for graduating high school seniors and early-career professionals. Check the program’s eligibility requirements. Compare other manufacturing and semiconductor programs, including regional college academies such as Ohlone's SSBA, and talk to a workforce adviser about programs suited to experienced workers.",
+      "en": "Yes. Manufacturing skills may translate to advanced manufacturing, semiconductor production, equipment maintenance and other technical roles. **California community colleges** and workforce centers offer career certificates and training. **Tesla's Manufacturing Development Program (MDP)** is one employer-college example, but it is designed for graduating high school seniors and early-career professionals. Check the program’s eligibility requirements. Compare other manufacturing and semiconductor programs, and talk to a workforce adviser about programs suited to experienced workers.",
       "es": "Sí. La experiencia en manufactura puede servir para manufactura avanzada, semiconductores y mantenimiento técnico. Los colegios comunitarios y centros laborales ofrecen capacitación. **Tesla MDP** es un ejemplo de alianza con instituciones educativas, pero se dirige principalmente a recién graduados y profesionales al comienzo de su carrera; **confirme si cumple sus requisitos**. Compare otras academias, certificados y servicios laborales para adultos con experiencia."
     },
     "context": [],
@@ -542,17 +542,6 @@ export const educationWorkforceAnswers: ScriptedAnswer[] = [
           "es": "Tesla"
         },
         "url": "https://www.tesla.com/careers/manufacturing-development-program"
-      },
-      {
-        "label": {
-          "en": "Semiconductor Skills Bridge Academy — local example",
-          "es": "Semiconductor Skills Bridge Academy — local example"
-        },
-        "source": {
-          "en": "Ohlone College",
-          "es": "Ohlone College"
-        },
-        "url": "https://www.ohlone.edu/ssba"
       },
       {
         "label": {
